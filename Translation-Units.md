@@ -31,7 +31,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/cm/camera`](../blob/master/src/melee/cm/camera.c)|`852 B`|`35.37 KB`|`6.63%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/cm/cmsnap`](../blob/master/src/melee/cm/cmsnap.c)|`348 B`|`348 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/pl/player`](../blob/master/src/melee/pl/player.c)|`23.1 KB`|`23.1 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
-[`melee/pl/plstale`](../blob/master/src/melee/pl/plstale.c)|`1.08 KB`|`1.08 KB`|`100%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/pl/plstale`](../blob/master/src/melee/pl/plstale.c)|`1.08 KB`|`1.08 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/pl/plattack`](../blob/master/src/melee/pl/plattack.c)|`48 B`|`1.44 KB`|`3.34%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/pl/pltrick`](../blob/master/src/melee/pl/pltrick.c)|`0 B`|`2.99 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/pl/plbonus`](../blob/master/src/melee/pl/plbonus.c)|`0 B`|`20.03 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
@@ -196,7 +196,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/chara/ftCaptain/ftCa_Init`](../blob/master/src/melee/ft/chara/ftCaptain/ftCa_Init.c)|`760 B`|`760 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCaptain/ftCa_SpecialN`](../blob/master/src/melee/ft/chara/ftCaptain/ftCa_SpecialN.c)|`1.78 KB`|`1.78 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCaptain/ftCa_SpecialS`](../blob/master/src/melee/ft/chara/ftCaptain/ftCa_SpecialS.c)|`3.12 KB`|`3.12 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftCaptain/ftCa_SpecialLw`](../blob/master/src/melee/ft/chara/ftCaptain/ftCa_SpecialLw.c)|`2.86 KB`|`2.86 KB`|`100%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/chara/ftCaptain/ftCa_SpecialLw`](../blob/master/src/melee/ft/chara/ftCaptain/ftCa_SpecialLw.c)|`2.86 KB`|`2.86 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCaptain/ftCa_SpecialHi`](../blob/master/src/melee/ft/chara/ftCaptain/ftCa_SpecialHi.c)|`2.9 KB`|`2.9 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftFox/ftFx_Init`](../blob/master/src/melee/ft/chara/ftFox/ftFx_Init.c)|`1.08 KB`|`1.08 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftFox/ftFx_AppealS`](../blob/master/src/melee/ft/chara/ftFox/ftFx_AppealS.c)|`832 B`|`832 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
