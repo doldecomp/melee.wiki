@@ -129,7 +129,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/chara/ftCommon/ftCo_09F4`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_09F4.c)|`948 B`|`948 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_09F7`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_09F7.c)|`176 B`|`2.32 KB`|`30.46%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftMario/ftMr_Strings`](../blob/master/src/melee/ft/chara/ftMario/ftMr_Strings.c)|`0 B`|`0 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftCommon/ftCo_0A01`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_0A01.c)|`9.05 KB`|`81.08 KB`|`14.84%`|:x:|`@ribbanya`|[ribbanya](../commits?author=ribbanya)
+[`melee/ft/chara/ftCommon/ftCo_0A01`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_0A01.c)|`9.12 KB`|`81.08 KB`|`14.92%`|:x:|`@ribbanya`|[ribbanya](../commits?author=ribbanya)
 [`melee/ft/chara/ftCommon/ftCo_0B3E`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_0B3E.c)|`108 B`|`32.14 KB`|`0.78%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ft_3C61`](../blob/master/src/melee/ft/ft_3C61.c)|`0 B`|`0 B`|`100%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_CaptureYoshi`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_CaptureYoshi.c)|`252 B`|`252 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
@@ -517,7 +517,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/it/items/itnessbat`](../blob/master/src/melee/it/items/itnessbat.c)|`0 B`|`1.44 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/it_2ADA`](../blob/master/src/melee/it/items/it_2ADA.c)|`488 B`|`488 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itkirbyhammer`](../blob/master/src/melee/it/items/itkirbyhammer.c)|`460 B`|`460 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itfoxblaster`](../blob/master/src/melee/it/items/itfoxblaster.c)|`0 B`|`5.08 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/it/items/itfoxblaster`](../blob/master/src/melee/it/items/itfoxblaster.c)|`1.83 KB`|`5.08 KB`|`84.4%`|:x:|`@bbr0n`|[AaronB-Hub](../commits?author=AaronB-Hub)
 [`melee/it/items/itlinkbow`](../blob/master/src/melee/it/items/itlinkbow.c)|`1.95 KB`|`1.95 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itnesspkflushexplode`](../blob/master/src/melee/it/items/itnesspkflushexplode.c)|`0 B`|`1.1 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itseakneedlethrown`](../blob/master/src/melee/it/items/itseakneedlethrown.c)|`0 B`|`6.95 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
