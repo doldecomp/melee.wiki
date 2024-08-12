@@ -2,6 +2,8 @@
 
 Edit this page and fill in your own username to assign yourself to a file.
 
+Just write your username as plaintext and it will be formatted automatically later.
+
 File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
 [`melee/lb/lbcommand`](../blob/master/src/melee/lb/lbcommand.c)|`624 B`|`624 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
@@ -65,7 +67,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/ft_0881`](../blob/master/src/melee/ft/ft_0881.c)|`144 B`|`4.35 KB`|`17.02%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ft_0892`](../blob/master/src/melee/ft/ft_0892.c)|`104 B`|`4.54 KB`|`2.29%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Wait`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Wait.c)|`516 B`|`516 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/ftwaitanim`](../blob/master/src/melee/ft/ftwaitanim.c)|`272 B`|`864 B`|`81.02%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/ftwaitanim`](../blob/master/src/melee/ft/ftwaitanim.c)|`272 B`|`864 B`|`81.02%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Attack1`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Attack1.c)|`2.54 KB`|`2.54 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_AttackDash`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_AttackDash.c)|`628 B`|`628 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_AttackS3`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_AttackS3.c)|`808 B`|`808 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
@@ -80,7 +82,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/chara/ftCommon/ftCo_DamageFall`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_DamageFall.c)|`788 B`|`1.04 KB`|`82.31%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_DamageIce`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_DamageIce.c)|`1.2 KB`|`4.26 KB`|`36.02%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Guard`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Guard.c)|`4.14 KB`|`10.02 KB`|`80.24%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftCommon/ftCo_ItemGet`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_ItemGet.c)|`1.17 KB`|`3.33 KB`|`94.12%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/chara/ftCommon/ftpickupitem`](../blob/master/src/melee/ft/chara/ftCommon/ftpickupitem.c)|`2.86 KB`|`3.33 KB`|`96.4%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_ItemThrow`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_ItemThrow.c)|`1.73 KB`|`6.07 KB`|`72.73%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_SpecialS`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_SpecialS.c)|`352 B`|`352 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_SpecialAir`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_SpecialAir.c)|`620 B`|`620 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
@@ -127,7 +129,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/chara/ftCommon/ftCo_09F4`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_09F4.c)|`948 B`|`948 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_09F7`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_09F7.c)|`176 B`|`2.32 KB`|`30.46%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftMario/ftMr_Strings`](../blob/master/src/melee/ft/chara/ftMario/ftMr_Strings.c)|`0 B`|`0 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftCommon/ftCo_0A01`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_0A01.c)|`7.05 KB`|`81.08 KB`|`11.29%`|:x:|`@ribbanya`|ribbanya
+[`melee/ft/chara/ftCommon/ftCo_0A01`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_0A01.c)|`9.05 KB`|`81.08 KB`|`14.84%`|:x:|`@ribbanya`|[ribbanya](../commits?author=ribbanya)
 [`melee/ft/chara/ftCommon/ftCo_0B3E`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_0B3E.c)|`108 B`|`32.14 KB`|`0.78%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ft_3C61`](../blob/master/src/melee/ft/ft_3C61.c)|`0 B`|`0 B`|`100%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_CaptureYoshi`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_CaptureYoshi.c)|`252 B`|`252 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
@@ -430,17 +432,17 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/mn/mn_2295`](../blob/master/src/melee/mn/mn_2295.c)|`0 B`|`42.22 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnitemsw`](../blob/master/src/melee/mn/mnitemsw.c)|`0 B`|`7.84 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnstagesw`](../blob/master/src/melee/mn/mnstagesw.c)|`0 B`|`7.01 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mnname`](../blob/master/src/melee/mn/mnname.c)|`0 B`|`15.45 KB`|`0%`|:x:|`@foxcam`|thefoxcam
-[`melee/mn/mnnamenew`](../blob/master/src/melee/mn/mnnamenew.c)|`0 B`|`14.64 KB`|`0%`|:x:|`@foxcam`|thefoxcam
+[`melee/mn/mnname`](../blob/master/src/melee/mn/mnname.c)|`0 B`|`15.45 KB`|`0%`|:x:|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
+[`melee/mn/mnnamenew`](../blob/master/src/melee/mn/mnnamenew.c)|`0 B`|`14.64 KB`|`0%`|:x:|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
 [`melee/mn/mndiagram`](../blob/master/src/melee/mn/mndiagram.c)|`0 B`|`20.5 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mndiagram2`](../blob/master/src/melee/mn/mndiagram2.c)|`0 B`|`8.55 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mndiagram3`](../blob/master/src/melee/mn/mndiagram3.c)|`0 B`|`6.43 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnvibration`](../blob/master/src/melee/mn/mnvibration.c)|`0 B`|`7.69 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mnsound`](../blob/master/src/melee/mn/mnsound.c)|`0 B`|`3.74 KB`|`0%`|:x:|`@foxcam`|thefoxcam
+[`melee/mn/mnsound`](../blob/master/src/melee/mn/mnsound.c)|`0 B`|`3.74 KB`|`0%`|:x:|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
 [`melee/mn/mndeflicker`](../blob/master/src/melee/mn/mndeflicker.c)|`1.58 KB`|`1.58 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mnsoundtest`](../blob/master/src/melee/mn/mnsoundtest.c)|`0 B`|`6.22 KB`|`0%`|:x:|`@foxcam`|thefoxcam
+[`melee/mn/mnsoundtest`](../blob/master/src/melee/mn/mnsoundtest.c)|`0 B`|`6.22 KB`|`0%`|:x:|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
 [`melee/mn/mnlanguage`](../blob/master/src/melee/mn/mnlanguage.c)|`0 B`|`1.71 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mnhyaku`](../blob/master/src/melee/mn/mnhyaku.c)|`120 B`|`2.02 KB`|`87.35%`|:x:|`@foxcam`|thefoxcam
+[`melee/mn/mnhyaku`](../blob/master/src/melee/mn/mnhyaku.c)|`120 B`|`2.02 KB`|`87.35%`|:x:|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
 [`melee/mn/mnevent`](../blob/master/src/melee/mn/mnevent.c)|`0 B`|`6.86 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mndatadel`](../blob/master/src/melee/mn/mndatadel.c)|`0 B`|`6.54 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mncount`](../blob/master/src/melee/mn/mncount.c)|`0 B`|`5.95 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
@@ -449,7 +451,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/mn/mnsnap`](../blob/master/src/melee/mn/mnsnap.c)|`0 B`|`22.46 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mngallery`](../blob/master/src/melee/mn/mngallery.c)|`0 B`|`4.27 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnstagesel`](../blob/master/src/melee/mn/mnstagesel.c)|`0 B`|`8.76 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mncharsel`](../blob/master/src/melee/mn/mncharsel.c)|`1.02 KB`|`45.85 KB`|`2.23%`|:x:|`@foxcam`|thefoxcam
+[`melee/mn/mncharsel`](../blob/master/src/melee/mn/mncharsel.c)|`1.02 KB`|`45.85 KB`|`2.23%`|:x:|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
 [`melee/it/item`](../blob/master/src/melee/it/item.c)|`17.05 KB`|`17.05 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/it_26B1`](../blob/master/src/melee/it/it_26B1.c)|`4.78 KB`|`4.78 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/it_266F`](../blob/master/src/melee/it/it_266F.c)|`2.25 KB`|`13.62 KB`|`45.24%`|:x:|<!-- Discord -->|<!-- GitHub -->
@@ -719,7 +721,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`dolphin/mtx/mtxvec`](../blob/master/src/dolphin/mtx/mtxvec.c)|`0 B`|`168 B`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/mtx/mtx44`](../blob/master/src/dolphin/mtx/mtx44.c)|`516 B`|`516 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/mtx/vec`](../blob/master/src/dolphin/mtx/vec.c)|`0 B`|`320 B`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`dolphin/os/OSInit`](../blob/master/src/dolphin/os/OSInit.c)|`2.26 KB`|`2.26 KB`|`99.82%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
+[`dolphin/os/OSInit`](../blob/master/src/dolphin/os/OSInit.c)|`2.26 KB`|`2.26 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/os/OSAlarm`](../blob/master/src/dolphin/os/OSAlarm.c)|`1.83 KB`|`1.83 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/os/OSAlloc`](../blob/master/src/dolphin/os/OSAlloc.c)|`1.67 KB`|`1.67 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/os/OSArena`](../blob/master/src/dolphin/os/OSArena.c)|`108 B`|`108 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
@@ -729,7 +731,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`dolphin/os/OSError`](../blob/master/src/dolphin/os/OSError.c)|`968 B`|`968 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/os/OSExi`](../blob/master/src/dolphin/os/OSExi.c)|`6.3 KB`|`6.3 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/os/OSFont`](../blob/master/src/dolphin/os/OSFont.c)|`88 B`|`88 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
-[`dolphin/os/OSInterrupt`](../blob/master/src/dolphin/os/OSInterrupt.c)|`2.17 KB`|`2.17 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
+[`dolphin/os/OSInterrupt`](../blob/master/src/dolphin/os/OSInterrupt.c)|`2.16 KB`|`2.16 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/os/OSLink`](../blob/master/src/dolphin/os/OSLink.c)|`24 B`|`24 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/os/OSMemory`](../blob/master/src/dolphin/os/OSMemory.c)|`760 B`|`760 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/os/OSMutex`](../blob/master/src/dolphin/os/OSMutex.c)|`540 B`|`540 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
@@ -738,7 +740,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`dolphin/os/OSResetSW`](../blob/master/src/dolphin/os/OSResetSW.c)|`940 B`|`940 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/os/OSRtc`](../blob/master/src/dolphin/os/OSRtc.c)|`2.6 KB`|`2.6 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/os/OSSerial`](../blob/master/src/dolphin/os/OSSerial.c)|`224 B`|`5.83 KB`|`5.01%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`dolphin/os/OSSync`](../blob/master/src/dolphin/os/OSSync.c)|`164 B`|`164 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
+[`dolphin/os/OSSync`](../blob/master/src/dolphin/os/OSSync.c)|`136 B`|`136 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/os/OSThread`](../blob/master/src/dolphin/os/OSThread.c)|`320 B`|`6.12 KB`|`6.01%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/os/OSTime`](../blob/master/src/dolphin/os/OSTime.c)|`1.12 KB`|`1.15 KB`|`99.65%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/os/OSUartExi`](../blob/master/src/dolphin/os/OSUartExi.c)|`80 B`|`592 B`|`14.19%`|:x:|<!-- Discord -->|<!-- GitHub -->
@@ -831,7 +833,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`sysdolphin/baselib/psdisptev`](../blob/master/src/sysdolphin/baselib/psdisptev.c)|`0 B`|`2.07 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/psappsrt`](../blob/master/src/sysdolphin/baselib/psappsrt.c)|`64 B`|`876 B`|`7.31%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/sobjlib`](../blob/master/src/sysdolphin/baselib/sobjlib.c)|`0 B`|`4.85 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`sysdolphin/baselib/sislib`](../blob/master/src/sysdolphin/baselib/sislib.c)|`0 B`|`15.62 KB`|`0%`|:x:|`@foxcam`|thefoxcam
+[`sysdolphin/baselib/sislib`](../blob/master/src/sysdolphin/baselib/sislib.c)|`576 B`|`15.62 KB`|`33.93%`|:x:|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
 [`sysdolphin/baselib/hsd_40FF`](../blob/master/src/sysdolphin/baselib/hsd_40FF.c)|`0 B`|`0 B`|`100%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3A94`](../blob/master/src/sysdolphin/baselib/hsd_3A94.c)|`0 B`|`4.85 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3AA7`](../blob/master/src/sysdolphin/baselib/hsd_3AA7.c)|`0 B`|`32.87 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
