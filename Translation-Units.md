@@ -428,8 +428,8 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/gr/grtemblem`](../blob/master/src/melee/gr/grtemblem.c)|`740 B`|`740 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grtganon`](../blob/master/src/melee/gr/grtganon.c)|`892 B`|`892 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/stage`](../blob/master/src/melee/gr/stage.c)|`2.34 KB`|`2.34 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
+[`melee/mn/mn_2295`](../blob/master/src/melee/mn/mn_2295.c)|`0 B`|`42.22 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/db/db_2253`](../blob/master/src/melee/db/db_2253.c)|`0 B`|`16.95 KB`|`0%`|:x:|`@altafen`|[BR-](../commits?author=BR-)
-[`melee/mn/mn_2295`](../blob/master/src/melee/mn/mn_2295.c)|`0 B`|`42.22 KB`|`0%`|:x:|`@altafen`|[BR-](../commits?author=BR-)
 [`melee/mn/mnitemsw`](../blob/master/src/melee/mn/mnitemsw.c)|`0 B`|`7.84 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnstagesw`](../blob/master/src/melee/mn/mnstagesw.c)|`0 B`|`7.01 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnname`](../blob/master/src/melee/mn/mnname.c)|`0 B`|`15.45 KB`|`0%`|:x:|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
