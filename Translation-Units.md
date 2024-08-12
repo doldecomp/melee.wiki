@@ -221,8 +221,8 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/chara/ftSeak/ftSk_Init`](../blob/master/src/melee/ft/chara/ftSeak/ftSk_Init.c)|`1.02 KB`|`1.02 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftSeak/ftSk_SpecialS`](../blob/master/src/melee/ft/chara/ftSeak/ftSk_SpecialS.c)|`6.96 KB`|`6.96 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftSeak/ftSk_SpecialN`](../blob/master/src/melee/ft/chara/ftSeak/ftSk_SpecialN.c)|`3.87 KB`|`3.87 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftSeak/ftSk_SpecialHi`](../blob/master/src/melee/ft/chara/ftSeak/ftSk_SpecialHi.c)|`700 B`|`4.44 KB`|`15.75%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftSeak/ftSk_SpecialLw`](../blob/master/src/melee/ft/chara/ftSeak/ftSk_SpecialLw.c)|`52 B`|`1.93 KB`|`2.69%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/chara/ftSeak/ftSk_SpecialHi`](../blob/master/src/melee/ft/chara/ftSeak/ftSk_SpecialHi.c)|`700 B`|`4.44 KB`|`15.75%`|:x:|`@.durgan`|[DRGN-DRC](../commits?author=DRGN-DRC)
+[`melee/ft/chara/ftSeak/ftSk_SpecialLw`](../blob/master/src/melee/ft/chara/ftSeak/ftSk_SpecialLw.c)|`52 B`|`1.93 KB`|`2.69%`|:x:|`@.durgan`|[DRGN-DRC](../commits?author=DRGN-DRC)
 [`melee/ft/chara/ftNess/ftNs_Init`](../blob/master/src/melee/ft/chara/ftNess/ftNs_Init.c)|`1.08 KB`|`1.08 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftNess/ftNs_AttackS4`](../blob/master/src/melee/ft/chara/ftNess/ftNs_AttackS4.c)|`708 B`|`708 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftNess/ftNs_AttackHi4`](../blob/master/src/melee/ft/chara/ftNess/ftNs_AttackHi4.c)|`5.86 KB`|`5.86 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
@@ -428,8 +428,8 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/gr/grtemblem`](../blob/master/src/melee/gr/grtemblem.c)|`740 B`|`740 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grtganon`](../blob/master/src/melee/gr/grtganon.c)|`892 B`|`892 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/stage`](../blob/master/src/melee/gr/stage.c)|`2.34 KB`|`2.34 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
-[`melee/db/db_2253`](../blob/master/src/melee/db/db_2253.c)|`0 B`|`16.95 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mn_2295`](../blob/master/src/melee/mn/mn_2295.c)|`0 B`|`42.22 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/db/db_2253`](../blob/master/src/melee/db/db_2253.c)|`0 B`|`16.95 KB`|`0%`|:x:|`@altafen`|[BR-](../commits?author=BR-)
+[`melee/mn/mn_2295`](../blob/master/src/melee/mn/mn_2295.c)|`0 B`|`42.22 KB`|`0%`|:x:|`@altafen`|[BR-](../commits?author=BR-)
 [`melee/mn/mnitemsw`](../blob/master/src/melee/mn/mnitemsw.c)|`0 B`|`7.84 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnstagesw`](../blob/master/src/melee/mn/mnstagesw.c)|`0 B`|`7.01 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnname`](../blob/master/src/melee/mn/mnname.c)|`0 B`|`15.45 KB`|`0%`|:x:|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
