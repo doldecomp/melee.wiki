@@ -129,7 +129,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/chara/ftCommon/ftCo_09F4`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_09F4.c)|`948 B`|`948 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_09F7`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_09F7.c)|`176 B`|`2.32 KB`|`7.57%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftMario/ftMr_Strings`](../blob/master/src/melee/ft/chara/ftMario/ftMr_Strings.c)|`0 B`|`0 B`|`0%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftCommon/ftCo_0A01`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_0A01.c)|`9.12 KB`|`81.08 KB`|`11.25%`|:x:|`@ribbanya`|[ribbanya](../commits?author=ribbanya)
+[`melee/ft/chara/ftCommon/ftCo_0A01`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_0A01.c)|`8.83 KB`|`81.08 KB`|`10.89%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_0B3E`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_0B3E.c)|`108 B`|`32.14 KB`|`0.34%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ft_3C61`](../blob/master/src/melee/ft/ft_3C61.c)|`0 B`|`0 B`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_CaptureYoshi`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_CaptureYoshi.c)|`252 B`|`252 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
