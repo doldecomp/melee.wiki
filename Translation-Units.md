@@ -120,7 +120,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/chara/ftCommon/ftCo_09C4`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_09C4.c)|`172 B`|`172 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Shouldered`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Shouldered.c)|`428 B`|`1.13 KB`|`37.94%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_CaptureCaptain`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_CaptureCaptain.c)|`308 B`|`308 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftCommon/ftCo_09CB`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_09CB.c)|`0 B`|`8.15 KB`|`0%`|:x:|`@ribbanya`|[ribbanya](../commits?author=ribbanya)
+[`melee/ft/ftdynamics`](../blob/master/src/melee/ft/ftdynamics.c)|`4.23 KB`|`8.15 KB`|`51.91%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_BarrelWait`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_BarrelWait.c)|`344 B`|`652 B`|`52.76%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_StopWall`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_StopWall.c)|`452 B`|`452 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_StopCeil`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_StopCeil.c)|`392 B`|`392 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
