@@ -463,7 +463,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/it/items/ittomato`](../blob/master/src/melee/it/items/ittomato.c)|`1.12 KB`|`1.17 KB`|`95.55%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itstar`](../blob/master/src/melee/it/items/itstar.c)|`528 B`|`528 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itbat`](../blob/master/src/melee/it/items/itbat.c)|`1.28 KB`|`1.28 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itsword`](../blob/master/src/melee/it/items/itsword.c)|`3.79 KB`|`4.92 KB`|`77.05%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/it/items/itsword`](../blob/master/src/melee/it/items/itsword.c)|`4.92 KB`|`4.92 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itbox`](../blob/master/src/melee/it/items/itbox.c)|`0 B`|`5.07 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/ittaru`](../blob/master/src/melee/it/items/ittaru.c)|`0 B`|`6.19 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itegg`](../blob/master/src/melee/it/items/itegg.c)|`2.63 KB`|`2.63 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
