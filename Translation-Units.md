@@ -442,7 +442,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/mn/mndeflicker`](../blob/master/src/melee/mn/mndeflicker.c)|`1.58 KB`|`1.58 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnsoundtest`](../blob/master/src/melee/mn/mnsoundtest.c)|`0 B`|`6.22 KB`|`0%`|:x:|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
 [`melee/mn/mnlanguage`](../blob/master/src/melee/mn/mnlanguage.c)|`0 B`|`1.71 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mnhyaku`](../blob/master/src/melee/mn/mnhyaku.c)|`120 B`|`2.02 KB`|`5.93%`|:x:|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
+[`melee/mn/mnhyaku`](../blob/master/src/melee/mn/mnhyaku.c)|`2.02 KB`|`2.02 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnevent`](../blob/master/src/melee/mn/mnevent.c)|`0 B`|`6.86 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mndatadel`](../blob/master/src/melee/mn/mndatadel.c)|`0 B`|`6.54 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mncount`](../blob/master/src/melee/mn/mncount.c)|`0 B`|`5.95 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
