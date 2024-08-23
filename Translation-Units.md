@@ -686,7 +686,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`MetroTRK/targcont`](../blob/master/src/MetroTRK/targcont.c)|`0 B`|`52 B`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/amcstubs/AmcExi2Stubs`](../blob/master/src/dolphin/amcstubs/AmcExi2Stubs.c)|`48 B`|`48 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/OdemuExi2/DebuggerDriver`](../blob/master/src/dolphin/OdemuExi2/DebuggerDriver.c)|`0 B`|`2.7 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`dolphin/hio/hio`](../blob/master/src/dolphin/hio/hio.c)|`0 B`|`3.3 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`dolphin/hio/hio`](../blob/master/src/dolphin/hio/hio.c)|`3.3 KB`|`3.3 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/mcc/mcc`](../blob/master/src/dolphin/mcc/mcc.c)|`0 B`|`9.02 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/mcc/fio`](../blob/master/src/dolphin/mcc/fio.c)|`0 B`|`2.99 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/thp/THPDec`](../blob/master/src/dolphin/thp/THPDec.c)|`0 B`|`26.67 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
