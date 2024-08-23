@@ -471,7 +471,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/it/items/itparasol`](../blob/master/src/melee/it/items/itparasol.c)|`2.12 KB`|`2.12 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itgshell`](../blob/master/src/melee/it/items/itgshell.c)|`0 B`|`5.9 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itrshell`](../blob/master/src/melee/it/items/itrshell.c)|`0 B`|`5.98 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itlgun`](../blob/master/src/melee/it/items/itlgun.c)|`0 B`|`1.1 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/it/items/itlgun`](../blob/master/src/melee/it/items/itlgun.c)|`0 B`|`1.1 KB`|`0%`|:x:|`@bbr0n`|[AaronB-Hub](../commits?author=AaronB-Hub)
 [`melee/it/items/itfreeze`](../blob/master/src/melee/it/items/itfreeze.c)|`0 B`|`3.66 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itfoods`](../blob/master/src/melee/it/items/itfoods.c)|`1.09 KB`|`1.21 KB`|`90.07%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itmsbomb`](../blob/master/src/melee/it/items/itmsbomb.c)|`0 B`|`2.73 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
@@ -491,10 +491,10 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/it/items/itspycloak`](../blob/master/src/melee/it/items/itspycloak.c)|`652 B`|`652 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/ittarucann`](../blob/master/src/melee/it/items/ittarucann.c)|`0 B`|`6.66 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itmball`](../blob/master/src/melee/it/items/itmball.c)|`0 B`|`2.19 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itlgunray`](../blob/master/src/melee/it/items/itlgunray.c)|`0 B`|`1.92 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/it/items/itlgunray`](../blob/master/src/melee/it/items/itlgunray.c)|`0 B`|`1.92 KB`|`0%`|:x:|`@bbr0n`|[AaronB-Hub](../commits?author=AaronB-Hub)
 [`melee/it/items/itstarrodstar`](../blob/master/src/melee/it/items/itstarrodstar.c)|`0 B`|`1.29 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itsscopebeam`](../blob/master/src/melee/it/items/itsscopebeam.c)|`0 B`|`1.52 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itlgunbeam`](../blob/master/src/melee/it/items/itlgunbeam.c)|`0 B`|`2.15 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/it/items/itlgunbeam`](../blob/master/src/melee/it/items/itlgunbeam.c)|`0 B`|`2.15 KB`|`0%`|:x:|`@bbr0n`|[AaronB-Hub](../commits?author=AaronB-Hub)
 [`melee/it/items/ithammerhead`](../blob/master/src/melee/it/items/ithammerhead.c)|`0 B`|`1.23 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itlipstickspore`](../blob/master/src/melee/it/items/itlipstickspore.c)|`0 B`|`1.59 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itfflowerflame`](../blob/master/src/melee/it/items/itfflowerflame.c)|`2.43 KB`|`2.43 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
