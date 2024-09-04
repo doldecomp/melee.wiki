@@ -355,7 +355,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/gr/grdatfiles`](../blob/master/src/melee/gr/grdatfiles.c)|`1.52 KB`|`1.52 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/granime`](../blob/master/src/melee/gr/granime.c)|`2.02 KB`|`8.74 KB`|`23.17%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grmaterial`](../blob/master/src/melee/gr/grmaterial.c)|`1.8 KB`|`3.86 KB`|`46.58%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/grlib`](../blob/master/src/melee/gr/grlib.c)|`2.05 KB`|`2.51 KB`|`81.66%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/gr/grlib`](../blob/master/src/melee/gr/grlib.c)|`2.51 KB`|`2.51 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grdynamicattr`](../blob/master/src/melee/gr/grdynamicattr.c)|`736 B`|`736 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grzakogenerator`](../blob/master/src/melee/gr/grzakogenerator.c)|`0 B`|`3.11 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grfzerocar`](../blob/master/src/melee/gr/grfzerocar.c)|`0 B`|`3.02 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
