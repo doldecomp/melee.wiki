@@ -793,7 +793,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`sysdolphin/baselib/displayfunc`](../blob/master/src/sysdolphin/baselib/displayfunc.c)|`5.54 KB`|`5.54 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/initialize`](../blob/master/src/sysdolphin/baselib/initialize.c)|`2.63 KB`|`2.63 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/video`](../blob/master/src/sysdolphin/baselib/video.c)|`4.37 KB`|`4.37 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
-[`sysdolphin/baselib/controller`](../blob/master/src/sysdolphin/baselib/controller.c)|`484 B`|`5.88 KB`|`8.24%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`sysdolphin/baselib/controller`](../blob/master/src/sysdolphin/baselib/controller.c)|`484 B`|`5.88 KB`|`8.24%`|:x:|`@werewolf.zip`|[PsiLupan](../commits?author=psilupan)
 [`sysdolphin/baselib/rumble`](../blob/master/src/sysdolphin/baselib/rumble.c)|`2.47 KB`|`2.47 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/spline`](../blob/master/src/sysdolphin/baselib/spline.c)|`96 B`|`2.27 KB`|`4.23%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/mtx`](../blob/master/src/sysdolphin/baselib/mtx.c)|`5.23 KB`|`5.23 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
