@@ -617,7 +617,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/it/items/itmasterhandlaser`](../blob/master/src/melee/it/items/itmasterhandlaser.c)|`0 B`|`1.95 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itmasterhandbullet`](../blob/master/src/melee/it/items/itmasterhandbullet.c)|`0 B`|`1.16 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itcrazyhandbomb`](../blob/master/src/melee/it/items/itcrazyhandbomb.c)|`0 B`|`1.1 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itcoin`](../blob/master/src/melee/it/items/itcoin.c)|`4.09 KB`|`4.09 KB`|`100%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/it/items/itcoin`](../blob/master/src/melee/it/items/itcoin.c)|`4.09 KB`|`4.09 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itkirby_2F23`](../blob/master/src/melee/it/items/itkirby_2F23.c)|`0 B`|`1.31 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/it_2F28`](../blob/master/src/melee/it/items/it_2F28.c)|`0 B`|`820 B`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/it_2F2B`](../blob/master/src/melee/it/items/it_2F2B.c)|`412 B`|`412 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
