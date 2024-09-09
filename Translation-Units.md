@@ -481,7 +481,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/it/items/itharisen`](../blob/master/src/melee/it/items/itharisen.c)|`0 B`|`1.38 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itfflower`](../blob/master/src/melee/it/items/itfflower.c)|`2.33 KB`|`2.33 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itkinoko`](../blob/master/src/melee/it/items/itkinoko.c)|`936 B`|`936 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itdkinoko`](../blob/master/src/melee/it/items/itdkinoko.c)|`0 B`|`908 B`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/it/items/itdkinoko`](../blob/master/src/melee/it/items/itdkinoko.c)|`908 B`|`908 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/ithammer`](../blob/master/src/melee/it/items/ithammer.c)|`1.49 KB`|`1.49 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itwstar`](../blob/master/src/melee/it/items/itwstar.c)|`0 B`|`1.87 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itscball`](../blob/master/src/melee/it/items/itscball.c)|`752 B`|`752 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
