@@ -120,7 +120,7 @@ The first two commands use the `-c` flag to invoke just the compiler and output 
 
 To make the last point more clear, here's an example with the same functions `adder` and `call_adder` from above, but we're looking at the disassembly of the machine code from the resulting _object files_:
 
-```
+```c
 int adder(int a, int b)
 {
     return a + b;
