@@ -168,7 +168,7 @@ It's identical to the code in the executable, with only two differences:
 and that's because the linker actually does gain the ability to delete a function in the linking stage if it sees that no object file actually calls it. Some other relevant tidbits:
 - If `adder` was in a different TU from `call_adder`, then `call_adder` would generate exactly how it does in the first version with auto inlining disabled, because the compiler now can't see what `adder` is when compiling `call_adder`.
 - If I had used the `static` keyword on `adder`, which (when used on a function) means you're telling the compiler that no other TU uses that function, then the compiler would have actually been able to delete the machine code in the object file for that function _before_ the linking stage. This is why you get a _linker_ error when calling a function from another TU that has the `static` keyword instead of a _compiler_ error. The compilation stage can't know there's a problem until it gets to linking!
-- The `inline` keyword has gained less and less relevance to compilers as they get "smarter" with their optimizations, with compilers even in the 2000s like MWCC often making the choice whether to inline a function or not regardless of the keyword's presence.
+- The `inline` keyword has gained less and less relevance to compilers as they get "smarter" with their optimizations, with compilers even in the 2000s like MWCC often making the choice whether to inline a function or not regardless of the keyword's presence. It still has some influence in MWCC and the codegen in Melee, however, and shouldn't be overlooked when working on a file.
 
 ## Aside on types of executables
 
