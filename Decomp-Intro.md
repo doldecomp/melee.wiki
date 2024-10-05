@@ -1,6 +1,6 @@
 # Intro to Matching Decompilation
 
-The goal of this document is to present a holistic overview of the decomp scene and how the process of decompilation works, hopefully allowing someone who has close to zero knowledge of decomp to quickly get up to speed and to gain the confidence to start contributing to projects. This guide currently focuses on Melee for now, but most of the information in this section is useful to all GameCube and Wii projects. And, as always, reach out on the [Discord server](https://discord.gg/hKx3FJJgrV) if you have any questions or comments!
+The goal of this document is to present a holistic overview of the decomp scene and how the process of decompilation works, hopefully allowing someone who has close to zero knowledge of decomp to quickly get up to speed and gain the confidence to start contributing to projects. I'll also be walking you through how to use the web-based decomp.me to decompile your first function, with no external programs or downloads required. This guide currently focuses on Melee for now, but most of the information in this section is useful to all GameCube and Wii projects. And, as always, reach out on the [Discord server](https://discord.gg/hKx3FJJgrV) if you have any questions or comments!
 
 ## Prerequisites
 
@@ -181,15 +181,91 @@ Of course executable size isn't the _only_ reason a developer might opt to use a
 
 ## The decomp process
 
-Now we can finally bring it around and talk about how the decompilation process works. Here is a diagram of a Melee-like project with only one executable:
+Now we can finally bring it around and talk about how the decompilation process works. To explain it visually, basically, we have this:
 
-(add diagram)
+```mermaid
+flowchart LR
+    A["???"]-->A1["???"]
+    subgraph "Compiler (MWCC)"
+    A1
+    end
+    A1-->A2["???"]
+    A2-->L["???"]
+    subgraph "Linker (MWCC)"
+    L
+    end
+    L-->F[main.dol]
+    subgraph Melee disc
+    F
+    end
+```
 
-So we want to write C code and run it through the original compiler that the HAL Laboratory devs used to produce more or less the same object files that get linked by the original linker into a bit-for-bit recreation of the executable, and all we have is the executable and compiler.
+and we want to end up with this:
+
+```mermaid
+flowchart LR
+    A[file_a.c]-->A1[Compile file_a.c]
+    B[file_b.c]-->B1[Compile file_b.c]
+    C[file_c.c]-->C1[Compile file_c.c]
+    D[file_d.c]-->D1[Compile file_d.c]
+    subgraph "Compiler (MWCC)"
+    A1
+    B1
+    C1
+    D1
+    end
+    A1-->A2[file_a.o]
+    B1-->B2[file_b.o]
+    C1-->C2[file_c.o]
+    D1-->D2[file_d.o]
+    A2-->L[Link into executable]
+    B2-->L
+    C2-->L
+    D2-->L
+    subgraph "Linker (MWCC)"
+    L
+    end
+    L-->F[main.dol]
+    subgraph Melee disc
+    F
+    end
+```
+
+and in order to do that, we do this:
+
+```mermaid
+flowchart LR
+    F[main.dol] --> L[Split into object files]
+    subgraph "&quot;Un&quot;-linker (dtk)"
+    L
+    end
+    L --> A2[file_a.o]
+    L --> B2[file_b.o]
+    L --> C2[file_c.o]
+    L --> D2[file_d.o]
+    subgraph "&quot;De&quot;-compiler (m2c, you)"
+    A1
+    B1
+    C1
+    D1
+    end
+    A2-->A1[Decomp file_a.o]
+    B2-->B1[Decomp file_b.o]
+    C2-->C1[Decomp file_c.o]
+    D2-->D1[Decomp file_d.o]
+    A1 --> A[file_a.c]
+    B1 --> B[file_b.c]
+    C1 --> C[file_c.c]
+    D1 --> D[file_d.c]
+```
+
+So we have the executable and the compiler/linker, and we want to write C code and run it through the original compiler that the HAL Laboratory devs used to produce more or less the same object files that get linked by the original linker into a bit-for-bit recreation of the executable.
 
 Our first step would be to "undo" the linking step and produce ad hoc object files that are _similar_ to what the Melee devs had, but as you saw earlier with function inlining, we can't losslessly restore what the original objects might have looked like from the executable alone. Primarily this process involves identifying _splits_ where one object file begins and another ends, creating _symbols_ for every function and global variable, and changing opcodes that reference constant addresses like the `bl  ->0x802d8618` back into a label. This is a bit of work depending on the compiler (especially if you don't have debug symbols or a similar game's code to work off of), but with PowerPC and Metrowerks specifically, it isn't that hard. It's fairly simple to programmatically analyze an executable of this type and guess where splits, functions, and global variables are with a high degree of confidence, which is exactly what the program [dtk](https://github.com/encounter/decomp-toolkit) does. Some other asides on this topic:
 - Whenever you write `x = 0.0f` or `y = 1.0f` in a TU, that floating point value has to get saved in the object file somewhere. A very fortunate aspect of the Metrowerks linker is that if it encounters multiple object files that have, say, 0.0f or 1.0f defined in them, it doesn't try to remove, or _deduplicate_ these extra values and instead just packs them together as-is, allowing us to identify where a TU might start by looking for each 0.0f or 1.0f.
 - I mentioned in the functions section how `adder` can only get inlined into `call_adder()` if both were part of the same TU. This is because typically it's not the linker's role to perform optimizations, but if you were to turn on what is called _link-time optimization_ on a modern compiler, heuristics like inlining only being an inner-TU operation and object files being similar to the final executable become false. It suddenly becomes massively harder to approach a decomp with this enabled, and this is why decompiling the latest version 1.6.0 of Breath of the Wild, for instance, is considered [a lost cause](https://botw.link/about#why-not-decompile-160).
 
-But anyways, from there, as the initial Melee beginner's guide goes over, all we have to do now is write C code with the proper compiler settings that compiles into a matching copy of these object files, and if we can repeat that for the entire program, we will have our "matching" decomp. All of the groundwork laying and difficult stuff has been (mostly) solved, and the only thing we need right now is the gruntwork of matching. The rest of this article will concern this process, and now that you are hopefully better-informed as to the inner workings of the decomp process, it should start making a lot more intuitive sense.
+The next step, which is where we are today, is to produce C code that compiles into a matching copy of these object files. It is arguably the most difficult part of completing a decomp project due to the sheer amount of code that goes into a game and the time it takes to make sure functions match exactly. It's one of the reasons this guide and sites like decomp.me exist: to make it easy for many people to collaboratively take on this problem. The rest of this article will concern this process and show you how to contribute to the decomp, and now that you are hopefully better-informed as to the inner workings of the decomp process, you'll be able to approach this with a lot better intuition.
+
+## How to decomp
 
