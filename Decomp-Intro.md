@@ -1,14 +1,5 @@
 # Intro to Matching Decompilation
 
-TODO items:
-- Confirm I didn't make any inaccurate claims, especially for the "types of executables" and "decomp process" section which I kinda just guessed on
-    - Should we just list the object file types instead of calling them DLLs?
-- Add diagram for decomp process (foxcam)
-- Clarify Melee compiler info, mention patch by Ninji
-- Explain why there are asm/ files in the repo, mention how dtk makes the updated ones when you set up the repo
-- Section in "decomp process" introducing the decompiler/m2c (foxcam)
-- Maybe a page on how to get a TU ready for a PR and what the different tests do?
-
 The goal of this document is to present a holistic overview of the decomp scene and how the process of decompilation works, hopefully allowing someone who has close to zero knowledge of decomp to quickly get up to speed and to gain the confidence to start contributing to projects. This guide currently focuses on Melee for now, but most of the information in this section is useful to all GameCube and Wii projects. And, as always, reach out on the [Discord server](https://discord.gg/hKx3FJJgrV) if you have any questions or comments!
 
 ## Prerequisites
