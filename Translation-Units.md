@@ -176,7 +176,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/ftstarrodswing`](../blob/master/src/melee/ft/ftstarrodswing.c)|`0 B`|`648 B`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftlipstickswing`](../blob/master/src/melee/ft/ftlipstickswing.c)|`0 B`|`608 B`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ft_0CDD`](../blob/master/src/melee/ft/ft_0CDD.c)|`1.3 KB`|`4.05 KB`|`32.18%`|:x:|`@bbr0n`|[AaronB-Hub](../commits?author=AaronB-Hub)
-[`melee/ft/ftattacks4combo`](../blob/master/src/melee/ft/ftattacks4combo.c)|`0 B`|`392 B`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/ftattacks4combo`](../blob/master/src/melee/ft/ftattacks4combo.c)|`0 B`|`392 B`|`0%`|:x:|`@bradenn44`|in-amber
 [`melee/ft/ft_0CEE`](../blob/master/src/melee/ft/ft_0CEE.c)|`356 B`|`1.83 KB`|`19.47%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftchangeparam`](../blob/master/src/melee/ft/ftchangeparam.c)|`0 B`|`8.02 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ft_0D14`](../blob/master/src/melee/ft/ft_0D14.c)|`212 B`|`58.45 KB`|`0.36%`|:x:|<!-- Discord -->|<!-- GitHub -->
