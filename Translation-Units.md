@@ -66,6 +66,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/ft_0877`](../blob/master/src/melee/ft/ft_0877.c)|`2.53 KB`|`2.53 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ft_0881`](../blob/master/src/melee/ft/ft_0881.c)|`144 B`|`4.35 KB`|`3.31%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ft_0892`](../blob/master/src/melee/ft/ft_0892.c)|`104 B`|`4.54 KB`|`2.29%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/ft_0892`](../blob/master/src/melee/ft/ft_08CC.c)|`208 B`|`17.99 KB`|`0.27%`|:x:|`@savestate`|[Savestate2A03](../commits?author=Savestate2A03)
 [`melee/ft/chara/ftCommon/ftCo_Wait`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Wait.c)|`516 B`|`516 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftwaitanim`](../blob/master/src/melee/ft/ftwaitanim.c)|`272 B`|`864 B`|`31.48%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Attack1`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Attack1.c)|`2.54 KB`|`2.54 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
