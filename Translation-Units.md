@@ -131,7 +131,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/chara/ftCommon/ftCo_09F7`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_09F7.c)|`176 B`|`2.32 KB`|`7.57%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftMario/ftMr_Strings`](../blob/master/src/melee/ft/chara/ftMario/ftMr_Strings.c)|`0 B`|`0 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_0A01`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_0A01.c)|`8.83 KB`|`81.08 KB`|`10.89%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftCommon/ftCo_0B3E`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_0B3E.c)|`108 B`|`32.14 KB`|`0.34%`|:x:|`@ribbanya`|[ribbanya](../commits?author=ribbanya)
+[`melee/ft/chara/ftCommon/ftCo_0B3E`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_0B3E.c)|`108 B`|`32.14 KB`|`0.34%`|:x:||
 [`melee/ft/chara/ftCommon/ftCo_CaptureYoshi`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_CaptureYoshi.c)|`252 B`|`252 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_YoshiEgg`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_YoshiEgg.c)|`1.24 KB`|`1.97 KB`|`62.8%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_CaptureKoopa`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_CaptureKoopa.c)|`1.42 KB`|`1.42 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
@@ -350,7 +350,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/gm/gm_1601`](../blob/master/src/melee/gm/gm_1601.c)|`288 B`|`266.5 KB`|`0.11%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmtitle`](../blob/master/src/melee/gm/gmtitle.c)|`0 B`|`3.94 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmcamera`](../blob/master/src/melee/gm/gmcamera.c)|`276 B`|`5.21 KB`|`5.3%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gm_1A36`](../blob/master/src/melee/gm/gm_1A36.c)|`660 B`|`117.03 KB`|`0.56%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/gm/gm_1A36`](../blob/master/src/melee/gm/gm_1A36.c)|`660 B`|`117.03 KB`|`0.56%`|:x:|@ribbanya|ribbanya
 [`melee/gr/ground`](../blob/master/src/melee/gr/ground.c)|`14.68 KB`|`23.53 KB`|`62.41%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grdisplay`](../blob/master/src/melee/gr/grdisplay.c)|`96 B`|`1.07 KB`|`8.96%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grdatfiles`](../blob/master/src/melee/gr/grdatfiles.c)|`1.52 KB`|`1.52 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
