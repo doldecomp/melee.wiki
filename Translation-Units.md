@@ -37,7 +37,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/pl/plattack`](../blob/master/src/melee/pl/plattack.c)|`48 B`|`1.44 KB`|`3.34%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/pl/pltrick`](../blob/master/src/melee/pl/pltrick.c)|`0 B`|`2.99 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/pl/plbonus`](../blob/master/src/melee/pl/plbonus.c)|`48 B`|`20.03 KB`|`0.24%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/pl/plbonuslib`](../blob/master/src/melee/pl/plbonuslib.c)|`96 B`|`14.54 KB`|`0.66%`|:x:|``|[Avery-Brinkman](../commits?author=Avery-Brinkman)
+[`melee/pl/plbonuslib`](../blob/master/src/melee/pl/plbonuslib.c)|`6.65 KB`|`14.54 KB`|`45.76%`|:x:|``|[Avery-Brinkman](../commits?author=Avery-Brinkman)
 [`melee/pl/pl_040D`](../blob/master/src/melee/pl/pl_040D.c)|`0 B`|`3.74 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mp/mpcoll`](../blob/master/src/melee/mp/mpcoll.c)|`8.67 KB`|`46.32 KB`|`18.72%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mp/mplib`](../blob/master/src/melee/mp/mplib.c)|`720 B`|`54.68 KB`|`1.32%`|:x:|<!-- Discord -->|<!-- GitHub -->
