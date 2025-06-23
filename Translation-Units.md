@@ -534,10 +534,10 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/it/items/itsamusgrapple`](../blob/master/src/melee/it/items/itsamusgrapple.c)|`196 B`|`15.77 KB`|`1.24%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itseakchain`](../blob/master/src/melee/it/items/itseakchain.c)|`0 B`|`8.81 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itpeachexplode`](../blob/master/src/melee/it/items/itpeachexplode.c)|`40 B`|`468 B`|`8.55%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itpeachturnip`](../blob/master/src/melee/it/items/itpeachturnip.c)|`12 B`|`1.81 KB`|`0.66%`|:x:|`@Magblakmge`|darsilrod
+[`melee/it/items/itpeachturnip`](../blob/master/src/melee/it/items/itpeachturnip.c)|`1.81 KB`|`1.81 KB`|`100%`|:heavy_check_mark:||
 [`melee/it/items/itpeachparasol`](../blob/master/src/melee/it/items/itpeachparasol.c)|`984 B`|`984 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itpeachtoad`](../blob/master/src/melee/it/items/itpeachtoad.c)|`32 B`|`1.02 KB`|`3.14%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itpeachtoadspore`](../blob/master/src/melee/it/items/itpeachtoadspore.c)|`32 B`|`900 B`|`3.56%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/it/items/itpeachtoadspore`](../blob/master/src/melee/it/items/itpeachtoadspore.c)|`32 B`|`900 B`|`3.56%`|:x:|`@Magblakmge`|[Darío Silva](../commits?author=darsilrod)
 [`melee/it/items/itnessyoyo`](../blob/master/src/melee/it/items/itnessyoyo.c)|`0 B`|`7.19 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itluigifireball`](../blob/master/src/melee/it/items/itluigifireball.c)|`868 B`|`868 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itdrmariopill`](../blob/master/src/melee/it/items/itdrmariopill.c)|`32 B`|`4.22 KB`|`0.76%`|:x:|<!-- Discord -->|<!-- GitHub -->
