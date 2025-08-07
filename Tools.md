@@ -15,7 +15,7 @@ Command|Result
 Most of our tools are written in Python. Many of them are a part of our build system, [`dtk-template`](https://github.com/encounter/dtk-template/).
 
 ## Installing dependencies
-It's recommended that you create a [virtual environment](https://docs.python.org/3/library/venv.html) in your melee directory. If it's named `venv` or `.venv` it will be ignored by git.
+Python 3.12 is the minimum supported version for our scripts. It's recommended that you create a [virtual environment](https://docs.python.org/3/library/venv.html) in your melee directory. If it's named `venv` or `.venv` it will be ignored by git.
 
 If you are missing a Python module when executing one of our tools, look for that module's name in the `txt` files in the `/reqs` directory. Once you've found it, install the requirements with `pip`:
 ```
