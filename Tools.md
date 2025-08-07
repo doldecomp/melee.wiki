@@ -38,7 +38,7 @@ cargo run -rqp <package-name> -- [args]
 The flags are `-r` (release, not debug), `-q` (quiet, suppress output from cargo itself), and `-p` (package name, from the workspace). Refer to the [Cargo documentation](https://doc.rust-lang.org/cargo/commands/cargo-run.html) for further information. These tools can also be compiled into userspace binaries using [Cargo install](https://doc.rust-lang.org/cargo/commands/cargo-install.html).
 
 ## Renaming symbols
-To rename a symbol project-wide, run:
+To rename one or more symbols project-wide, run:
 ```
 cargo run -rqp melee-replace-symbols -- [args]
 ```
