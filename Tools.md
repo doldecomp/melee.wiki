@@ -3,7 +3,7 @@ Most helper scripts are located in `/tools`. Some are downloaded automatically b
 # Ninja targets
 Command|Result
 -|-
-`ninja`|Build `Matching` objects and link the `main.elf`
+`ninja`|Build `Matching` objects and link `main.elf`
 `ninja all_source`|Build `Matching` and `NonMatching` objects without linking
 `ninja diff`|If the DOL checksum is invalid, prints a diff of the mismatch
 `ninja baseline`|Sets the current state of function progress for later use with `changes` or `changes_all`. Stored in `build/GALE01/baseline.json`
