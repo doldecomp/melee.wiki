@@ -11,6 +11,25 @@ Command|Result
 `ninja changes_all`|Prints all functions whose progress has gone down since the baseline.
 `ninja -t clean`|Cleans (deletes) all files produced by Ninja. Generally it is preferably to delete `build/GALE01` instead.
 
+# Python tools
+Most of our tools are written in Python. Many of them are a part of our build system, [`dtk-template`](https://github.com/encounter/dtk-template/).
+
+## Installing dependencies
+It's recommended that you create a [virtual environment](https://docs.python.org/3/library/venv.html) in your melee directory. If it's named `venv` or `.venv` it will be ignored by git.
+
+If you are missing a Python module when executing one of our tools, look for that module's name in the `txt` files in the `/reqs` directory. Once you've found it, install the requirements with `pip`:
+```
+pip install -r reqs/misc.txt
+```
+
+## Generate stubs in headers and source files
+`/tools/scaffold.py` will fill a `.c` file with a doc comment, or a `.h` file with a placeholder declaration, for each function. Accepts multiple paths.
+
+### Example using bash substitution
+```sh
+tools/scaffold.py src/melee/gm/gm_1601.{c,h}
+```
+
 # Rust tools
 Several of our tools are built in Rust using the [Cargo workspaces](https://doc.rust-lang.org/book/ch14-03-cargo-workspaces.html) feature. To compile and run one of these tools, ensure Cargo is installed and then run:
 ```
