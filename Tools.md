@@ -14,14 +14,14 @@ Command|Result
 # Rust tools
 Several of our tools are built in Rust using the [Cargo workspaces](https://doc.rust-lang.org/book/ch14-03-cargo-workspaces.html) feature. To compile and run one of these tools, ensure Cargo is installed and then run:
 ```
-cargo run -rpq <package-name> -- [args]
+cargo run -rqp <package-name> -- [args]
 ```
 The flags are `-r` (release, not debug), `-q` (quiet, suppress output from cargo itself), and `-p` (package name, from the workspace). Refer to the [Cargo documentation](https://doc.rust-lang.org/cargo/commands/cargo-run.html) for further information. These tools can also be compiled into userspace binaries using [Cargo install](https://doc.rust-lang.org/cargo/commands/cargo-install.html).
 
 ## Replace symbols
 To rename a symbol project-wide, run:
 ```
-cargo run -rpq melee-replace-symbols -- [args]
+cargo run -rqp melee-replace-symbols -- [args]
 ```
 This tool takes a series of replacements in the form of `FROM:TO`. You can pass the path of a text file to receive input from, or "-" (or leave it empty) to receive from stdin.
 
