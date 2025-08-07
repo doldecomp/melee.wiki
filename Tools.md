@@ -16,7 +16,7 @@ Several of our tools are built in Rust using the [Cargo workspaces](https://doc.
 ```
 cargo run -rpq <package-name> -- [args]
 ```
-The flags are `-r` (release, not debug), `-p` (package, from the workspace), and `-q` (quiet, suppress output from cargo itself). Refer to the [Cargo documentation](https://doc.rust-lang.org/cargo/commands/cargo-run.html) for further information. These tools can also be compiled into userspace binaries using [Cargo install](https://doc.rust-lang.org/cargo/commands/cargo-install.html).
+The flags are `-r` (release, not debug), `-q` (quiet, suppress output from cargo itself), and `-p` (package name, from the workspace). Refer to the [Cargo documentation](https://doc.rust-lang.org/cargo/commands/cargo-run.html) for further information. These tools can also be compiled into userspace binaries using [Cargo install](https://doc.rust-lang.org/cargo/commands/cargo-install.html).
 
 ## Replace symbols
 To rename a symbol project-wide, run:
