@@ -22,7 +22,7 @@ If you are missing a Python module when executing one of our tools, look for tha
 pip install -r reqs/misc.txt
 ```
 
-## Generate stubs in headers and source files
+## Generating stubs in headers and source files
 `/tools/scaffold.py` will fill a `.c` file with a doc comment, or a `.h` file with a placeholder declaration, for each function. Accepts multiple paths.
 
 ### Example using bash substitution
@@ -37,7 +37,7 @@ cargo run -rqp <package-name> -- [args]
 ```
 The flags are `-r` (release, not debug), `-q` (quiet, suppress output from cargo itself), and `-p` (package name, from the workspace). Refer to the [Cargo documentation](https://doc.rust-lang.org/cargo/commands/cargo-run.html) for further information. These tools can also be compiled into userspace binaries using [Cargo install](https://doc.rust-lang.org/cargo/commands/cargo-install.html).
 
-## Replace symbols
+## Renaming symbols
 To rename a symbol project-wide, run:
 ```
 cargo run -rqp melee-replace-symbols -- [args]
