@@ -1,4 +1,4 @@
-Most helper scripts are located in `/tools`. Some are downloaded automatically by `ninja` (through `download_tool.py`, and these will appear in `/build/tools`.
+Most helper scripts are located in `/tools`. Some are downloaded automatically by `ninja` (through `download_tool.py`), and these will appear in `/build/tools`.
 
 # Ninja targets
 Command|Result
