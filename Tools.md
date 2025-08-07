@@ -23,7 +23,7 @@ To rename a symbol project-wide, run:
 ```
 cargo run -rpq melee-replace-symbols -- [args]
 ```
-This tool takes a series of replacements in the form of `FROM:TO`. You can pass the path of a text files to receive input from, or "-" (or leave it empty) to receive from stdin.
+This tool takes a series of replacements in the form of `FROM:TO`. You can pass the path of a text file to receive input from, or "-" (or leave it empty) to receive from stdin.
 
 ### Examples
 
