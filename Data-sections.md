@@ -6,4 +6,4 @@ Name|Description|Symbol size|`const`?|Initialized?|Usage
 `.rodata`|Read-only data|&gt; 8 bytes|:heavy_check_mark:|:heavy_check_mark:|Immutable structs, often happens with `Vec3`
 `.sdata2`|Small read-only data|&le; 8 bytes|:heavy_check_mark:|:heavy_check_mark:|Float literals, numeric constants
 `.bss`|Block starting symbol|&gt; 8 bytes|:x:|:x:|Structs and arrays that get their values at runtime (often from `.dat` files on disc)
-`.sbss`|Small block starting symbol|&le; 8 bytes|:x:|:x:|Uninitialized counter variables
+`.sbss`|Small block starting symbol|&le; 8 bytes|:x:|:x:|Uninitialized global counter variables
