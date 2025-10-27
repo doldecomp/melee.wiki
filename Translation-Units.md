@@ -227,7 +227,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/chara/ftLink/ftLk_SpecialHi`](../blob/master/src/melee/ft/chara/ftLink/ftLk_SpecialHi.c)|`1.25 KB`|`1.25 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftLink/ftLk_SpecialS`](../blob/master/src/melee/ft/chara/ftLink/ftLk_SpecialS.c)|`3.22 KB`|`3.22 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftLink/ftLk_SpecialN`](../blob/master/src/melee/ft/chara/ftLink/ftLk_SpecialN.c)|`3.83 KB`|`6.5 KB`|`58.95%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftKirby/ftKb_Init`](../blob/master/src/melee/ft/chara/ftKirby/ftKb_Init.c)|`7.37 KB`|`127.51 KB`|`5.78%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/chara/ftKirby/ftKb_Init`](../blob/master/src/melee/ft/chara/ftKirby/ftKb_Init.c)|`7.37 KB`|`127.51 KB`|`5.78%`|:x:|<!-- Discord -->sanicz<!-- GitHub -->
 [`melee/ft/chara/ftDonkey/ftDk_Init`](../blob/master/src/melee/ft/chara/ftDonkey/ftDk_Init.c)|`1.34 KB`|`1.34 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftDonkey/ftDk_SpecialLw`](../blob/master/src/melee/ft/chara/ftDonkey/ftDk_SpecialLw.c)|`1.35 KB`|`1.35 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftDonkey/ftDk_SpecialS`](../blob/master/src/melee/ft/chara/ftDonkey/ftDk_SpecialS.c)|`944 B`|`944 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
