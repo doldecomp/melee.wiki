@@ -579,9 +579,9 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/it/items/ityoshistar`](../blob/master/src/melee/it/items/ityoshistar.c)|`928 B`|`928 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itpikachutjoltground`](../blob/master/src/melee/it/items/itpikachutjoltground.c)|`40 B`|`2.96 KB`|`1.35%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itpikachutjoltair`](../blob/master/src/melee/it/items/itpikachutjoltair.c)|`64 B`|`3.02 KB`|`2.12%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itsamusbomb`](../blob/master/src/melee/it/items/itsamusbomb.c)|`4 B`|`2.64 KB`|`0.15%`|:x:|@jellejurre|[jellejurre](../commits?author=jellejurre)
+[`melee/it/items/itsamusbomb`](../blob/master/src/melee/it/items/itsamusbomb.c)|`4 B`|`2.64 KB`|`0.15%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itsamuschargeshot`](../blob/master/src/melee/it/items/itsamuschargeshot.c)|`76 B`|`3.51 KB`|`2.16%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itsamusmissile`](../blob/master/src/melee/it/items/itsamusmissile.c)|`0 B`|`3.71 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/it/items/itsamusmissile`](../blob/master/src/melee/it/items/itsamusmissile.c)|`0 B`|`3.71 KB`|`0%`|:x:|@jellejurre|[jellejurre](../commits?author=jellejurre)
 [`melee/it/items/itsamusgrapple`](../blob/master/src/melee/it/items/itsamusgrapple.c)|`196 B`|`15.77 KB`|`1.24%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itseakchain`](../blob/master/src/melee/it/items/itseakchain.c)|`0 B`|`8.81 KB`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itpeachexplode`](../blob/master/src/melee/it/items/itpeachexplode.c)|`468 B`|`468 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
