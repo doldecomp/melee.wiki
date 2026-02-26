@@ -397,7 +397,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/ftbosslib`](../blob/master/src/melee/ft/ftbosslib.c)|`3.86 KB`|`3.86 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmmain_lib`](../blob/master/src/melee/gm/gmmain_lib.c)|`5.5 KB`|`12.53 KB`|`43.9%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmmain`](../blob/master/src/melee/gm/gmmain.c)|`1.18 KB`|`1.18 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gm_1601`](../blob/master/src/melee/gm/gm_1601.c)|`13.73 KB`|`44.15 KB`|`31.1%`|:x:|`@jurrejelle`|[jurrejelle](../commits?author=jurrejelle)
+[`melee/gm/gm_1601`](../blob/master/src/melee/gm/gm_1601.c)|`13.73 KB`|`44.15 KB`|`31.1%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_16AE`](../blob/master/src/melee/gm/gm_16AE.c)|`13.51 KB`|`17.22 KB`|`78.43%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_16F1`](../blob/master/src/melee/gm/gm_16F1.c)|`8.2 KB`|`20.72 KB`|`39.57%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmresult`](../blob/master/src/melee/gm/gmresult.c)|`3.24 KB`|`13.49 KB`|`24.05%`|:x:|<!-- Discord -->|<!-- GitHub -->
@@ -706,7 +706,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/it/items/itoldkuri`](../blob/master/src/melee/it/items/itoldkuri.c)|`1.74 KB`|`4.39 KB`|`39.62%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itmato`](../blob/master/src/melee/it/items/itmato.c)|`288 B`|`288 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itheiho`](../blob/master/src/melee/it/items/itheiho.c)|`5.14 KB`|`5.14 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itlikelike`](../blob/master/src/melee/it/items/itlikelike.c)|`2.04 KB`|`11.38 KB`|`17.93%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`melee/it/items/itlikelike`](../blob/master/src/melee/it/items/itlikelike.c)|`2.04 KB`|`11.38 KB`|`17.93%`|:x:|@JurreJelle|@JurreJelle
 [`melee/it/items/itnokonoko`](../blob/master/src/melee/it/items/itnokonoko.c)|`5.28 KB`|`5.28 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itzgshell`](../blob/master/src/melee/it/items/itzgshell.c)|`3.23 KB`|`10.16 KB`|`31.77%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itzrshell`](../blob/master/src/melee/it/items/itzrshell.c)|`696 B`|`696 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
