@@ -43,9 +43,9 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/mp/mpcoll`](../blob/master/src/melee/mp/mpcoll.c)|`42.9 KB`|`46.32 KB`|`92.63%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mp/mplib`](../blob/master/src/melee/mp/mplib.c)|`26.97 KB`|`54.68 KB`|`49.33%`|:x:|<!-- Discord -->|<!-- GitHub -->
 [`melee/mp/mpisland`](../blob/master/src/melee/mp/mpisland.c)|`1.33 KB`|`3.52 KB`|`37.73%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`melee/ef/eflib`](../blob/master/src/melee/ef/eflib.c)|`3.8 KB`|`18.72 KB`|`20.27%`|:x:|@Savestate|[`Savestate2A03`](https://github.com/Savestate2A03)
+[`melee/ef/eflib`](../blob/master/src/melee/ef/eflib.c)|`18.72 KB`|`18.72 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ef/efsync`](../blob/master/src/melee/ef/efsync.c)|`0 B`|`8.08 KB`|`0%`|:x:|@Savestate|[`Savestate2A03`](https://github.com/Savestate2A03)
-[`melee/ef/ef_061D`](../blob/master/src/melee/ef/ef_061D.c)|`0 B`|`7.1 KB`|`0%`|:x:|@Savestate|[`Savestate2A03`](https://github.com/Savestate2A03)
+[`melee/ef/ef_061D`](../blob/master/src/melee/ef/ef_061D.c)|`7.1 KB`|`7.1 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ef/efasync`](../blob/master/src/melee/ef/efasync.c)|`1.16 KB`|`16.51 KB`|`7%`|:x:|@Savestate|[`Savestate2A03`](https://github.com/Savestate2A03)
 [`melee/ft/fighter`](../blob/master/src/melee/ft/fighter.c)|`25.16 KB`|`25.16 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftanim`](../blob/master/src/melee/ft/ftanim.c)|`13.36 KB`|`13.36 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
