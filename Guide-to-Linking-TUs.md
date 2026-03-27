@@ -53,6 +53,8 @@ So we have to fix the data section, and remove the sbss section from our version
 
 To check where the last stragglers are missing, I set "Function relocation diffs" to "Name or Address", which shows me where the issues lie. 
 
+<img src="https://files.jellejurre.dev/ShareX/Screenshot_20260327_204710.png" width="400" />
+
 In this case the sbss area was created by another non-inlined float.
 
 <img src="https://files.jellejurre.dev/ShareX/Screenshot_20260327_194348.png" width="600" />
