@@ -77,7 +77,9 @@ For some other examples of issues I encountered while working on other files and
 
 Now every section has (100%) next to its name (the remaining % in the \[section\]-0 fields is due to missing trailing zero bytes at the end, this is due to alignment and can be ignored).
 
-This means we can try linking it. We do this by finding its entry in configure.py and setting the entry from NonMatching to Matching.
+This means we can try linking it.
+
+We do this by finding its entry in configure.py and setting the entry from NonMatching to Matching.
 
 <img src="https://files.jellejurre.dev/ShareX/Screenshot_20260327_204024.png" width="600" />
 
