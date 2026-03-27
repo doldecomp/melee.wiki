@@ -1,6 +1,6 @@
 # Example of linking a TU
 
-Note that, like decompiling, this journey will be different for every TU, this is just an example of what I did for this itsonans.c
+Note that, like decompiling, this journey will be different for every TU, this is just an example of what I did for itsonans.c
 
 ## Step 1: Make sure all functions match
 
