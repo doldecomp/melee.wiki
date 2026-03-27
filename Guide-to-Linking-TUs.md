@@ -67,7 +67,7 @@ The last issue was one variable in the data table not matching perfectly:
 
 This was fixed by turning the anim_id from 2 into -1
 
-For some other examples of issues I encountered and how to fix them, check the "Other Issues" section.
+For some other examples of issues I encountered and how to fix them, check the [Other Issues](#other-issues) section.
 
 ## Step 6: Linking and applying
 
