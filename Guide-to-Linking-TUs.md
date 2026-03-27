@@ -16,7 +16,7 @@ In this case, all imports are needed, but this isn't always the case, so it is g
 
 ## Step 3: Map the fields
 
-We want to map all the fields we need (left) to all the fields that we have (right)
+We want to map all the fields we need (left) to all the fields that we have (right) so that we know what is actually missing/wrong.
 
 You can do so by clicking a field if it doesn't have a percentage next to it, and then clicking the field on the right with the highest percentage. 
 (Note that if the target is in a different section, it won't map. This is okay)
