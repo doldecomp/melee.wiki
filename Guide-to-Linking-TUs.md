@@ -97,6 +97,8 @@ If your functions all have 100% next to them, but the .text section still isn't 
 
 ### Data section not yet carved:
 
+(Note:this one doesn't stop it from being linked, but it does make it harder to see what's going on. If this isn't fixed, the ninja apply step will fix it for you)
+
 If you have one section that you think contains multiple variables, you might still have to carve them out.
 One example of this is how I had to handle grFZeroCar:
 
