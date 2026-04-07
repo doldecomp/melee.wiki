@@ -6,6 +6,9 @@ If you need 8 fewer bytes in your stack size and your function contains an inlin
 Example:
 `gobj->hsd_obj` instead of `GET_JOBJ`
 
+<br>
+<br>
+
 ## Switching the register order of arithmetic operations
 If you have an arithmetic operation such as `a * (b - c)`, and you want to swap the register order of the *, you will have to store `b - c` in a variable. This will take up stack space, but is required to swap the register order.
 
@@ -15,11 +18,15 @@ tmp = b - c
 result = tmp * a
 ```
 
+<br>
+<br>
+
 ##  Two branches in a row
 This can be two things:
 - If it is after a comparison with a number, it is likely a switch statement
 - If it is after a comparison with another variable (and is of the format bgt b or something like that), it is likely a ternary. Try using the MIN, MAX or CLAMP defines, but if these don't work, create your own ternary
 Examples:
+
 ### Switch Statement:
 Instead of:
 ```
