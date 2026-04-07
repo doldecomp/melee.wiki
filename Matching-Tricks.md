@@ -6,7 +6,7 @@ If you need 8 fewer bytes in your stack size and your function contains an inlin
 Example:
 `gobj->hsd_obj` instead of `GET_JOBJ`
 
-### Switching the register order of arithmetic operations
+## Switching the register order of arithmetic operations
 If you have an arithmetic operation such as `a * (b - c)`, and you want to swap the register order of the *, you will have to store `b - c` in a variable. This will take up stack space, but is required to swap the register order.
 
 Example:
