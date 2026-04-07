@@ -4,6 +4,7 @@ In this section I invite anyone to put tricks they have found work during gettin
 If you need 8 fewer bytes in your stack size and your function contains an inline such as `GET_JOBJ`, you can get those 8 bytes by manually inlining
 
 Example:
+
 `gobj->hsd_obj` instead of `GET_JOBJ`
 
 <br>
@@ -13,6 +14,7 @@ Example:
 If you have an arithmetic operation such as `a * (b - c)`, and you want to swap the register order of the *, you will have to store `b - c` in a variable. This will take up stack space, but is required to swap the register order.
 
 Example:
+
 ```
 tmp = b - c
 result = tmp * a
@@ -25,6 +27,7 @@ result = tmp * a
 This can be two things:
 - If it is after a comparison with a number, it is likely a switch statement
 - If it is after a comparison with another variable (and is of the format bgt b or something like that), it is likely a ternary. Try using the MIN, MAX or CLAMP defines, but if these don't work, create your own ternary
+
 Examples:
 
 ### Switch Statement:
