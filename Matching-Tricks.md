@@ -15,7 +15,7 @@ If you have an arithmetic operation such as `a * (b - c)`, and you want to swap 
 
 Example:
 
-```
+```c
 tmp = b - c
 result = tmp * a
 ```
@@ -32,7 +32,7 @@ Examples:
 
 ### Switch Statement:
 Instead of:
-```
+```c
 if (lbl_80479A98.x4 < 3) {
     if (lbl_80479A98.x4 < 0) {
     } else {
@@ -53,7 +53,7 @@ switch (lbl_80479A98.x4) {
 
 ### Ternary:
 Instead of:
-```
+```c
 var_r4 = lbl_80479A98.xC;
 temp_r0 = lbl_80479A98.x8 - lbl_80479A98.x10;
 if (temp_r0 < var_r4) {
@@ -64,9 +64,28 @@ lbl_80479A98.x8 = var_r4;
 ```
 
 It is 
-```
+```c
 lbl_80479A98.x8 =
     ((lbl_80479A98.x8 - lbl_80479A98.x10) < (lbl_80479A98.xC))
        ? (lbl_80479A98.xC)
        : (lbl_80479A98.x8 - lbl_80479A98.x10);
 ```
+
+## Struct assignment
+
+When copying multiple contiguous fields, MWCC uses int stores/loads, regardless of the types of the fields being copied. So these expressions produce different assembly:
+
+```c
+// uses stw/lwz
+Vec3 v = foo;
+
+// uses stfs/lfs
+Vec3 v;
+v.x = foo.x;
+v.y = foo.y;
+v.z = foo.z;
+```
+
+## Loop unrolling
+
+MWCC only unrolls loops if the counter is exactly type `int` -- it will *not* work for `s32`, even though these should be equivalent.
