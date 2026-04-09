@@ -793,7 +793,7 @@ File|Matched|Total|%|:grey_question:|Assignee<br>Discord|Assignee<br>GitHub
 [`MSL/math_1`](../blob/master/src/MSL/math_1.c)|`164 B`|`164 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`MSL/trigf`](../blob/master/src/MSL/trigf.c)|`1 KB`|`1 KB`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`MSL/math_data`](../blob/master/src/MSL/math_data.c)|`0 B`|`0 B`|`100%`|:x:|<!-- Discord -->|<!-- GitHub -->
-[`MSL/math`](../blob/master/src/MSL/math.c)|`0 B`|`364 B`|`0%`|:x:|<!-- Discord -->|<!-- GitHub -->
+[`MSL/math`](../blob/master/src/MSL/math.c)|`0 B`|`364 B`|`0%`|:x:|squatchthegiant|sv4u
 [`MetroTRK/mainloop`](../blob/master/src/MetroTRK/mainloop.c)|`360 B`|`360 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`MetroTRK/nubevent`](../blob/master/src/MetroTRK/nubevent.c)|`604 B`|`604 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
 [`MetroTRK/nubinit`](../blob/master/src/MetroTRK/nubinit.c)|`404 B`|`404 B`|`100%`|:heavy_check_mark:|<!-- Discord -->|<!-- GitHub -->
