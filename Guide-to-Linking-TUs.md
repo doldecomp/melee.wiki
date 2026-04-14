@@ -133,4 +133,4 @@ If it is the sdata2 section, it is the order in the file that the floats are use
 
 ### Multiple instances of values
 
-If your TU has multiple instances of 0.0f, 1.0f or 0x4330000080000000, you might have an improperly split file. To fix this, you would have to find the location in the file after which the second set of variables is used, and put them in a new file. You would then have to add the file to configure.py, and edit splits.txt to describe which memory regions are mapped to this file.
+If your TU has multiple instances of 0.0f, 1.0f or 0x4330000080000000, you might have an improperly split file. To fix this, you would have to find the function after which the second set of variables is used, and put these functions, their declarations (in the .h file), the static variables they use, etc. in a new file. You would then have to add the file to configure.py, and edit splits.txt to describe which memory regions are mapped to this file.
