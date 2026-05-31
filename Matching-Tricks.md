@@ -89,3 +89,20 @@ v.z = foo.z;
 ## Loop unrolling
 
 MWCC only unrolls loops if the counter is exactly type `int` -- it will *not* work for `s32`, even though these should be equivalent.
+
+## matching swapped fcmpu 0.0f
+`if(v != 0.0f)`
+```
+ 1bb8:    lfs     f1,grI1_804DB5C8@sda21(0) // 0.0f
+ 1bbc:    lfs     f2,0xf0(r31) // variable, v
+ 1bc0:    fcmpu   cr0,f2,f1 // cmp both
+```
+
+`if(v)`
+```
+ 1bb8:    lfs     f1,grI1_804DB5C8@sda21(0) // 0.0f
+ 1bbc:    lfs     f2,0xf0(r31) // variable, v
+ 1bc0:    fcmpu   cr0,f1,f2 // cmp both
+```
+
+
