@@ -1,3 +1,88 @@
+General matching tips that are broadly applicable:
+
+## Repeated code is usually a for loop
+e.g.
+```
+do_stuff(arg)
+if(bla){
+    do_thing2[i]
+}
+i++
+do_stuff(arg)
+if(bla){
+    do_thing2[i]
+}
+i++
+do_stuff(arg)
+if(bla){
+    do_thing2[i]
+}
+```
+is probably
+```
+for(i=0;i<3;i++){
+    do_stuff(arg)
+    if(bla){
+        do_thing2[i]
+    }
+}
+```
+
+## Avoid pointer math
+Even if it matches, stuff like
+`((u8*) obj) + offset` should likely be rewritten into `obj->xOffset` where xOffset is a struct member at offset and
+`((u8*) obj) + offset + offset2 * index` should likely be rewritten into `obj->xOffset[index]` where xOffset is a struct member and an array of elements of size offset2
+
+## Jobj.h
+anytime you see "jobj.h" it's an inline from jobj.h
+e.g. instead of 
+```
+            digit_jobj = state->jobjs[i];
+            if (digit_jobj == NULL) {
+                __assert("jobj.h", 993, "jobj");
+            }
+            state->translation_x[i] = digit_jobj->translate.x;
+```
+you should look for the value of 993 in the jobj.h file, find that that corresponds to 
+```
+static inline f32 HSD_JObjGetTranslationX(HSD_JObj* jobj)
+{
+    HSD_ASSERT(993, jobj);
+    return jobj->translate.x;
+}
+```
+and change your code to
+```
+          state->translation_x[i] = HSD_JobjGetTranslationX(digit_jobj)
+```
+
+
+## __assert vs HSD_ASSERT
+Anytime you see __assert, it should be one ofthese macros:
+```
+#define HSD_ASSERT(line, cond)                                                \
+    ((cond) ? ((void) 0) : __assert(__FILE__, line, #cond))
+#define HSD_ASSERTMSG(line, cond, msg)                                        \
+    ((cond) ? ((void) 0) : __assert(__FILE__, line, msg))
+#define HSD_ASSERTREPORT(line, cond, ...)                                     \
+    ((cond) ? (void) 0                                                        \
+            : (OSReport(__VA_ARGS__), __assert(__FILE__, line, #cond)))
+```
+e.g. instead of 
+```
+if(!new){
+    __assert("aobj.c", 489, "new");
+}
+```
+it should be
+```
+HSD_ASSERT(489, new);
+```
+
+Same goes with HSD_ASSERTMSG and HSD_ASSERTREPORT
+
+
+# Matching Tricks
 In this section I invite anyone to put tricks they have found work during getting the last few % of a function.
 
 ## Stack padding with an inline
