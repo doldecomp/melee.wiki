@@ -194,7 +194,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## .text matched - data / linking left
 
-16 translation units
+15 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
@@ -212,12 +212,11 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`auto_11_804DBB60_sdata2`](../blob/master/src/auto_11_804DBB60_sdata2.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/if_2FC93`](../blob/master/src/melee/if/if_2FC93.c)|2.79&nbsp;KB|2.79&nbsp;KB|`100%`|`12.33%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/sfx/crowdsfx`](../blob/master/src/melee/sfx/crowdsfx.c)|3.36&nbsp;KB|3.36&nbsp;KB|`100%`|`68.42%`|<!-- Discord -->|<!-- GitHub -->
-[`sysdolphin/baselib/bytecode`](../blob/master/src/sysdolphin/baselib/bytecode.c)|5.64&nbsp;KB|5.64&nbsp;KB|`100%`|`75.86%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_40FF`](../blob/master/src/sysdolphin/baselib/hsd_40FF.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 
 ## Fully linked
 
-837 translation units
+838 translation units
 
 File|.text %|data %
 -|-|-
@@ -1042,6 +1041,7 @@ File|.text %|data %
 [`sysdolphin/baselib/shadow`](../blob/master/src/sysdolphin/baselib/shadow.c)|`100%`|`100%`
 [`sysdolphin/baselib/archive`](../blob/master/src/sysdolphin/baselib/archive.c)|`100%`|`100%`
 [`sysdolphin/baselib/random`](../blob/master/src/sysdolphin/baselib/random.c)|`100%`|`100%`
+[`sysdolphin/baselib/bytecode`](../blob/master/src/sysdolphin/baselib/bytecode.c)|`100%`|`100%`
 [`sysdolphin/baselib/class`](../blob/master/src/sysdolphin/baselib/class.c)|`100%`|`100%`
 [`sysdolphin/baselib/hash`](../blob/master/src/sysdolphin/baselib/hash.c)|`100%`|`100%`
 [`sysdolphin/baselib/debug`](../blob/master/src/sysdolphin/baselib/debug.c)|`100%`|`100%`
