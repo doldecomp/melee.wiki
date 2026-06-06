@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-179 translation units
+178 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
@@ -145,7 +145,6 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/it/items/itlinkbomb`](../blob/master/src/melee/it/items/itlinkbomb.c)|9.1&nbsp;KB|9.3&nbsp;KB|`97.85%`|`79.31%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itlinkboomerang`](../blob/master/src/melee/it/items/itlinkboomerang.c)|7.28&nbsp;KB|9.82&nbsp;KB|`74.18%`|`62.96%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itlinkhookshot`](../blob/master/src/melee/it/items/itlinkhookshot.c)|12.32&nbsp;KB|22.9&nbsp;KB|`53.78%`|`58.33%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itlinkarrow`](../blob/master/src/melee/it/items/itlinkarrow.c)|7.76&nbsp;KB|8.9&nbsp;KB|`87.15%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itseakneedlethrown`](../blob/master/src/melee/it/items/itseakneedlethrown.c)|5.26&nbsp;KB|6.95&nbsp;KB|`75.71%`|`4%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itpikachuthunder`](../blob/master/src/melee/it/items/itpikachuthunder.c)|1.44&nbsp;KB|1.91&nbsp;KB|`75.68%`|`66.67%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itsamusmissile`](../blob/master/src/melee/it/items/itsamusmissile.c)|3.28&nbsp;KB|3.71&nbsp;KB|`88.47%`|`27.78%`|<!-- Discord -->|<!-- GitHub -->
@@ -169,7 +168,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ty/tyfigupon`](../blob/master/src/melee/ty/tyfigupon.c)|1.3&nbsp;KB|14.38&nbsp;KB|`9.01%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ty/tydisplay`](../blob/master/src/melee/ty/tydisplay.c)|6.83&nbsp;KB|18.12&nbsp;KB|`37.7%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/vi/vi0401`](../blob/master/src/melee/vi/vi0401.c)|692&nbsp;B|1.73&nbsp;KB|`39.95%`|`70.27%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/vi/vi0501`](../blob/master/src/melee/vi/vi0501.c)|1.19&nbsp;KB|1.84&nbsp;KB|`64.71%`|`41.18%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/vi/vi0501`](../blob/master/src/melee/vi/vi0501.c)|1.19&nbsp;KB|1.84&nbsp;KB|`64.71%`|`76.47%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/vi/vi0502`](../blob/master/src/melee/vi/vi0502.c)|340&nbsp;B|1.47&nbsp;KB|`23.16%`|`12.5%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/vi/vi1201v1`](../blob/master/src/melee/vi/vi1201v1.c)|952&nbsp;B|2.86&nbsp;KB|`33.24%`|`6.25%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/vi/vi1201v2`](../blob/master/src/melee/vi/vi1201v2.c)|1.46&nbsp;KB|3.16&nbsp;KB|`46.02%`|`6.06%`|<!-- Discord -->|<!-- GitHub -->
@@ -216,7 +215,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## Fully linked
 
-838 translation units
+839 translation units
 
 File|.text %|data %
 -|-|-
@@ -749,6 +748,7 @@ File|.text %|data %
 [`melee/it/items/itkirbycutterbeam`](../blob/master/src/melee/it/items/itkirbycutterbeam.c)|`100%`|`100%`
 [`melee/it/items/itfoxlaser`](../blob/master/src/melee/it/items/itfoxlaser.c)|`100%`|`100%`
 [`melee/it/items/itfoxillusion`](../blob/master/src/melee/it/items/itfoxillusion.c)|`100%`|`100%`
+[`melee/it/items/itlinkarrow`](../blob/master/src/melee/it/items/itlinkarrow.c)|`100%`|`100%`
 [`melee/it/items/itnesspkfire`](../blob/master/src/melee/it/items/itnesspkfire.c)|`100%`|`100%`
 [`melee/it/items/itnesspkfirepillar`](../blob/master/src/melee/it/items/itnesspkfirepillar.c)|`100%`|`100%`
 [`melee/it/items/itnesspkflash`](../blob/master/src/melee/it/items/itnesspkflash.c)|`100%`|`100%`
