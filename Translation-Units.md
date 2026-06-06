@@ -121,10 +121,10 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/mn/mnstagesw`](../blob/master/src/melee/mn/mnstagesw.c)|1.7&nbsp;KB|7.01&nbsp;KB|`24.2%`|`21.88%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnname`](../blob/master/src/melee/mn/mnname.c)|6.36&nbsp;KB|15.45&nbsp;KB|`41.16%`|`0%`|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
 [`melee/mn/mnnamenew`](../blob/master/src/melee/mn/mnnamenew.c)|3.63&nbsp;KB|14.64&nbsp;KB|`24.77%`|`0%`|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
-[`melee/mn/mndiagram`](../blob/master/src/melee/mn/mndiagram.c)|5.61&nbsp;KB|20.5&nbsp;KB|`27.38%`|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mndiagram2`](../blob/master/src/melee/mn/mndiagram2.c)|2.84&nbsp;KB|8.55&nbsp;KB|`33.26%`|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mndiagram3`](../blob/master/src/melee/mn/mndiagram3.c)|712&nbsp;B|6.43&nbsp;KB|`11.07%`|`5.88%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mnvibration`](../blob/master/src/melee/mn/mnvibration.c)|2.92&nbsp;KB|7.69&nbsp;KB|`37.98%`|`77.91%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/mn/mndiagram`](../blob/master/src/melee/mn/mndiagram.c)|5.61&nbsp;KB|20.5&nbsp;KB|`27.38%`|`0%`|@itsgrimetime|[itsgrimetime](../commits?author=itsgrimetime)
+[`melee/mn/mndiagram2`](../blob/master/src/melee/mn/mndiagram2.c)|2.84&nbsp;KB|8.55&nbsp;KB|`33.26%`|`0%`|@itsgrimetime|[itsgrimetime](../commits?author=itsgrimetime)
+[`melee/mn/mndiagram3`](../blob/master/src/melee/mn/mndiagram3.c)|712&nbsp;B|6.43&nbsp;KB|`11.07%`|`5.88%`|@itsgrimetime|[itsgrimetime](../commits?author=itsgrimetime)
+[`melee/mn/mnvibration`](../blob/master/src/melee/mn/mnvibration.c)|2.92&nbsp;KB|7.69&nbsp;KB|`37.98%`|`77.91%`|@itsgrimetime|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/mn/mnsound`](../blob/master/src/melee/mn/mnsound.c)|204&nbsp;B|3.74&nbsp;KB|`5.45%`|`100%`|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
 [`melee/mn/mnsoundtest`](../blob/master/src/melee/mn/mnsoundtest.c)|3.07&nbsp;KB|6.22&nbsp;KB|`49.29%`|`100%`|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
 [`melee/mn/mnevent`](../blob/master/src/melee/mn/mnevent.c)|2.79&nbsp;KB|6.86&nbsp;KB|`40.64%`|`0%`|<!-- Discord -->|<!-- GitHub -->
