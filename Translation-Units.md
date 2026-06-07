@@ -127,7 +127,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/mn/mnvibration`](../blob/master/src/melee/mn/mnvibration.c)|2.92&nbsp;KB|7.69&nbsp;KB|`37.98%`|`77.91%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/mn/mnsound`](../blob/master/src/melee/mn/mnsound.c)|204&nbsp;B|3.74&nbsp;KB|`5.45%`|`100%`|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
 [`melee/mn/mnsoundtest`](../blob/master/src/melee/mn/mnsoundtest.c)|3.07&nbsp;KB|6.22&nbsp;KB|`49.29%`|`100%`|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
-[`melee/mn/mnevent`](../blob/master/src/melee/mn/mnevent.c)|2.79&nbsp;KB|6.86&nbsp;KB|`40.64%`|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/mn/mnevent`](../blob/master/src/melee/mn/mnevent.c)|2.79&nbsp;KB|6.86&nbsp;KB|`40.64%`|`0%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/mn/mndatadel`](../blob/master/src/melee/mn/mndatadel.c)|1.64&nbsp;KB|6.54&nbsp;KB|`25.14%`|`90.36%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mncount`](../blob/master/src/melee/mn/mncount.c)|2.74&nbsp;KB|5.95&nbsp;KB|`46.07%`|`3.23%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mninfo`](../blob/master/src/melee/mn/mninfo.c)|1.24&nbsp;KB|3.82&nbsp;KB|`32.43%`|`42%`|<!-- Discord -->|<!-- GitHub -->
