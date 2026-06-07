@@ -193,15 +193,12 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## .text matched - data / linking left
 
-13 translation units
+10 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
 [`auto_08_80459A98_bss`](../blob/master/src/auto_08_80459A98_bss.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_09_804D3D98_sdata`](../blob/master/src/auto_09_804D3D98_sdata.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`auto_11_804D9484_sdata2`](../blob/master/src/auto_11_804D9484_sdata2.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`auto_11_804D9488_sdata2`](../blob/master/src/auto_11_804D9488_sdata2.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftKirby/ftkirbyspecialdonkey`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialdonkey.c)|5.41&nbsp;KB|5.41&nbsp;KB|`100%`|&mdash;|<!-- Discord -->|<!-- GitHub -->
 [`auto_09_804D3DE8_sdata`](../blob/master/src/auto_09_804D3DE8_sdata.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_07_803CB770_data`](../blob/master/src/auto_07_803CB770_data.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmopening`](../blob/master/src/melee/gm/gmopening.c)|2.16&nbsp;KB|2.16&nbsp;KB|`100%`|`32%`|<!-- Discord -->|<!-- GitHub -->
@@ -213,7 +210,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## Fully linked
 
-853 translation units
+854 translation units
 
 File|.text %|data %
 -|-|-
@@ -438,6 +435,7 @@ File|.text %|data %
 [`melee/ft/chara/ftKirby/ftKb_SpecialNSs`](../blob/master/src/melee/ft/chara/ftKirby/ftKb_SpecialNSs.c)|`100%`|`100%`
 [`melee/ft/chara/ftKirby/ftkirbyspecialfox`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialfox.c)|`100%`|`100%`
 [`melee/ft/chara/ftKirby/ftkirbyspecialness`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialness.c)|`100%`|`100%`
+[`melee/ft/chara/ftKirby/ftkirbyspecialdonkey`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialdonkey.c)|`100%`|`100%`
 [`melee/ft/chara/ftKirby/ftkirbyspecialpurin`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialpurin.c)|`100%`|`100%`
 [`melee/ft/chara/ftKirby/ftkirbyspecialzelda`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialzelda.c)|`100%`|`100%`
 [`melee/ft/chara/ftDonkey/ftDk_Init`](../blob/master/src/melee/ft/chara/ftDonkey/ftDk_Init.c)|`100%`|`100%`
