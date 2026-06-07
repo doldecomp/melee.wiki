@@ -50,7 +50,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/chara/ftCommon/ftCo_0A01`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_0A01.c)|44.29&nbsp;KB|81.08&nbsp;KB|`54.62%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftcpuattack`](../blob/master/src/melee/ft/ftcpuattack.c)|15.94&nbsp;KB|28.89&nbsp;KB|`55.17%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_ThrownKirby`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_ThrownKirby.c)|2.09&nbsp;KB|3.58&nbsp;KB|`58.26%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/ftmaterial`](../blob/master/src/melee/ft/ftmaterial.c)|1.28&nbsp;KB|3.08&nbsp;KB|`41.5%`|`2.22%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/ftmaterial`](../blob/master/src/melee/ft/ftmaterial.c)|440&nbsp;B|2.72&nbsp;KB|`16.15%`|`4.55%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Bury`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Bury.c)|2.27&nbsp;KB|3.46&nbsp;KB|`65.62%`|`75%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftafterimage`](../blob/master/src/melee/ft/ftafterimage.c)|436&nbsp;B|2.96&nbsp;KB|`14.75%`|`76.47%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_WarpStar`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_WarpStar.c)|1.06&nbsp;KB|1.83&nbsp;KB|`58.08%`|`100%`|<!-- Discord -->|<!-- GitHub -->
