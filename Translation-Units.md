@@ -134,7 +134,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/mn/mnstagesel`](../blob/master/src/melee/mn/mnstagesel.c)|4.99&nbsp;KB|8.76&nbsp;KB|`56.97%`|`91.6%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mncharsel`](../blob/master/src/melee/mn/mncharsel.c)|6.14&nbsp;KB|45.85&nbsp;KB|`13.38%`|`1.18%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/itspawn`](../blob/master/src/melee/it/itspawn.c)|1.55&nbsp;KB|4.33&nbsp;KB|`35.86%`|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/itdrop`](../blob/master/src/melee/it/itdrop.c)|1.16&nbsp;KB|1.52&nbsp;KB|`76.38%`|`100%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/it/itdrop`](../blob/master/src/melee/it/itdrop.c)|896&nbsp;B|1.52&nbsp;KB|`58.79%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/itcoll`](../blob/master/src/melee/it/itcoll.c)|5.5&nbsp;KB|11.2&nbsp;KB|`49.14%`|`77.78%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itdosei`](../blob/master/src/melee/it/items/itdosei.c)|10.05&nbsp;KB|10.62&nbsp;KB|`94.62%`|`82.5%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itkusudama`](../blob/master/src/melee/it/items/itkusudama.c)|5.27&nbsp;KB|6.59&nbsp;KB|`79.92%`|`5.26%`|<!-- Discord -->|<!-- GitHub -->
