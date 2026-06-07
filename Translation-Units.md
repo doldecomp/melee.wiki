@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-177 translation units
+178 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
@@ -56,8 +56,9 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/ftmetal`](../blob/master/src/melee/ft/ftmetal.c)|1.1&nbsp;KB|1.76&nbsp;KB|`62.41%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ft_0CDD`](../blob/master/src/melee/ft/ft_0CDD.c)|2.87&nbsp;KB|4.05&nbsp;KB|`70.78%`|`40%`|`@bbr0n`|[AaronB-Hub](../commits?author=AaronB-Hub)
 [`melee/ft/chara/ftCommon/ftCo_Attack100`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Attack100.c)|19.91&nbsp;KB|24.46&nbsp;KB|`81.39%`|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftKirby/ftKb_Init`](../blob/master/src/melee/ft/chara/ftKirby/ftKb_Init.c)|11.32&nbsp;KB|15.03&nbsp;KB|`75.3%`|`0.63%`|`@sanicz`|<!-- GitHub -->
+[`melee/ft/chara/ftKirby/ftKb_Init`](../blob/master/src/melee/ft/chara/ftKirby/ftKb_Init.c)|11.32&nbsp;KB|15.03&nbsp;KB|`75.3%`|`0.15%`|`@sanicz`|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftKb_SpecialN`](../blob/master/src/melee/ft/chara/ftKirby/ftKb_SpecialN.c)|27.35&nbsp;KB|32.76&nbsp;KB|`83.49%`|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/chara/ftKirby/ftkirbyspecialseak`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialseak.c)|12.92&nbsp;KB|12.96&nbsp;KB|`99.63%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftKb_SpecialNYs`](../blob/master/src/melee/ft/chara/ftKirby/ftKb_SpecialNYs.c)|15.49&nbsp;KB|17.58&nbsp;KB|`88.1%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftNana/ftNn_Init`](../blob/master/src/melee/ft/chara/ftNana/ftNn_Init.c)|3.96&nbsp;KB|5.33&nbsp;KB|`74.25%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftYoshi/ftYs_SpecialS`](../blob/master/src/melee/ft/chara/ftYoshi/ftYs_SpecialS.c)|11.22&nbsp;KB|16.07&nbsp;KB|`69.85%`|`59.32%`|<!-- Discord -->|<!-- GitHub -->
@@ -192,7 +193,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## .text matched - data / linking left
 
-15 translation units
+14 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
@@ -202,9 +203,8 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`auto_07_803CB70C_data`](../blob/master/src/auto_07_803CB70C_data.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_11_804D9484_sdata2`](../blob/master/src/auto_11_804D9484_sdata2.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_11_804D9488_sdata2`](../blob/master/src/auto_11_804D9488_sdata2.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftKirby/ftkirbyspecialdonkey`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialdonkey.c)|25.28&nbsp;KB|25.28&nbsp;KB|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/chara/ftKirby/ftkirbyspecialdonkey`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialdonkey.c)|25.15&nbsp;KB|25.15&nbsp;KB|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_07_803CB730_data`](../blob/master/src/auto_07_803CB730_data.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftKirby/ftKb_SpecialNZd`](../blob/master/src/melee/ft/chara/ftKirby/ftKb_SpecialNZd.c)|14.06&nbsp;KB|14.06&nbsp;KB|`100%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmopening`](../blob/master/src/melee/gm/gmopening.c)|2.16&nbsp;KB|2.16&nbsp;KB|`100%`|`32%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_08_804908A0_bss`](../blob/master/src/auto_08_804908A0_bss.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_11_804DBB60_sdata2`](../blob/master/src/auto_11_804DBB60_sdata2.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
@@ -214,7 +214,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## Fully linked
 
-851 translation units
+852 translation units
 
 File|.text %|data %
 -|-|-
@@ -439,6 +439,7 @@ File|.text %|data %
 [`melee/ft/chara/ftKirby/ftKb_SpecialNSs`](../blob/master/src/melee/ft/chara/ftKirby/ftKb_SpecialNSs.c)|`100%`|`100%`
 [`melee/ft/chara/ftKirby/ftkirbyspecialfox`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialfox.c)|`100%`|`100%`
 [`melee/ft/chara/ftKirby/ftkirbyspecialness`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialness.c)|`100%`|`100%`
+[`melee/ft/chara/ftKirby/ftkirbyspecialzelda`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialzelda.c)|`100%`|`100%`
 [`melee/ft/chara/ftDonkey/ftDk_Init`](../blob/master/src/melee/ft/chara/ftDonkey/ftDk_Init.c)|`100%`|`100%`
 [`melee/ft/chara/ftDonkey/ftDk_SpecialLw`](../blob/master/src/melee/ft/chara/ftDonkey/ftDk_SpecialLw.c)|`100%`|`100%`
 [`melee/ft/chara/ftDonkey/ftDk_SpecialS`](../blob/master/src/melee/ft/chara/ftDonkey/ftDk_SpecialS.c)|`100%`|`100%`
