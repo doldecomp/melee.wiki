@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-176 translation units
+175 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
@@ -134,7 +134,6 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/mn/mnstagesel`](../blob/master/src/melee/mn/mnstagesel.c)|4.99&nbsp;KB|8.76&nbsp;KB|`56.97%`|`91.6%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mncharsel`](../blob/master/src/melee/mn/mncharsel.c)|6.14&nbsp;KB|45.85&nbsp;KB|`13.38%`|`1.18%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/itspawn`](../blob/master/src/melee/it/itspawn.c)|1.55&nbsp;KB|4.33&nbsp;KB|`35.86%`|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/itdraw`](../blob/master/src/melee/it/itdraw.c)|948&nbsp;B|2.2&nbsp;KB|`43.17%`|`50%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/itdrop`](../blob/master/src/melee/it/itdrop.c)|1.16&nbsp;KB|1.52&nbsp;KB|`76.38%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/itcoll`](../blob/master/src/melee/it/itcoll.c)|5.5&nbsp;KB|11.2&nbsp;KB|`49.14%`|`77.78%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itdosei`](../blob/master/src/melee/it/items/itdosei.c)|10.05&nbsp;KB|10.62&nbsp;KB|`94.62%`|`82.5%`|<!-- Discord -->|<!-- GitHub -->
@@ -207,7 +206,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## Fully linked
 
-862 translation units
+863 translation units
 
 File|.text %|data %
 -|-|-
@@ -708,6 +707,7 @@ File|.text %|data %
 [`melee/it/item`](../blob/master/src/melee/it/item.c)|`100%`|`100%`
 [`melee/it/it_26B1`](../blob/master/src/melee/it/it_26B1.c)|`100%`|`100%`
 [`melee/it/itgroundcoll`](../blob/master/src/melee/it/itgroundcoll.c)|`100%`|`100%`
+[`melee/it/itdraw`](../blob/master/src/melee/it/itdraw.c)|`100%`|`100%`
 [`melee/it/it_3F14`](../blob/master/src/melee/it/it_3F14.c)|&mdash;|`100%`
 [`melee/it/it_2725`](../blob/master/src/melee/it/it_2725.c)|`100%`|`100%`
 [`melee/it/ithitbox`](../blob/master/src/melee/it/ithitbox.c)|`100%`|`100%`
