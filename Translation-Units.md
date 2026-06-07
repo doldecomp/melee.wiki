@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-178 translation units
+177 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
@@ -39,7 +39,6 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/ft_0852`](../blob/master/src/melee/ft/ft_0852.c)|344&nbsp;B|836&nbsp;B|`41.15%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ft_0892`](../blob/master/src/melee/ft/ft_0892.c)|2.83&nbsp;KB|4.54&nbsp;KB|`62.32%`|`14.29%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Damage`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Damage.c)|6.62&nbsp;KB|11.65&nbsp;KB|`56.85%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftCommon/ftCo_DamageFall`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_DamageFall.c)|788&nbsp;B|1.04&nbsp;KB|`75.77%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_DamageIce`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_DamageIce.c)|2.45&nbsp;KB|4.26&nbsp;KB|`57.5%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Guard`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Guard.c)|6.72&nbsp;KB|10.02&nbsp;KB|`67.11%`|`18.18%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_ItemThrow`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_ItemThrow.c)|4.96&nbsp;KB|5.8&nbsp;KB|`85.52%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -215,7 +214,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## Fully linked
 
-850 translation units
+851 translation units
 
 File|.text %|data %
 -|-|-
@@ -270,6 +269,7 @@ File|.text %|data %
 [`melee/ft/chara/ftCommon/ftCo_AttackLw4`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_AttackLw4.c)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_AttackAir`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_AttackAir.c)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_LandingAir`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_LandingAir.c)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_DamageFall`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_DamageFall.c)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftpickupitem`](../blob/master/src/melee/ft/chara/ftCommon/ftpickupitem.c)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_SpecialS`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_SpecialS.c)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_SpecialAir`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_SpecialAir.c)|`100%`|`100%`
