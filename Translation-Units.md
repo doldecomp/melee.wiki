@@ -193,14 +193,11 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## .text matched - data / linking left
 
-15 translation units
+12 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
-[`melee/pl/plattack`](../blob/master/src/melee/pl/plattack.c)|1.44&nbsp;KB|1.44&nbsp;KB|`100%`|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/pl/plbonus`](../blob/master/src/melee/pl/plbonus.c)|20.03&nbsp;KB|20.03&nbsp;KB|`100%`|`100%`|`@Avery-Brinkman`|<!-- GitHub -->
 [`melee/ft/ftdevice`](../blob/master/src/melee/ft/ftdevice.c)|540&nbsp;B|540&nbsp;B|`100%`|`4.82%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/ftchangeparam`](../blob/master/src/melee/ft/ftchangeparam.c)|8.02&nbsp;KB|8.02&nbsp;KB|`100%`|`6.25%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftKb_SpecialNPk`](../blob/master/src/melee/ft/chara/ftKirby/ftKb_SpecialNPk.c)|15.37&nbsp;KB|15.37&nbsp;KB|`100%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftkirbyspecialfox`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialfox.c)|4.45&nbsp;KB|4.45&nbsp;KB|`100%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftKb_SpecialNNs`](../blob/master/src/melee/ft/chara/ftKirby/ftKb_SpecialNNs.c)|28.12&nbsp;KB|28.12&nbsp;KB|`100%`|`0%`|<!-- Discord -->|<!-- GitHub -->
@@ -215,7 +212,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## Fully linked
 
-839 translation units
+842 translation units
 
 File|.text %|data %
 -|-|-
@@ -233,6 +230,8 @@ File|.text %|data %
 [`melee/cm/cmsnap`](../blob/master/src/melee/cm/cmsnap.c)|`100%`|`100%`
 [`melee/pl/player`](../blob/master/src/melee/pl/player.c)|`100%`|`100%`
 [`melee/pl/plstale`](../blob/master/src/melee/pl/plstale.c)|`100%`|`100%`
+[`melee/pl/plattack`](../blob/master/src/melee/pl/plattack.c)|`100%`|`100%`
+[`melee/pl/plbonus`](../blob/master/src/melee/pl/plbonus.c)|`100%`|`100%`
 [`melee/pl/plbonuslib`](../blob/master/src/melee/pl/plbonuslib.c)|`100%`|`100%`
 [`melee/pl/pl_040D`](../blob/master/src/melee/pl/pl_040D.c)|`100%`|`100%`
 [`melee/ef/efdata`](../blob/master/src/melee/ef/efdata.c)|&mdash;|`100%`
@@ -379,6 +378,7 @@ File|.text %|data %
 [`melee/ft/chara/ftCommon/ftCo_ItemParasolFall`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_ItemParasolFall.c)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_ItemParasolFallSpecial`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_ItemParasolFallSpecial.c)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_ItemParasolDamageFall`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_ItemParasolDamageFall.c)|`100%`|`100%`
+[`melee/ft/ftchangeparam`](../blob/master/src/melee/ft/ftchangeparam.c)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_KinokoGiantStart`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_KinokoGiantStart.c)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_KinokoGiantEnd`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_KinokoGiantEnd.c)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_KinokoSmallStart`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_KinokoSmallStart.c)|`100%`|`100%`
