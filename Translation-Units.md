@@ -30,7 +30,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/cm/camera`](../blob/master/src/melee/cm/camera.c)|19.74&nbsp;KB|35.37&nbsp;KB|`55.8%`|`2.4%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/pl/pltrick`](../blob/master/src/melee/pl/pltrick.c)|1.33&nbsp;KB|2.99&nbsp;KB|`44.58%`|`4.35%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mp/mpcoll`](../blob/master/src/melee/mp/mpcoll.c)|42.9&nbsp;KB|46.32&nbsp;KB|`92.63%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/mp/mplib`](../blob/master/src/melee/mp/mplib.c)|28.69&nbsp;KB|54.68&nbsp;KB|`52.48%`|`0.5%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/mp/mplib`](../blob/master/src/melee/mp/mplib.c)|28.52&nbsp;KB|54.68&nbsp;KB|`52.17%`|`0.5%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mp/mpisland`](../blob/master/src/melee/mp/mpisland.c)|1.64&nbsp;KB|3.52&nbsp;KB|`46.48%`|`6.45%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ef/efsync`](../blob/master/src/melee/ef/efsync.c)|0&nbsp;B|8.08&nbsp;KB|`0%`|`13.47%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ef/efasync`](../blob/master/src/melee/ef/efasync.c)|1.81&nbsp;KB|16.51&nbsp;KB|`10.97%`|`5.44%`|<!-- Discord -->|<!-- GitHub -->
@@ -192,7 +192,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## .text matched - data / linking left
 
-10 translation units
+9 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
@@ -204,12 +204,11 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`auto_08_804908A0_bss`](../blob/master/src/auto_08_804908A0_bss.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_11_804DBB60_sdata2`](../blob/master/src/auto_11_804DBB60_sdata2.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/if_2FC93`](../blob/master/src/melee/if/if_2FC93.c)|2.79&nbsp;KB|2.79&nbsp;KB|`100%`|`12.33%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/sfx/crowdsfx`](../blob/master/src/melee/sfx/crowdsfx.c)|3.36&nbsp;KB|3.36&nbsp;KB|`100%`|`68.42%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_40FF`](../blob/master/src/sysdolphin/baselib/hsd_40FF.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 
 ## Fully linked
 
-859 translation units
+861 translation units
 
 File|.text %|data %
 -|-|-
@@ -881,6 +880,8 @@ File|.text %|data %
 [`melee/vi/vi1101`](../blob/master/src/melee/vi/vi1101.c)|`100%`|`100%`
 [`melee/vi/vi1202`](../blob/master/src/melee/vi/vi1202.c)|`100%`|`100%`
 [`MSL/ansi_files`](../blob/master/src/MSL/ansi_files.c)|&mdash;|`100%`
+[`melee/sfx/sfx_unk`](../blob/master/src/melee/sfx/sfx_unk.c)|`100%`|`100%`
+[`melee/sfx/crowdsfx`](../blob/master/src/melee/sfx/crowdsfx.c)|`100%`|`100%`
 [`Runtime/__va_arg`](../blob/master/src/Runtime/__va_arg.c)|`100%`|&mdash;
 [`Runtime/global_destructor_chain`](../blob/master/src/Runtime/global_destructor_chain.c)|`100%`|`100%`
 [`Runtime/Gecko_ExceptionPPC`](../blob/master/src/Runtime/Gecko_ExceptionPPC.c)|`100%`|`100%`
