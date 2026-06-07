@@ -197,7 +197,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
-[`melee/ft/ftdevice`](../blob/master/src/melee/ft/ftdevice.c)|540&nbsp;B|540&nbsp;B|`100%`|`4.82%`|<!-- Discord -->|<!-- GitHub -->
+[`auto_08_80459A98_bss`](../blob/master/src/auto_08_80459A98_bss.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_09_804D3DCC_sdata`](../blob/master/src/auto_09_804D3DCC_sdata.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_07_803CB70C_data`](../blob/master/src/auto_07_803CB70C_data.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftKb_SpecialNNs`](../blob/master/src/melee/ft/chara/ftKirby/ftKb_SpecialNNs.c)|28.12&nbsp;KB|28.12&nbsp;KB|`100%`|`0%`|<!-- Discord -->|<!-- GitHub -->
@@ -211,7 +211,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## Fully linked
 
-848 translation units
+849 translation units
 
 File|.text %|data %
 -|-|-
@@ -324,6 +324,7 @@ File|.text %|data %
 [`melee/ft/ft_0BEF`](../blob/master/src/melee/ft/ft_0BEF.c)|`100%`|`100%`
 [`melee/ft/ft_0BF0`](../blob/master/src/melee/ft/ft_0BF0.c)|`100%`|`100%`
 [`melee/ft/ftcolanim`](../blob/master/src/melee/ft/ftcolanim.c)|`100%`|`100%`
+[`melee/ft/ftdevice`](../blob/master/src/melee/ft/ftdevice.c)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_FlyReflect`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_FlyReflect.c)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_PassiveWall`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_PassiveWall.c)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_PassiveCeil`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_PassiveCeil.c)|`100%`|`100%`
