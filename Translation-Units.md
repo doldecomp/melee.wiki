@@ -32,12 +32,12 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/mp/mpcoll`](../blob/master/src/melee/mp/mpcoll.c)|42.9&nbsp;KB|46.32&nbsp;KB|`92.63%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mp/mplib`](../blob/master/src/melee/mp/mplib.c)|28.69&nbsp;KB|54.68&nbsp;KB|`52.48%`|`0.5%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mp/mpisland`](../blob/master/src/melee/mp/mpisland.c)|1.64&nbsp;KB|3.52&nbsp;KB|`46.48%`|`6.45%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ef/efsync`](../blob/master/src/melee/ef/efsync.c)|0&nbsp;B|8.08&nbsp;KB|`0%`|`13.47%`|`@Savestate`|[Savestate2A03](../commits?author=Savestate2A03)
-[`melee/ef/efasync`](../blob/master/src/melee/ef/efasync.c)|1.81&nbsp;KB|16.51&nbsp;KB|`10.97%`|`5.44%`|`@Savestate`|[Savestate2A03](../commits?author=Savestate2A03)
+[`melee/ef/efsync`](../blob/master/src/melee/ef/efsync.c)|0&nbsp;B|8.08&nbsp;KB|`0%`|`13.47%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ef/efasync`](../blob/master/src/melee/ef/efasync.c)|1.81&nbsp;KB|16.51&nbsp;KB|`10.97%`|`5.44%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftaction`](../blob/master/src/melee/ft/ftaction.c)|6.62&nbsp;KB|9.62&nbsp;KB|`68.77%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftcoll`](../blob/master/src/melee/ft/ftcoll.c)|9.36&nbsp;KB|23.89&nbsp;KB|`39.18%`|`85.37%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ft_0852`](../blob/master/src/melee/ft/ft_0852.c)|344&nbsp;B|836&nbsp;B|`41.15%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/ft_0892`](../blob/master/src/melee/ft/ft_0892.c)|2.83&nbsp;KB|4.54&nbsp;KB|`62.32%`|`14.29%`|`@savestate`|[Savestate2A03](../commits?author=Savestate2A03)
+[`melee/ft/ft_0892`](../blob/master/src/melee/ft/ft_0892.c)|2.83&nbsp;KB|4.54&nbsp;KB|`62.32%`|`14.29%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Damage`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Damage.c)|6.62&nbsp;KB|11.65&nbsp;KB|`56.85%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_DamageFall`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_DamageFall.c)|788&nbsp;B|1.04&nbsp;KB|`75.77%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_DamageIce`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_DamageIce.c)|2.45&nbsp;KB|4.26&nbsp;KB|`57.5%`|`100%`|<!-- Discord -->|<!-- GitHub -->
