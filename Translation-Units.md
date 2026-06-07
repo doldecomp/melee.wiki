@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-177 translation units
+176 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
@@ -171,7 +171,6 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/vi/vi0502`](../blob/master/src/melee/vi/vi0502.c)|340&nbsp;B|1.47&nbsp;KB|`23.16%`|`12.5%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/vi/vi1201v1`](../blob/master/src/melee/vi/vi1201v1.c)|952&nbsp;B|2.86&nbsp;KB|`33.24%`|`6.25%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/vi/vi1201v2`](../blob/master/src/melee/vi/vi1201v2.c)|1.46&nbsp;KB|3.16&nbsp;KB|`46.02%`|`6.06%`|<!-- Discord -->|<!-- GitHub -->
-[`MSL/math`](../blob/master/src/MSL/math.c)|0&nbsp;B|364&nbsp;B|`0%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/thp/THPDec`](../blob/master/src/dolphin/thp/THPDec.c)|4.7&nbsp;KB|26.63&nbsp;KB|`17.65%`|`18.32%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/cobj`](../blob/master/src/sysdolphin/baselib/cobj.c)|9.05&nbsp;KB|12.86&nbsp;KB|`70.37%`|`76.36%`|`@werewolf.zip`|[PsiLupan](../commits?author=PsiLupan)
 [`sysdolphin/baselib/quatlib`](../blob/master/src/sysdolphin/baselib/quatlib.c)|1.52&nbsp;KB|2.73&nbsp;KB|`55.87%`|`0%`|<!-- Discord -->|<!-- GitHub -->
@@ -208,7 +207,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## Fully linked
 
-861 translation units
+862 translation units
 
 File|.text %|data %
 -|-|-
@@ -909,6 +908,7 @@ File|.text %|data %
 [`MSL/math_1`](../blob/master/src/MSL/math_1.c)|`100%`|`100%`
 [`MSL/trigf`](../blob/master/src/MSL/trigf.c)|`100%`|`100%`
 [`MSL/math_data`](../blob/master/src/MSL/math_data.c)|&mdash;|`100%`
+[`MSL/math`](../blob/master/src/MSL/math.c)|`100%`|`100%`
 [`MetroTRK/mainloop`](../blob/master/src/MetroTRK/mainloop.c)|`100%`|&mdash;
 [`MetroTRK/nubevent`](../blob/master/src/MetroTRK/nubevent.c)|`100%`|`100%`
 [`MetroTRK/nubinit`](../blob/master/src/MetroTRK/nubinit.c)|`100%`|`100%`
