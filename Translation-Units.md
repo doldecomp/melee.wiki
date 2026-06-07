@@ -119,21 +119,21 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/mn/mnruleplus`](../blob/master/src/melee/mn/mnruleplus.c)|2.93&nbsp;KB|6.78&nbsp;KB|`43.24%`|`1.82%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnitemsw`](../blob/master/src/melee/mn/mnitemsw.c)|1.56&nbsp;KB|7.84&nbsp;KB|`19.94%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnstagesw`](../blob/master/src/melee/mn/mnstagesw.c)|1.7&nbsp;KB|7.01&nbsp;KB|`24.2%`|`21.88%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mnname`](../blob/master/src/melee/mn/mnname.c)|6.36&nbsp;KB|15.45&nbsp;KB|`41.16%`|`0%`|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
-[`melee/mn/mnnamenew`](../blob/master/src/melee/mn/mnnamenew.c)|3.63&nbsp;KB|14.64&nbsp;KB|`24.77%`|`0%`|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
+[`melee/mn/mnname`](../blob/master/src/melee/mn/mnname.c)|6.36&nbsp;KB|15.45&nbsp;KB|`41.16%`|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/mn/mnnamenew`](../blob/master/src/melee/mn/mnnamenew.c)|3.63&nbsp;KB|14.64&nbsp;KB|`24.77%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mndiagram`](../blob/master/src/melee/mn/mndiagram.c)|5.61&nbsp;KB|20.5&nbsp;KB|`27.38%`|`0%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/mn/mndiagram2`](../blob/master/src/melee/mn/mndiagram2.c)|2.84&nbsp;KB|8.55&nbsp;KB|`33.26%`|`0%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/mn/mndiagram3`](../blob/master/src/melee/mn/mndiagram3.c)|712&nbsp;B|6.43&nbsp;KB|`11.07%`|`5.88%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/mn/mnvibration`](../blob/master/src/melee/mn/mnvibration.c)|2.92&nbsp;KB|7.69&nbsp;KB|`37.98%`|`77.91%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
-[`melee/mn/mnsound`](../blob/master/src/melee/mn/mnsound.c)|204&nbsp;B|3.74&nbsp;KB|`5.45%`|`100%`|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
-[`melee/mn/mnsoundtest`](../blob/master/src/melee/mn/mnsoundtest.c)|3.07&nbsp;KB|6.22&nbsp;KB|`49.29%`|`100%`|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
+[`melee/mn/mnsound`](../blob/master/src/melee/mn/mnsound.c)|204&nbsp;B|3.74&nbsp;KB|`5.45%`|`100%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/mn/mnsoundtest`](../blob/master/src/melee/mn/mnsoundtest.c)|3.07&nbsp;KB|6.22&nbsp;KB|`49.29%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnevent`](../blob/master/src/melee/mn/mnevent.c)|2.79&nbsp;KB|6.86&nbsp;KB|`40.64%`|`0%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/mn/mndatadel`](../blob/master/src/melee/mn/mndatadel.c)|1.64&nbsp;KB|6.54&nbsp;KB|`25.14%`|`90.36%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mncount`](../blob/master/src/melee/mn/mncount.c)|2.74&nbsp;KB|5.95&nbsp;KB|`46.07%`|`3.23%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mninfo`](../blob/master/src/melee/mn/mninfo.c)|1.24&nbsp;KB|3.82&nbsp;KB|`32.43%`|`42%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnsnap`](../blob/master/src/melee/mn/mnsnap.c)|2.13&nbsp;KB|22.46&nbsp;KB|`9.49%`|`24.75%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnstagesel`](../blob/master/src/melee/mn/mnstagesel.c)|4.99&nbsp;KB|8.76&nbsp;KB|`56.97%`|`91.6%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mncharsel`](../blob/master/src/melee/mn/mncharsel.c)|6.14&nbsp;KB|45.85&nbsp;KB|`13.38%`|`1.18%`|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
+[`melee/mn/mncharsel`](../blob/master/src/melee/mn/mncharsel.c)|6.14&nbsp;KB|45.85&nbsp;KB|`13.38%`|`1.18%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/itspawn`](../blob/master/src/melee/it/itspawn.c)|1.55&nbsp;KB|4.33&nbsp;KB|`35.86%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/itdraw`](../blob/master/src/melee/it/itdraw.c)|948&nbsp;B|2.2&nbsp;KB|`43.17%`|`50%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/itdrop`](../blob/master/src/melee/it/itdrop.c)|1.16&nbsp;KB|1.52&nbsp;KB|`76.38%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -172,7 +172,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/vi/vi0502`](../blob/master/src/melee/vi/vi0502.c)|340&nbsp;B|1.47&nbsp;KB|`23.16%`|`12.5%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/vi/vi1201v1`](../blob/master/src/melee/vi/vi1201v1.c)|952&nbsp;B|2.86&nbsp;KB|`33.24%`|`6.25%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/vi/vi1201v2`](../blob/master/src/melee/vi/vi1201v2.c)|1.46&nbsp;KB|3.16&nbsp;KB|`46.02%`|`6.06%`|<!-- Discord -->|<!-- GitHub -->
-[`MSL/math`](../blob/master/src/MSL/math.c)|0&nbsp;B|364&nbsp;B|`0%`|`0%`|`@squatchthegiant`|[sv4u](../commits?author=sv4u)
+[`MSL/math`](../blob/master/src/MSL/math.c)|0&nbsp;B|364&nbsp;B|`0%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/thp/THPDec`](../blob/master/src/dolphin/thp/THPDec.c)|4.7&nbsp;KB|26.63&nbsp;KB|`17.65%`|`18.32%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/cobj`](../blob/master/src/sysdolphin/baselib/cobj.c)|9.05&nbsp;KB|12.86&nbsp;KB|`70.37%`|`76.36%`|`@werewolf.zip`|[PsiLupan](../commits?author=PsiLupan)
 [`sysdolphin/baselib/quatlib`](../blob/master/src/sysdolphin/baselib/quatlib.c)|1.52&nbsp;KB|2.73&nbsp;KB|`55.87%`|`0%`|<!-- Discord -->|<!-- GitHub -->
@@ -184,7 +184,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`sysdolphin/baselib/particle`](../blob/master/src/sysdolphin/baselib/particle.c)|11.85&nbsp;KB|57.87&nbsp;KB|`20.47%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/psdisp`](../blob/master/src/sysdolphin/baselib/psdisp.c)|2.3&nbsp;KB|16.79&nbsp;KB|`13.7%`|`4.6%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/sobjlib`](../blob/master/src/sysdolphin/baselib/sobjlib.c)|2.16&nbsp;KB|4.85&nbsp;KB|`44.52%`|`85.42%`|<!-- Discord -->|<!-- GitHub -->
-[`sysdolphin/baselib/sislib`](../blob/master/src/sysdolphin/baselib/sislib.c)|4.3&nbsp;KB|15.62&nbsp;KB|`27.53%`|`0.42%`|`@foxcam`|[thefoxcam](../commits?author=thefoxcam)
+[`sysdolphin/baselib/sislib`](../blob/master/src/sysdolphin/baselib/sislib.c)|4.3&nbsp;KB|15.62&nbsp;KB|`27.53%`|`0.42%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3A94`](../blob/master/src/sysdolphin/baselib/hsd_3A94.c)|0&nbsp;B|4.85&nbsp;KB|`0%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3AA7`](../blob/master/src/sysdolphin/baselib/hsd_3AA7.c)|4.8&nbsp;KB|32.87&nbsp;KB|`14.62%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3B2E`](../blob/master/src/sysdolphin/baselib/hsd_3B2E.c)|140&nbsp;B|1.34&nbsp;KB|`10.42%`|`0%`|<!-- Discord -->|<!-- GitHub -->
