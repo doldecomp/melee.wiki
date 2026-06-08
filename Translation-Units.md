@@ -83,7 +83,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/gm/gmallstar`](../blob/master/src/melee/gm/gmallstar.c)|912&nbsp;B|4.09&nbsp;KB|`22.29%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1BA8`](../blob/master/src/melee/gm/gm_1BA8.c)|12.11&nbsp;KB|20.56&nbsp;KB|`58.92%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1BFA`](../blob/master/src/melee/gm/gm_1BFA.c)|700&nbsp;B|1.34&nbsp;KB|`52.24%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/ground`](../blob/master/src/melee/gr/ground.c)|18.17&nbsp;KB|23.53&nbsp;KB|`77.22%`|`52.27%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gr/ground`](../blob/master/src/melee/gr/ground.c)|18.53&nbsp;KB|23.53&nbsp;KB|`78.75%`|`52.27%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/granime`](../blob/master/src/melee/gr/granime.c)|5.81&nbsp;KB|8.74&nbsp;KB|`66.48%`|`42.19%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grmaterial`](../blob/master/src/melee/gr/grmaterial.c)|2.46&nbsp;KB|3.86&nbsp;KB|`63.77%`|`6.38%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grzakogenerator`](../blob/master/src/melee/gr/grzakogenerator.c)|2.62&nbsp;KB|3.11&nbsp;KB|`84.32%`|`81.82%`|<!-- Discord -->|<!-- GitHub -->
@@ -99,7 +99,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/gr/grgreatbay`](../blob/master/src/melee/gr/grgreatbay.c)|6.08&nbsp;KB|9.77&nbsp;KB|`62.18%`|`98.85%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/gricemt`](../blob/master/src/melee/gr/gricemt.c)|11.62&nbsp;KB|16.54&nbsp;KB|`70.26%`|`0.68%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grinishie1`](../blob/master/src/melee/gr/grinishie1.c)|3.19&nbsp;KB|8.89&nbsp;KB|`35.91%`|`4.48%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/grinishie2`](../blob/master/src/melee/gr/grinishie2.c)|3.64&nbsp;KB|5.18&nbsp;KB|`70.4%`|`5.56%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gr/grinishie2`](../blob/master/src/melee/gr/grinishie2.c)|4.83&nbsp;KB|5.18&nbsp;KB|`93.28%`|`5.56%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grrcruise`](../blob/master/src/melee/gr/grrcruise.c)|4.22&nbsp;KB|11&nbsp;KB|`38.35%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/gryorster`](../blob/master/src/melee/gr/gryorster.c)|1.17&nbsp;KB|3.02&nbsp;KB|`38.68%`|`85.71%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grvenom`](../blob/master/src/melee/gr/grvenom.c)|3.85&nbsp;KB|14.34&nbsp;KB|`26.87%`|`0%`|<!-- Discord -->|<!-- GitHub -->
