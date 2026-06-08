@@ -56,8 +56,8 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/ftmetal`](../blob/master/src/melee/ft/ftmetal.c)|1.1&nbsp;KB|1.76&nbsp;KB|`62.41%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ft_0CDD`](../blob/master/src/melee/ft/ft_0CDD.c)|2.87&nbsp;KB|4.05&nbsp;KB|`70.78%`|`40%`|`@bbr0n`|[AaronB-Hub](../commits?author=AaronB-Hub)
 [`melee/ft/chara/ftCommon/ftCo_Attack100`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Attack100.c)|19.91&nbsp;KB|24.46&nbsp;KB|`81.39%`|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftKirby/ftkirby`](../blob/master/src/melee/ft/chara/ftKirby/ftkirby.c)|11.32&nbsp;KB|15.03&nbsp;KB|`75.3%`|`0.45%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftKirby/ftkirbyspecialn`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialn.c)|27.35&nbsp;KB|32.76&nbsp;KB|`83.49%`|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/chara/ftKirby/ftkirby`](../blob/master/src/melee/ft/chara/ftKirby/ftkirby.c)|11.2&nbsp;KB|14.91&nbsp;KB|`75.11%`|`0.45%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/chara/ftKirby/ftkirbyspecialn`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialn.c)|26.83&nbsp;KB|32.24&nbsp;KB|`83.22%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftkirbyyoshiegg`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyyoshiegg.c)|1.2&nbsp;KB|1.94&nbsp;KB|`62.19%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftkirbyspecialmars`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialmars.c)|2.88&nbsp;KB|4.24&nbsp;KB|`67.95%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftNana/ftNn_Init`](../blob/master/src/melee/ft/chara/ftNana/ftNn_Init.c)|3.96&nbsp;KB|5.33&nbsp;KB|`74.25%`|`0%`|<!-- Discord -->|<!-- GitHub -->
@@ -206,7 +206,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## Fully linked
 
-867 translation units
+868 translation units
 
 File|.text %|data %
 -|-|-
@@ -425,6 +425,7 @@ File|.text %|data %
 [`melee/ft/chara/ftLink/ftLk_SpecialHi`](../blob/master/src/melee/ft/chara/ftLink/ftLk_SpecialHi.c)|`100%`|`100%`
 [`melee/ft/chara/ftLink/ftLk_SpecialS`](../blob/master/src/melee/ft/chara/ftLink/ftLk_SpecialS.c)|`100%`|`100%`
 [`melee/ft/chara/ftLink/ftLk_SpecialN`](../blob/master/src/melee/ft/chara/ftLink/ftLk_SpecialN.c)|`100%`|`100%`
+[`melee/ft/chara/ftKirby/ftkirbyattackdash`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyattackdash.c)|`100%`|`100%`
 [`melee/ft/chara/ftKirby/ftkirbyspecialpikachu`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialpikachu.c)|`100%`|`100%`
 [`melee/ft/chara/ftKirby/ftkirbyspecialkoopa`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialkoopa.c)|`100%`|`100%`
 [`melee/ft/chara/ftKirby/ftkirbyspeciallink`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspeciallink.c)|`100%`|`100%`
