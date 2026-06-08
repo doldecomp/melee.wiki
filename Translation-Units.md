@@ -63,13 +63,13 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/chara/ftNana/ftNn_Init`](../blob/master/src/melee/ft/chara/ftNana/ftNn_Init.c)|3.96&nbsp;KB|5.33&nbsp;KB|`74.25%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftYoshi/ftYs_SpecialS`](../blob/master/src/melee/ft/chara/ftYoshi/ftYs_SpecialS.c)|11.22&nbsp;KB|16.07&nbsp;KB|`69.85%`|`59.32%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmmain_lib`](../blob/master/src/melee/gm/gmmain_lib.c)|6.9&nbsp;KB|12.53&nbsp;KB|`55.04%`|`0.2%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gm_1601`](../blob/master/src/melee/gm/gm_1601.c)|24.18&nbsp;KB|44.15&nbsp;KB|`54.78%`|`97.77%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gm/gm_1601`](../blob/master/src/melee/gm/gm_1601.c)|24.44&nbsp;KB|44.15&nbsp;KB|`55.36%`|`97.77%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_16AE`](../blob/master/src/melee/gm/gm_16AE.c)|15.16&nbsp;KB|17.22&nbsp;KB|`88.04%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_16F1`](../blob/master/src/melee/gm/gm_16F1.c)|10.52&nbsp;KB|20.72&nbsp;KB|`50.74%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmresult`](../blob/master/src/melee/gm/gmresult.c)|3.24&nbsp;KB|13.49&nbsp;KB|`24.05%`|`49.24%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmresultplayer`](../blob/master/src/melee/gm/gmresultplayer.c)|4.42&nbsp;KB|13.79&nbsp;KB|`32.08%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmregclear`](../blob/master/src/melee/gm/gmregclear.c)|13.56&nbsp;KB|29.08&nbsp;KB|`46.62%`|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gm_1832`](../blob/master/src/melee/gm/gm_1832.c)|8.14&nbsp;KB|29.37&nbsp;KB|`27.72%`|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gm/gm_1832`](../blob/master/src/melee/gm/gm_1832.c)|8.44&nbsp;KB|29.37&nbsp;KB|`28.73%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_18A5`](../blob/master/src/melee/gm/gm_18A5.c)|17.2&nbsp;KB|70.58&nbsp;KB|`24.38%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmtou`](../blob/master/src/melee/gm/gmtou.c)|6.12&nbsp;KB|14.08&nbsp;KB|`43.49%`|`9.09%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_19EF`](../blob/master/src/melee/gm/gm_19EF.c)|2.05&nbsp;KB|7.79&nbsp;KB|`26.28%`|`23.08%`|<!-- Discord -->|<!-- GitHub -->
