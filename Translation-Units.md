@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-174 translation units
+175 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
@@ -58,7 +58,8 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/chara/ftCommon/ftCo_Attack100`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Attack100.c)|19.91&nbsp;KB|24.46&nbsp;KB|`81.39%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftkirby`](../blob/master/src/melee/ft/chara/ftKirby/ftkirby.c)|11.32&nbsp;KB|15.03&nbsp;KB|`75.3%`|`0.45%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftkirbyspecialn`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialn.c)|27.35&nbsp;KB|32.76&nbsp;KB|`83.49%`|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftKirby/ftkirbyyoshiegg`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyyoshiegg.c)|9.39&nbsp;KB|11.48&nbsp;KB|`81.78%`|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/chara/ftKirby/ftkirbyyoshiegg`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyyoshiegg.c)|1.2&nbsp;KB|1.94&nbsp;KB|`62.19%`|`100%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/chara/ftKirby/ftkirbyspecialmars`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialmars.c)|2.88&nbsp;KB|4.24&nbsp;KB|`67.95%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftNana/ftNn_Init`](../blob/master/src/melee/ft/chara/ftNana/ftNn_Init.c)|3.96&nbsp;KB|5.33&nbsp;KB|`74.25%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftYoshi/ftYs_SpecialS`](../blob/master/src/melee/ft/chara/ftYoshi/ftYs_SpecialS.c)|11.22&nbsp;KB|16.07&nbsp;KB|`69.85%`|`59.32%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmmain_lib`](../blob/master/src/melee/gm/gmmain_lib.c)|6.9&nbsp;KB|12.53&nbsp;KB|`55.04%`|`0.2%`|<!-- Discord -->|<!-- GitHub -->
@@ -148,7 +149,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/it/items/itsamusgrapple`](../blob/master/src/melee/it/items/itsamusgrapple.c)|9.8&nbsp;KB|15.77&nbsp;KB|`62.16%`|`37.14%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itseakchain`](../blob/master/src/melee/it/items/itseakchain.c)|5.04&nbsp;KB|8.81&nbsp;KB|`57.24%`|`78.95%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itnessyoyo`](../blob/master/src/melee/it/items/itnessyoyo.c)|6.11&nbsp;KB|7.19&nbsp;KB|`84.97%`|`8%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itmewtwoshadowball`](../blob/master/src/melee/it/items/itmewtwoshadowball.c)|4.08&nbsp;KB|5.35&nbsp;KB|`76.36%`|`18.11%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/it/items/itmewtwoshadowball`](../blob/master/src/melee/it/items/itmewtwoshadowball.c)|4.08&nbsp;KB|5.35&nbsp;KB|`76.36%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itarwinglaser`](../blob/master/src/melee/it/items/itarwinglaser.c)|4.07&nbsp;KB|5.84&nbsp;KB|`69.73%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itkyasarin`](../blob/master/src/melee/it/items/itkyasarin.c)|3.88&nbsp;KB|5.41&nbsp;KB|`71.69%`|`95.35%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifstatus`](../blob/master/src/melee/if/ifstatus.c)|5.47&nbsp;KB|10.62&nbsp;KB|`51.51%`|`0%`|<!-- Discord -->|<!-- GitHub -->
@@ -189,23 +190,24 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## .text matched - data / linking left
 
-9 translation units
+10 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
 [`auto_08_80459A98_bss`](../blob/master/src/auto_08_80459A98_bss.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_09_804D3D98_sdata`](../blob/master/src/auto_09_804D3D98_sdata.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`auto_09_804D3DE8_sdata`](../blob/master/src/auto_09_804D3DE8_sdata.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_07_803CB828_data`](../blob/master/src/auto_07_803CB828_data.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`auto_09_804D3E00_sdata`](../blob/master/src/auto_09_804D3E00_sdata.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmopening`](../blob/master/src/melee/gm/gmopening.c)|2.16&nbsp;KB|2.16&nbsp;KB|`100%`|`32%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_08_804908A0_bss`](../blob/master/src/auto_08_804908A0_bss.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_11_804DBB60_sdata2`](../blob/master/src/auto_11_804DBB60_sdata2.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`auto_07_803F7760_data`](../blob/master/src/auto_07_803F7760_data.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/if_2FC93`](../blob/master/src/melee/if/if_2FC93.c)|2.79&nbsp;KB|2.79&nbsp;KB|`100%`|`12.33%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_40FF`](../blob/master/src/sysdolphin/baselib/hsd_40FF.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 
 ## Fully linked
 
-864 translation units
+866 translation units
 
 File|.text %|data %
 -|-|-
@@ -438,6 +440,8 @@ File|.text %|data %
 [`melee/ft/chara/ftKirby/ftkirbyspecialiceclimber`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialiceclimber.c)|`100%`|`100%`
 [`melee/ft/chara/ftKirby/ftkirbyspecialyoshi`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialyoshi.c)|`100%`|`100%`
 [`melee/ft/chara/ftKirby/ftkirbycaptureyoshi`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbycaptureyoshi.c)|`100%`|`100%`
+[`melee/ft/chara/ftKirby/ftkirbyspecialpeach`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialpeach.c)|`100%`|`100%`
+[`melee/ft/chara/ftKirby/ftkirbyspecialgamewatch`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialgamewatch.c)|`100%`|`100%`
 [`melee/ft/chara/ftDonkey/ftDk_Init`](../blob/master/src/melee/ft/chara/ftDonkey/ftDk_Init.c)|`100%`|`100%`
 [`melee/ft/chara/ftDonkey/ftDk_SpecialLw`](../blob/master/src/melee/ft/chara/ftDonkey/ftDk_SpecialLw.c)|`100%`|`100%`
 [`melee/ft/chara/ftDonkey/ftDk_SpecialS`](../blob/master/src/melee/ft/chara/ftDonkey/ftDk_SpecialS.c)|`100%`|`100%`
