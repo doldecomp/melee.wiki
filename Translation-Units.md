@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-175 translation units
+174 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
@@ -145,7 +145,6 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/it/items/itlinkhookshot`](../blob/master/src/melee/it/items/itlinkhookshot.c)|12.32&nbsp;KB|22.9&nbsp;KB|`53.78%`|`58.33%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itseakneedlethrown`](../blob/master/src/melee/it/items/itseakneedlethrown.c)|5.26&nbsp;KB|6.95&nbsp;KB|`75.71%`|`4%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itpikachuthunder`](../blob/master/src/melee/it/items/itpikachuthunder.c)|1.44&nbsp;KB|1.91&nbsp;KB|`75.68%`|`66.67%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itsamusmissile`](../blob/master/src/melee/it/items/itsamusmissile.c)|3.28&nbsp;KB|3.71&nbsp;KB|`88.47%`|`27.78%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itsamusgrapple`](../blob/master/src/melee/it/items/itsamusgrapple.c)|9.8&nbsp;KB|15.77&nbsp;KB|`62.16%`|`37.14%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itseakchain`](../blob/master/src/melee/it/items/itseakchain.c)|5.04&nbsp;KB|8.81&nbsp;KB|`57.24%`|`78.95%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itnessyoyo`](../blob/master/src/melee/it/items/itnessyoyo.c)|6.11&nbsp;KB|7.19&nbsp;KB|`84.97%`|`8%`|<!-- Discord -->|<!-- GitHub -->
@@ -206,7 +205,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## Fully linked
 
-869 translation units
+870 translation units
 
 File|.text %|data %
 -|-|-
@@ -787,6 +786,7 @@ File|.text %|data %
 [`melee/it/items/itpikachutjoltair`](../blob/master/src/melee/it/items/itpikachutjoltair.c)|`100%`|`100%`
 [`melee/it/items/itsamusbomb`](../blob/master/src/melee/it/items/itsamusbomb.c)|`100%`|`100%`
 [`melee/it/items/itsamuschargeshot`](../blob/master/src/melee/it/items/itsamuschargeshot.c)|`100%`|`100%`
+[`melee/it/items/itsamusmissile`](../blob/master/src/melee/it/items/itsamusmissile.c)|`100%`|`100%`
 [`melee/it/items/itpeachexplode`](../blob/master/src/melee/it/items/itpeachexplode.c)|`100%`|`100%`
 [`melee/it/items/itpeachturnip`](../blob/master/src/melee/it/items/itpeachturnip.c)|`100%`|`100%`
 [`melee/it/items/itpeachparasol`](../blob/master/src/melee/it/items/itpeachparasol.c)|`100%`|`100%`
