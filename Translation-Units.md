@@ -718,7 +718,7 @@ File|.text %|data %
 [`melee/it/itzako`](../blob/master/src/melee/it/itzako.c)|`100%`|`100%`
 [`melee/it/items/itcapsule`](../blob/master/src/melee/it/items/itcapsule.c)|`100%`|`100%`
 [`melee/it/items/itbombhei`](../blob/master/src/melee/it/items/itbombhei.c)|`100%`|`100%`
-[`melee/it/items/itdosei`](../blob/master/src/melee/it/items/itdosei.c)|`100%`|`82.5%`
+[`melee/it/items/itdosei`](../blob/master/src/melee/it/items/itdosei.c)|`100%`|`100%`
 [`melee/it/items/itheart`](../blob/master/src/melee/it/items/itheart.c)|`100%`|`100%`
 [`melee/it/items/ittomato`](../blob/master/src/melee/it/items/ittomato.c)|`100%`|`100%`
 [`melee/it/items/itstar`](../blob/master/src/melee/it/items/itstar.c)|`100%`|`100%`
