@@ -40,22 +40,22 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/ft_0892`](../blob/master/src/melee/ft/ft_0892.c)|2.83&nbsp;KB|4.54&nbsp;KB|`62.32%`|`14.29%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Damage`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Damage.c)|6.62&nbsp;KB|11.65&nbsp;KB|`56.85%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_DamageIce`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_DamageIce.c)|2.45&nbsp;KB|4.26&nbsp;KB|`57.5%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftCommon/ftCo_Guard`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Guard.c)|6.72&nbsp;KB|10.02&nbsp;KB|`67.11%`|`18.18%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/chara/ftCommon/ftCo_Guard`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Guard.c)|7&nbsp;KB|10.02&nbsp;KB|`69.82%`|`18.18%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_ItemThrow`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_ItemThrow.c)|4.96&nbsp;KB|5.8&nbsp;KB|`85.52%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftCommon/ftCo_DownBound`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_DownBound.c)|1.2&nbsp;KB|2.89&nbsp;KB|`41.49%`|`25%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/chara/ftCommon/ftCo_DownBound`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_DownBound.c)|1.32&nbsp;KB|2.89&nbsp;KB|`45.64%`|`25%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Shouldered`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Shouldered.c)|664&nbsp;B|1.13&nbsp;KB|`58.87%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftdynamics`](../blob/master/src/melee/ft/ftdynamics.c)|5.12&nbsp;KB|8.15&nbsp;KB|`62.76%`|`76.47%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_09F7`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_09F7.c)|176&nbsp;B|2.32&nbsp;KB|`7.57%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_0A01`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_0A01.c)|44.29&nbsp;KB|81.08&nbsp;KB|`54.62%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftcpuattack`](../blob/master/src/melee/ft/ftcpuattack.c)|15.94&nbsp;KB|28.89&nbsp;KB|`55.17%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_ThrownKirby`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_ThrownKirby.c)|2.09&nbsp;KB|3.58&nbsp;KB|`58.26%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/ftmaterial`](../blob/master/src/melee/ft/ftmaterial.c)|440&nbsp;B|2.72&nbsp;KB|`16.15%`|`4.55%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/ftmaterial`](../blob/master/src/melee/ft/ftmaterial.c)|920&nbsp;B|2.72&nbsp;KB|`33.77%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Bury`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Bury.c)|2.27&nbsp;KB|3.46&nbsp;KB|`65.62%`|`75%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftafterimage`](../blob/master/src/melee/ft/ftafterimage.c)|436&nbsp;B|2.96&nbsp;KB|`14.75%`|`76.47%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_WarpStar`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_WarpStar.c)|1.06&nbsp;KB|1.83&nbsp;KB|`58.08%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftmetal`](../blob/master/src/melee/ft/ftmetal.c)|1.1&nbsp;KB|1.76&nbsp;KB|`62.41%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ft_0CDD`](../blob/master/src/melee/ft/ft_0CDD.c)|2.87&nbsp;KB|4.05&nbsp;KB|`70.78%`|`40%`|`@bbr0n`|[AaronB-Hub](../commits?author=AaronB-Hub)
-[`melee/ft/chara/ftCommon/ftCo_Attack100`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Attack100.c)|19.91&nbsp;KB|24.46&nbsp;KB|`81.39%`|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/chara/ftCommon/ftCo_Attack100`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Attack100.c)|20.32&nbsp;KB|24.46&nbsp;KB|`83.06%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftkirby`](../blob/master/src/melee/ft/chara/ftKirby/ftkirby.c)|11.2&nbsp;KB|14.91&nbsp;KB|`75.11%`|`0.45%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftkirbyspecialn`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialn.c)|22.15&nbsp;KB|27.83&nbsp;KB|`79.58%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftkirbyyoshiegg`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyyoshiegg.c)|1.2&nbsp;KB|1.94&nbsp;KB|`62.19%`|`100%`|<!-- Discord -->|<!-- GitHub -->
