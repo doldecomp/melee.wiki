@@ -76,7 +76,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/gm/gmcamera`](../blob/master/src/melee/gm/gmcamera.c)|2.27&nbsp;KB|5.21&nbsp;KB|`43.59%`|`6.06%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1A3F`](../blob/master/src/melee/gm/gm_1A3F.c)|1.08&nbsp;KB|1.7&nbsp;KB|`63.68%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmregtyfall`](../blob/master/src/melee/gm/gmregtyfall.c)|2.88&nbsp;KB|5.29&nbsp;KB|`54.54%`|`48%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gm_1A4C`](../blob/master/src/melee/gm/gm_1A4C.c)|2.84&nbsp;KB|9.1&nbsp;KB|`31.16%`|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gm/gm_1A4C`](../blob/master/src/melee/gm/gm_1A4C.c)|2.84&nbsp;KB|9.1&nbsp;KB|`31.16%`|`9.05%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmstaffroll`](../blob/master/src/melee/gm/gmstaffroll.c)|1.42&nbsp;KB|9.81&nbsp;KB|`14.52%`|`0.47%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1B03`](../blob/master/src/melee/gm/gm_1B03.c)|8.08&nbsp;KB|10.33&nbsp;KB|`78.24%`|`0.01%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmclassic`](../blob/master/src/melee/gm/gmclassic.c)|1.91&nbsp;KB|5.02&nbsp;KB|`38.09%`|`1.67%`|<!-- Discord -->|<!-- GitHub -->
@@ -198,7 +198,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`auto_09_804D3D98_sdata`](../blob/master/src/auto_09_804D3D98_sdata.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_07_803CB828_data`](../blob/master/src/auto_07_803CB828_data.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_09_804D3E00_sdata`](../blob/master/src/auto_09_804D3E00_sdata.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gmopening`](../blob/master/src/melee/gm/gmopening.c)|2.16&nbsp;KB|2.16&nbsp;KB|`100%`|`32%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gm/gmopening`](../blob/master/src/melee/gm/gmopening.c)|2.16&nbsp;KB|2.16&nbsp;KB|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_08_804908A0_bss`](../blob/master/src/auto_08_804908A0_bss.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_11_804DBB60_sdata2`](../blob/master/src/auto_11_804DBB60_sdata2.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_07_803F7760_data`](../blob/master/src/auto_07_803F7760_data.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
