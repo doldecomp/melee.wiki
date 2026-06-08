@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-175 translation units
+174 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
@@ -136,7 +136,6 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/it/itspawn`](../blob/master/src/melee/it/itspawn.c)|1.55&nbsp;KB|4.33&nbsp;KB|`35.86%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/itdrop`](../blob/master/src/melee/it/itdrop.c)|896&nbsp;B|1.52&nbsp;KB|`58.79%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/itcoll`](../blob/master/src/melee/it/itcoll.c)|5.5&nbsp;KB|11.2&nbsp;KB|`49.14%`|`77.78%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itdosei`](../blob/master/src/melee/it/items/itdosei.c)|10.05&nbsp;KB|10.62&nbsp;KB|`94.62%`|`82.5%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itkusudama`](../blob/master/src/melee/it/items/itkusudama.c)|5.27&nbsp;KB|6.59&nbsp;KB|`79.92%`|`5.26%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itflipper`](../blob/master/src/melee/it/items/itflipper.c)|3.64&nbsp;KB|4.78&nbsp;KB|`76.3%`|`34.48%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itwstar`](../blob/master/src/melee/it/items/itwstar.c)|1.66&nbsp;KB|1.87&nbsp;KB|`89.08%`|`22.22%`|<!-- Discord -->|<!-- GitHub -->
@@ -206,7 +205,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## Fully linked
 
-863 translation units
+864 translation units
 
 File|.text %|data %
 -|-|-
@@ -719,6 +718,7 @@ File|.text %|data %
 [`melee/it/itzako`](../blob/master/src/melee/it/itzako.c)|`100%`|`100%`
 [`melee/it/items/itcapsule`](../blob/master/src/melee/it/items/itcapsule.c)|`100%`|`100%`
 [`melee/it/items/itbombhei`](../blob/master/src/melee/it/items/itbombhei.c)|`100%`|`100%`
+[`melee/it/items/itdosei`](../blob/master/src/melee/it/items/itdosei.c)|`100%`|`82.5%`
 [`melee/it/items/itheart`](../blob/master/src/melee/it/items/itheart.c)|`100%`|`100%`
 [`melee/it/items/ittomato`](../blob/master/src/melee/it/items/ittomato.c)|`100%`|`100%`
 [`melee/it/items/itstar`](../blob/master/src/melee/it/items/itstar.c)|`100%`|`100%`
