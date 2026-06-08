@@ -156,7 +156,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/if/if_2F72`](../blob/master/src/melee/if/if_2F72.c)|1.5&nbsp;KB|3.19&nbsp;KB|`46.93%`|`56.25%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifstock`](../blob/master/src/melee/if/ifstock.c)|4.31&nbsp;KB|14.32&nbsp;KB|`30.12%`|`99.14%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifmagnify`](../blob/master/src/melee/if/ifmagnify.c)|1.29&nbsp;KB|4.81&nbsp;KB|`26.77%`|`39.47%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/if/ifprize`](../blob/master/src/melee/if/ifprize.c)|1.32&nbsp;KB|2.33&nbsp;KB|`56.43%`|`1.53%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/if/ifprize`](../blob/master/src/melee/if/ifprize.c)|1.32&nbsp;KB|2.33&nbsp;KB|`56.43%`|`1.11%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifcoget`](../blob/master/src/melee/if/ifcoget.c)|2.01&nbsp;KB|2.76&nbsp;KB|`72.9%`|`1.79%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/soundtest`](../blob/master/src/melee/if/soundtest.c)|8.21&nbsp;KB|9.83&nbsp;KB|`83.48%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/textdraw`](../blob/master/src/melee/if/textdraw.c)|1.7&nbsp;KB|2.54&nbsp;KB|`66.82%`|`0%`|<!-- Discord -->|<!-- GitHub -->
@@ -190,7 +190,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## .text matched - data / linking left
 
-10 translation units
+9 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
@@ -202,12 +202,11 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`auto_08_804908A0_bss`](../blob/master/src/auto_08_804908A0_bss.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_11_804DBB60_sdata2`](../blob/master/src/auto_11_804DBB60_sdata2.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_07_803F7760_data`](../blob/master/src/auto_07_803F7760_data.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/if/if_2FC93`](../blob/master/src/melee/if/if_2FC93.c)|2.79&nbsp;KB|2.79&nbsp;KB|`100%`|`12.33%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_40FF`](../blob/master/src/sysdolphin/baselib/hsd_40FF.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 
 ## Fully linked
 
-866 translation units
+867 translation units
 
 File|.text %|data %
 -|-|-
@@ -875,6 +874,7 @@ File|.text %|data %
 [`melee/if/iftime`](../blob/master/src/melee/if/iftime.c)|`100%`|`100%`
 [`melee/if/ifnametag`](../blob/master/src/melee/if/ifnametag.c)|`100%`|`100%`
 [`melee/if/ifhazard`](../blob/master/src/melee/if/ifhazard.c)|`100%`|`100%`
+[`melee/if/if_2FC93`](../blob/master/src/melee/if/if_2FC93.c)|`100%`|`100%`
 [`melee/vi/vi`](../blob/master/src/melee/vi/vi.c)|`100%`|`100%`
 [`melee/vi/vi0102`](../blob/master/src/melee/vi/vi0102.c)|`100%`|`100%`
 [`melee/vi/vi0402`](../blob/master/src/melee/vi/vi0402.c)|`100%`|`100%`
