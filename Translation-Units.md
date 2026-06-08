@@ -15,7 +15,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/lb/lbcollision`](../blob/master/src/melee/lb/lbcollision.c)|14.2&nbsp;KB|20.96&nbsp;KB|`67.74%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lb_00CE`](../blob/master/src/melee/lb/lb_00CE.c)|760&nbsp;B|1.18&nbsp;KB|`64.41%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbshadow`](../blob/master/src/melee/lb/lbshadow.c)|1.59&nbsp;KB|4.1&nbsp;KB|`38.79%`|`56.25%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/lb/lb_00F9`](../blob/master/src/melee/lb/lb_00F9.c)|8.1&nbsp;KB|20.68&nbsp;KB|`39.16%`|`8.51%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/lb/lb_00F9`](../blob/master/src/melee/lb/lb_00F9.c)|8.65&nbsp;KB|20.68&nbsp;KB|`41.83%`|`8.51%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbarq`](../blob/master/src/melee/lb/lbarq.c)|256&nbsp;B|872&nbsp;B|`29.36%`|`3.12%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbmemory`](../blob/master/src/melee/lb/lbmemory.c)|2.02&nbsp;KB|2.73&nbsp;KB|`74.08%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbheap`](../blob/master/src/melee/lb/lbheap.c)|1.49&nbsp;KB|2.19&nbsp;KB|`68.19%`|`100%`|<!-- Discord -->|<!-- GitHub -->
