@@ -27,7 +27,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/lb/lbbgflash`](../blob/master/src/melee/lb/lbbgflash.c)|2.05&nbsp;KB|8.42&nbsp;KB|`24.33%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbrefract`](../blob/master/src/melee/lb/lbrefract.c)|3.26&nbsp;KB|4.98&nbsp;KB|`65.38%`|`26.67%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbaudio_ax`](../blob/master/src/melee/lb/lbaudio_ax.c)|12.27&nbsp;KB|23.36&nbsp;KB|`52.52%`|`0.03%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/cm/camera`](../blob/master/src/melee/cm/camera.c)|19.74&nbsp;KB|35.37&nbsp;KB|`55.8%`|`2.4%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/cm/camera`](../blob/master/src/melee/cm/camera.c)|19.97&nbsp;KB|35.37&nbsp;KB|`56.45%`|`2.4%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/pl/pltrick`](../blob/master/src/melee/pl/pltrick.c)|1.33&nbsp;KB|2.99&nbsp;KB|`44.58%`|`4.35%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mp/mpcoll`](../blob/master/src/melee/mp/mpcoll.c)|42.9&nbsp;KB|46.32&nbsp;KB|`92.63%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mp/mplib`](../blob/master/src/melee/mp/mplib.c)|28.52&nbsp;KB|54.68&nbsp;KB|`52.17%`|`0.5%`|<!-- Discord -->|<!-- GitHub -->
@@ -50,7 +50,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/ftcpuattack`](../blob/master/src/melee/ft/ftcpuattack.c)|15.94&nbsp;KB|28.89&nbsp;KB|`55.17%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_ThrownKirby`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_ThrownKirby.c)|2.09&nbsp;KB|3.58&nbsp;KB|`58.26%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftmaterial`](../blob/master/src/melee/ft/ftmaterial.c)|920&nbsp;B|2.72&nbsp;KB|`33.77%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftCommon/ftCo_Bury`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Bury.c)|2.27&nbsp;KB|3.46&nbsp;KB|`65.62%`|`75%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/chara/ftCommon/ftCo_Bury`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Bury.c)|2.82&nbsp;KB|3.46&nbsp;KB|`81.6%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftafterimage`](../blob/master/src/melee/ft/ftafterimage.c)|436&nbsp;B|2.96&nbsp;KB|`14.75%`|`76.47%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_WarpStar`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_WarpStar.c)|1.06&nbsp;KB|1.83&nbsp;KB|`58.08%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftmetal`](../blob/master/src/melee/ft/ftmetal.c)|1.1&nbsp;KB|1.76&nbsp;KB|`62.41%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -69,7 +69,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/gm/gmresult`](../blob/master/src/melee/gm/gmresult.c)|3.24&nbsp;KB|13.49&nbsp;KB|`24.05%`|`49.24%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmresultplayer`](../blob/master/src/melee/gm/gmresultplayer.c)|4.42&nbsp;KB|13.79&nbsp;KB|`32.08%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmregclear`](../blob/master/src/melee/gm/gmregclear.c)|13.56&nbsp;KB|29.08&nbsp;KB|`46.62%`|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gm_1832`](../blob/master/src/melee/gm/gm_1832.c)|8.44&nbsp;KB|29.37&nbsp;KB|`28.73%`|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gm/gm_1832`](../blob/master/src/melee/gm/gm_1832.c)|8.52&nbsp;KB|29.37&nbsp;KB|`29.02%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_18A5`](../blob/master/src/melee/gm/gm_18A5.c)|17.2&nbsp;KB|70.58&nbsp;KB|`24.38%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmtou`](../blob/master/src/melee/gm/gmtou.c)|6.12&nbsp;KB|14.08&nbsp;KB|`43.49%`|`9.09%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_19EF`](../blob/master/src/melee/gm/gm_19EF.c)|2.05&nbsp;KB|7.79&nbsp;KB|`26.28%`|`23.08%`|<!-- Discord -->|<!-- GitHub -->
@@ -163,7 +163,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ty/toy`](../blob/master/src/melee/ty/toy.c)|16.45&nbsp;KB|54.37&nbsp;KB|`30.26%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ty/tylist`](../blob/master/src/melee/ty/tylist.c)|3.88&nbsp;KB|9.71&nbsp;KB|`39.93%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ty/tyfigupon`](../blob/master/src/melee/ty/tyfigupon.c)|1.3&nbsp;KB|14.38&nbsp;KB|`9.01%`|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ty/tydisplay`](../blob/master/src/melee/ty/tydisplay.c)|6.83&nbsp;KB|18.12&nbsp;KB|`37.7%`|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ty/tydisplay`](../blob/master/src/melee/ty/tydisplay.c)|7.57&nbsp;KB|18.12&nbsp;KB|`41.77%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/vi/vi0401`](../blob/master/src/melee/vi/vi0401.c)|692&nbsp;B|1.73&nbsp;KB|`39.95%`|`70.27%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/vi/vi0501`](../blob/master/src/melee/vi/vi0501.c)|1.19&nbsp;KB|1.84&nbsp;KB|`64.71%`|`76.47%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/vi/vi0502`](../blob/master/src/melee/vi/vi0502.c)|340&nbsp;B|1.47&nbsp;KB|`23.16%`|`12.5%`|<!-- Discord -->|<!-- GitHub -->
