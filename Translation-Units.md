@@ -54,7 +54,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/ft/ftafterimage`](../blob/master/src/melee/ft/ftafterimage.c)|436&nbsp;B|2.96&nbsp;KB|`14.75%`|`76.47%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_WarpStar`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_WarpStar.c)|1.06&nbsp;KB|1.83&nbsp;KB|`58.08%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftmetal`](../blob/master/src/melee/ft/ftmetal.c)|1.1&nbsp;KB|1.76&nbsp;KB|`62.41%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/ft_0CDD`](../blob/master/src/melee/ft/ft_0CDD.c)|2.87&nbsp;KB|4.05&nbsp;KB|`70.78%`|`40%`|`@bbr0n`|[AaronB-Hub](../commits?author=AaronB-Hub)
+[`melee/ft/ft_0CDD`](../blob/master/src/melee/ft/ft_0CDD.c)|2.87&nbsp;KB|4.05&nbsp;KB|`70.78%`|`40%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Attack100`](../blob/master/src/melee/ft/chara/ftCommon/ftCo_Attack100.c)|20.32&nbsp;KB|24.46&nbsp;KB|`83.06%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftkirby`](../blob/master/src/melee/ft/chara/ftKirby/ftkirby.c)|11.2&nbsp;KB|14.91&nbsp;KB|`75.11%`|`0.45%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftkirbyspecialn`](../blob/master/src/melee/ft/chara/ftKirby/ftkirbyspecialn.c)|22.15&nbsp;KB|27.83&nbsp;KB|`79.58%`|`0%`|<!-- Discord -->|<!-- GitHub -->
