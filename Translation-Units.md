@@ -189,7 +189,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## .text matched - data / linking left
 
-9 translation units
+8 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
@@ -197,7 +197,6 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`auto_09_804D3D98_sdata`](../blob/master/src/auto_09_804D3D98_sdata.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_07_803CB828_data`](../blob/master/src/auto_07_803CB828_data.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_09_804D3E00_sdata`](../blob/master/src/auto_09_804D3E00_sdata.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gmopening`](../blob/master/src/melee/gm/gmopening.c)|2.16&nbsp;KB|2.16&nbsp;KB|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_08_804908A0_bss`](../blob/master/src/auto_08_804908A0_bss.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_11_804DBB60_sdata2`](../blob/master/src/auto_11_804DBB60_sdata2.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_07_803F7760_data`](../blob/master/src/auto_07_803F7760_data.c)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
@@ -205,7 +204,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## Fully linked
 
-870 translation units
+871 translation units
 
 File|.text %|data %
 -|-|-
@@ -626,6 +625,7 @@ File|.text %|data %
 [`melee/gm/gmvsmelee`](../blob/master/src/melee/gm/gmvsmelee.c)|`100%`|`100%`
 [`melee/gm/gmvsdata`](../blob/master/src/melee/gm/gmvsdata.c)|&mdash;|`100%`
 [`melee/gm/gmmovieend`](../blob/master/src/melee/gm/gmmovieend.c)|`100%`|`100%`
+[`melee/gm/gmopening`](../blob/master/src/melee/gm/gmopening.c)|`100%`|`100%`
 [`melee/gm/gmhowto`](../blob/master/src/melee/gm/gmhowto.c)|`100%`|`100%`
 [`melee/gm/gmomake15`](../blob/master/src/melee/gm/gmomake15.c)|`100%`|`100%`
 [`melee/gm/gmprogressive`](../blob/master/src/melee/gm/gmprogressive.c)|`100%`|`100%`
