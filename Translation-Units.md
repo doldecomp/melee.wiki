@@ -188,7 +188,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## .text matched - data / linking left
 
-9 translation units
+8 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
@@ -197,14 +197,13 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`auto_07_803CB828_data`](https://decomp.dev/doldecomp/melee?unit=main%2Fauto_07_803CB828_data)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_09_804D3E00_sdata`](https://decomp.dev/doldecomp/melee?unit=main%2Fauto_09_804D3E00_sdata)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_08_804908A0_bss`](https://decomp.dev/doldecomp/melee?unit=main%2Fauto_08_804908A0_bss)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/grinishie2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrinishie2)|5.18&nbsp;KB|5.18&nbsp;KB|`100%`|`5.56%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_11_804DBB60_sdata2`](https://decomp.dev/doldecomp/melee?unit=main%2Fauto_11_804DBB60_sdata2)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_07_803F7760_data`](https://decomp.dev/doldecomp/melee?unit=main%2Fauto_07_803F7760_data)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_40FF`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_40FF)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 
 ## Fully linked
 
-871 translation units
+872 translation units
 
 File|.text %|data %
 -|-|-
@@ -652,6 +651,7 @@ File|.text %|data %
 [`melee/gr/grfzerocar`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrfzerocar)|`100%`|`100%`
 [`melee/gr/grizumi`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrizumi)|`100%`|`100%`
 [`melee/gr/grstory`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrstory)|`100%`|`100%`
+[`melee/gr/grinishie2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrinishie2)|`100%`|`100%`
 [`melee/gr/grkraid`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrkraid)|`100%`|`100%`
 [`melee/gr/grshrine`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrshrine)|`100%`|`100%`
 [`melee/gr/grgarden`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrgarden)|`100%`|`100%`
