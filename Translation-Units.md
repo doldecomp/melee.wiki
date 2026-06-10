@@ -96,7 +96,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/gr/grbigblue`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrbigblue)|7.48&nbsp;KB|42.16&nbsp;KB|`17.74%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grmutecity`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrmutecity)|5.74&nbsp;KB|12.45&nbsp;KB|`46.13%`|`29.62%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grfourside`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrfourside)|2.7&nbsp;KB|5.42&nbsp;KB|`49.85%`|`17.24%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/grgreatbay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrgreatbay)|6.08&nbsp;KB|9.77&nbsp;KB|`62.18%`|`98.85%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gr/grgreatbay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrgreatbay)|8.83&nbsp;KB|9.77&nbsp;KB|`90.34%`|`98.85%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/gricemt`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgricemt)|11.62&nbsp;KB|16.54&nbsp;KB|`70.26%`|`0.68%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grinishie1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrinishie1)|3.36&nbsp;KB|8.89&nbsp;KB|`37.85%`|`4.48%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grrcruise`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrrcruise)|4.22&nbsp;KB|11&nbsp;KB|`38.35%`|`0%`|<!-- Discord -->|<!-- GitHub -->
