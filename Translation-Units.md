@@ -28,9 +28,9 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/lb/lbrefract`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbrefract)|3.26&nbsp;KB|4.98&nbsp;KB|`65.38%`|`26.67%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbaudio_ax`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbaudio_ax)|12.27&nbsp;KB|23.36&nbsp;KB|`52.52%`|`0.03%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/cm/camera`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fcm%2Fcamera)|19.97&nbsp;KB|35.37&nbsp;KB|`56.45%`|`2.4%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/pl/pltrick`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fpl%2Fpltrick)|1.33&nbsp;KB|2.99&nbsp;KB|`44.58%`|`4.35%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/pl/pltrick`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fpl%2Fpltrick)|1.74&nbsp;KB|2.99&nbsp;KB|`58.1%`|`4.35%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mp/mpcoll`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmp%2Fmpcoll)|42.9&nbsp;KB|46.32&nbsp;KB|`92.63%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/mp/mplib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmp%2Fmplib)|28.52&nbsp;KB|54.68&nbsp;KB|`52.17%`|`0.5%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/mp/mplib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmp%2Fmplib)|29.82&nbsp;KB|54.68&nbsp;KB|`54.55%`|`0.5%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mp/mpisland`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmp%2Fmpisland)|1.64&nbsp;KB|3.52&nbsp;KB|`46.48%`|`6.45%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ef/efsync`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fef%2Fefsync)|0&nbsp;B|8.08&nbsp;KB|`0%`|`13.47%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ef/efasync`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fef%2Fefasync)|1.81&nbsp;KB|16.51&nbsp;KB|`10.97%`|`5.44%`|<!-- Discord -->|<!-- GitHub -->
@@ -128,7 +128,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/mn/mnsoundtest`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsoundtest)|3.07&nbsp;KB|6.22&nbsp;KB|`49.29%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnevent`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnevent)|2.79&nbsp;KB|6.86&nbsp;KB|`40.64%`|`0%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/mn/mndatadel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndatadel)|1.64&nbsp;KB|6.54&nbsp;KB|`25.14%`|`90.36%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mncount`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmncount)|2.74&nbsp;KB|5.95&nbsp;KB|`46.07%`|`3.23%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/mn/mncount`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmncount)|3.59&nbsp;KB|5.95&nbsp;KB|`60.32%`|`3.23%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mninfo`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmninfo)|1.24&nbsp;KB|3.82&nbsp;KB|`32.43%`|`42%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsnap)|2.13&nbsp;KB|22.46&nbsp;KB|`9.49%`|`24.75%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnstagesel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnstagesel)|4.99&nbsp;KB|8.76&nbsp;KB|`56.97%`|`91.6%`|<!-- Discord -->|<!-- GitHub -->
