@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-174 translation units
+173 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
@@ -99,7 +99,6 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`melee/gr/grgreatbay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrgreatbay)|6.08&nbsp;KB|9.77&nbsp;KB|`62.18%`|`98.85%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/gricemt`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgricemt)|11.62&nbsp;KB|16.54&nbsp;KB|`70.26%`|`0.68%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grinishie1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrinishie1)|3.36&nbsp;KB|8.89&nbsp;KB|`37.85%`|`4.48%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/grinishie2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrinishie2)|4.83&nbsp;KB|5.18&nbsp;KB|`93.28%`|`5.56%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grrcruise`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrrcruise)|4.22&nbsp;KB|11&nbsp;KB|`38.35%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/gryorster`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgryorster)|1.17&nbsp;KB|3.02&nbsp;KB|`38.68%`|`85.71%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grvenom`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrvenom)|3.85&nbsp;KB|14.34&nbsp;KB|`26.87%`|`0%`|<!-- Discord -->|<!-- GitHub -->
@@ -189,7 +188,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 
 ## .text matched - data / linking left
 
-8 translation units
+9 translation units
 
 File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-
@@ -198,6 +197,7 @@ File|Matched|Total|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 [`auto_07_803CB828_data`](https://decomp.dev/doldecomp/melee?unit=main%2Fauto_07_803CB828_data)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_09_804D3E00_sdata`](https://decomp.dev/doldecomp/melee?unit=main%2Fauto_09_804D3E00_sdata)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_08_804908A0_bss`](https://decomp.dev/doldecomp/melee?unit=main%2Fauto_08_804908A0_bss)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gr/grinishie2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrinishie2)|5.18&nbsp;KB|5.18&nbsp;KB|`100%`|`5.56%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_11_804DBB60_sdata2`](https://decomp.dev/doldecomp/melee?unit=main%2Fauto_11_804DBB60_sdata2)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_07_803F7760_data`](https://decomp.dev/doldecomp/melee?unit=main%2Fauto_07_803F7760_data)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_40FF`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_40FF)|0&nbsp;B|0&nbsp;B|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
