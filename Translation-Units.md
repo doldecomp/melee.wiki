@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-167 translation units
+166 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -27,7 +27,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`sysdolphin/baselib/cobj`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fcobj)|12.85&nbsp;KB|12.86&nbsp;KB|13&nbsp;B|`99.9%`|`76.36%`|`@werewolf.zip`|[PsiLupan](../commits?author=PsiLupan)
 [`melee/gm/gm_1A3F`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1A3F)|1.68&nbsp;KB|1.7&nbsp;KB|14&nbsp;B|`99.22%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbcardnew`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbcardnew)|10.81&nbsp;KB|10.82&nbsp;KB|16&nbsp;B|`99.86%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/itdrop`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitdrop)|1.51&nbsp;KB|1.52&nbsp;KB|17&nbsp;B|`98.9%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itkyasarin`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitkyasarin)|5.39&nbsp;KB|5.41&nbsp;KB|18&nbsp;B|`99.68%`|`95.35%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/vi/vi0502`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0502)|1.45&nbsp;KB|1.47&nbsp;KB|18&nbsp;B|`98.81%`|`12.5%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbmemory`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbmemory)|2.71&nbsp;KB|2.73&nbsp;KB|19&nbsp;B|`99.34%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -197,7 +196,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-878 translation units
+879 translation units
 
 File|.text %|data %
 -|-|-
@@ -707,6 +706,7 @@ File|.text %|data %
 [`melee/it/it_26B1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fit_26B1)|`100%`|`100%`
 [`melee/it/itgroundcoll`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitgroundcoll)|`100%`|`100%`
 [`melee/it/itdraw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitdraw)|`100%`|`100%`
+[`melee/it/itdrop`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitdrop)|`100%`|`100%`
 [`melee/it/it_3F14`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fit_3F14)|&mdash;|`100%`
 [`melee/it/it_2725`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fit_2725)|`100%`|`100%`
 [`melee/it/ithitbox`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fithitbox)|`100%`|`100%`
