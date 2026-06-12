@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-170 translation units
+169 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -34,7 +34,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/vi/vi0502`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0502)|1.45&nbsp;KB|1.47&nbsp;KB|18&nbsp;B|`98.81%`|`12.5%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbmemory`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbmemory)|2.71&nbsp;KB|2.73&nbsp;KB|19&nbsp;B|`99.34%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/texp`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Ftexp)|11.14&nbsp;KB|11.16&nbsp;KB|19&nbsp;B|`99.83%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`sysdolphin/baselib/quatlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fquatlib)|2.71&nbsp;KB|2.73&nbsp;KB|20&nbsp;B|`99.27%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbarq`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbarq)|851&nbsp;B|872&nbsp;B|21&nbsp;B|`97.68%`|`3.12%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/pl/pltrick`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fpl%2Fpltrick)|2.96&nbsp;KB|2.99&nbsp;KB|23&nbsp;B|`99.25%`|`4.35%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbdvd`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbdvd)|7.52&nbsp;KB|7.54&nbsp;KB|24&nbsp;B|`99.69%`|`95.92%`|<!-- Discord -->|<!-- GitHub -->
@@ -200,7 +199,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-875 translation units
+876 translation units
 
 File|.text %|data %
 -|-|-
@@ -1058,6 +1057,7 @@ File|.text %|data %
 [`sysdolphin/baselib/perf`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fperf)|`100%`|`100%`
 [`sysdolphin/baselib/list`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Flist)|`100%`|`100%`
 [`sysdolphin/baselib/object`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fobject)|`100%`|`100%`
+[`sysdolphin/baselib/quatlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fquatlib)|`100%`|`100%`
 [`sysdolphin/baselib/memory`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fmemory)|`100%`|`100%`
 [`sysdolphin/baselib/shadow`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fshadow)|`100%`|`100%`
 [`sysdolphin/baselib/archive`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Farchive)|`100%`|`100%`
