@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-165 translation units
+164 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -16,7 +16,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/ft/ftmaterial`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftmaterial)|2.72&nbsp;KB|2.72&nbsp;KB|4&nbsp;B|`99.87%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itpikachuthunder`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitpikachuthunder)|1.9&nbsp;KB|1.91&nbsp;KB|4&nbsp;B|`99.8%`|`66.67%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/sobjlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsobjlib)|4.85&nbsp;KB|4.85&nbsp;KB|4&nbsp;B|`99.94%`|`85.42%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itseakchain`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitseakchain)|8.81&nbsp;KB|8.81&nbsp;KB|5&nbsp;B|`99.95%`|`78.95%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itmewtwoshadowball`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitmewtwoshadowball)|5.34&nbsp;KB|5.35&nbsp;KB|5&nbsp;B|`99.92%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifprize`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifprize)|2.33&nbsp;KB|2.33&nbsp;KB|6&nbsp;B|`99.77%`|`1.11%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itlinkboomerang`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitlinkboomerang)|9.81&nbsp;KB|9.82&nbsp;KB|7&nbsp;B|`99.94%`|`62.96%`|<!-- Discord -->|<!-- GitHub -->
@@ -195,7 +194,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-880 translation units
+881 translation units
 
 File|.text %|data %
 -|-|-
@@ -784,6 +783,7 @@ File|.text %|data %
 [`melee/it/items/itsamusbomb`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitsamusbomb)|`100%`|`100%`
 [`melee/it/items/itsamuschargeshot`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitsamuschargeshot)|`100%`|`100%`
 [`melee/it/items/itsamusmissile`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitsamusmissile)|`100%`|`100%`
+[`melee/it/items/itseakchain`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitseakchain)|`100%`|`100%`
 [`melee/it/items/itpeachexplode`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitpeachexplode)|`100%`|`100%`
 [`melee/it/items/itpeachturnip`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitpeachturnip)|`100%`|`100%`
 [`melee/it/items/itpeachparasol`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitpeachparasol)|`100%`|`100%`
