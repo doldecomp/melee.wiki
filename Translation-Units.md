@@ -116,7 +116,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/mn/mndatadel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndatadel)|6.2&nbsp;KB|6.54&nbsp;KB|344&nbsp;B|`94.75%`|`90.36%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmclassic`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmclassic)|4.67&nbsp;KB|5.02&nbsp;KB|345&nbsp;B|`93.14%`|`1.67%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftkirby`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirby)|14.56&nbsp;KB|14.91&nbsp;KB|350&nbsp;B|`97.66%`|`0.45%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/grbigblueroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrbigblueroute)|9.75&nbsp;KB|10.1&nbsp;KB|354&nbsp;B|`96.5%`|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gr/grbigblueroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrbigblueroute)|9.75&nbsp;KB|10.1&nbsp;KB|350&nbsp;B|`96.54%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmstaffroll`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmstaffroll)|9.44&nbsp;KB|9.81&nbsp;KB|368&nbsp;B|`96.25%`|`0.47%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/soundtest`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fsoundtest)|9.45&nbsp;KB|9.83&nbsp;KB|378&nbsp;B|`96.16%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnsoundtest`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsoundtest)|5.84&nbsp;KB|6.22&nbsp;KB|379&nbsp;B|`93.92%`|`100%`|<!-- Discord -->|<!-- GitHub -->
