@@ -172,7 +172,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/ty/toy`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fty%2Ftoy)|51.13&nbsp;KB|54.37&nbsp;KB|3.24&nbsp;KB|`94.04%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mncharsel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmncharsel)|42.61&nbsp;KB|45.85&nbsp;KB|3.24&nbsp;KB|`92.93%`|`1.18%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/particle`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fparticle)|53.31&nbsp;KB|57.87&nbsp;KB|4.56&nbsp;KB|`92.12%`|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftCommon/ftCo_0A01`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_0A01)|76.01&nbsp;KB|81.08&nbsp;KB|5.08&nbsp;KB|`93.74%`|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/chara/ftCommon/ftCo_0A01`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_0A01)|76.01&nbsp;KB|81.08&nbsp;KB|5.08&nbsp;KB|`93.74%`|`0%`|@ribbanya|ribbanya
 [`sysdolphin/baselib/hsd_3AA7`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3AA7)|27.64&nbsp;KB|32.87&nbsp;KB|5.22&nbsp;KB|`84.11%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_18A5`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_18A5)|65.26&nbsp;KB|70.58&nbsp;KB|5.32&nbsp;KB|`92.47%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/psdisp`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fpsdisp)|10.71&nbsp;KB|16.79&nbsp;KB|6.08&nbsp;KB|`63.8%`|`4.6%`|<!-- Discord -->|<!-- GitHub -->
