@@ -137,11 +137,11 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/if/ifstatus`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifstatus)|10.01&nbsp;KB|10.62&nbsp;KB|606&nbsp;B|`94.29%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbbgflash`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbbgflash)|7.79&nbsp;KB|8.42&nbsp;KB|630&nbsp;B|`92.53%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mndiagram2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndiagram2)|7.92&nbsp;KB|8.55&nbsp;KB|635&nbsp;B|`92.58%`|`0%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
+[`melee/cm/camera`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fcm%2Fcamera)|34.72&nbsp;KB|35.37&nbsp;KB|649&nbsp;B|`98.17%`|`2.4%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsnap)|21.8&nbsp;KB|22.46&nbsp;KB|662&nbsp;B|`97.06%`|`24.75%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mp/mplib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmp%2Fmplib)|54&nbsp;KB|54.68&nbsp;KB|678&nbsp;B|`98.76%`|`0.5%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grinishie1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrinishie1)|8.21&nbsp;KB|8.89&nbsp;KB|683&nbsp;B|`92.32%`|`4.48%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/synth`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsynth)|13.66&nbsp;KB|14.34&nbsp;KB|683&nbsp;B|`95.24%`|`86.38%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/cm/camera`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fcm%2Fcamera)|34.69&nbsp;KB|35.37&nbsp;KB|685&nbsp;B|`98.07%`|`2.4%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnstagesw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnstagesw)|6.31&nbsp;KB|7.01&nbsp;KB|696&nbsp;B|`90.07%`|`21.88%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftcoll`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftcoll)|23.16&nbsp;KB|23.89&nbsp;KB|737&nbsp;B|`96.92%`|`85.37%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grvenom`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrvenom)|13.57&nbsp;KB|14.34&nbsp;KB|763&nbsp;B|`94.68%`|`0%`|<!-- Discord -->|<!-- GitHub -->
