@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-163 translation units
+162 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -17,7 +17,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/ft/ftmaterial`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftmaterial)|2.72&nbsp;KB|2.72&nbsp;KB|4&nbsp;B|`99.87%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itpikachuthunder`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitpikachuthunder)|1.9&nbsp;KB|1.91&nbsp;KB|4&nbsp;B|`99.8%`|`66.67%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/sobjlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsobjlib)|4.85&nbsp;KB|4.85&nbsp;KB|4&nbsp;B|`99.94%`|`85.42%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itmewtwoshadowball`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitmewtwoshadowball)|5.34&nbsp;KB|5.35&nbsp;KB|5&nbsp;B|`99.92%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifprize`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifprize)|2.33&nbsp;KB|2.33&nbsp;KB|6&nbsp;B|`99.77%`|`1.11%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itlinkboomerang`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitlinkboomerang)|9.81&nbsp;KB|9.82&nbsp;KB|7&nbsp;B|`99.94%`|`62.96%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itflipper`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitflipper)|4.77&nbsp;KB|4.78&nbsp;KB|8&nbsp;B|`99.85%`|`34.48%`|<!-- Discord -->|<!-- GitHub -->
@@ -193,7 +192,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-882 translation units
+883 translation units
 
 File|.text %|data %
 -|-|-
@@ -798,6 +797,7 @@ File|.text %|data %
 [`melee/it/items/itzeldadinfire`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitzeldadinfire)|`100%`|`100%`
 [`melee/it/items/itzeldadinfireexplode`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitzeldadinfireexplode)|`100%`|`100%`
 [`melee/it/items/itmewtwodisable`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitmewtwodisable)|`100%`|`100%`
+[`melee/it/items/itmewtwoshadowball`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitmewtwoshadowball)|`100%`|`100%`
 [`melee/it/items/itgamewatchgreenhouse`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitgamewatchgreenhouse)|`100%`|`100%`
 [`melee/it/items/itgamewatchmanhole`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitgamewatchmanhole)|`100%`|`100%`
 [`melee/it/items/itgamewatchfire`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitgamewatchfire)|`100%`|`100%`
