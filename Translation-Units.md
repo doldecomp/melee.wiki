@@ -8,13 +8,12 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-164 translation units
+163 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
 [`melee/it/items/itlinkbomb`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitlinkbomb)|9.3&nbsp;KB|9.3&nbsp;KB|1&nbsp;B|`99.99%`|`79.31%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/cobj`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fcobj)|12.86&nbsp;KB|12.86&nbsp;KB|2&nbsp;B|`99.99%`|`76.36%`|`@werewolf.zip`|[PsiLupan](../commits?author=PsiLupan)
-[`melee/ft/ftaction`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftaction)|9.62&nbsp;KB|9.62&nbsp;KB|3&nbsp;B|`99.97%`|`92.96%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftmaterial`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftmaterial)|2.72&nbsp;KB|2.72&nbsp;KB|4&nbsp;B|`99.87%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itpikachuthunder`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitpikachuthunder)|1.9&nbsp;KB|1.91&nbsp;KB|4&nbsp;B|`99.8%`|`66.67%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/sobjlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsobjlib)|4.85&nbsp;KB|4.85&nbsp;KB|4&nbsp;B|`99.94%`|`85.42%`|<!-- Discord -->|<!-- GitHub -->
@@ -194,7 +193,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-881 translation units
+882 translation units
 
 File|.text %|data %
 -|-|-
@@ -222,6 +221,7 @@ File|.text %|data %
 [`melee/ef/efalt`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fef%2Fefalt)|`100%`|`100%`
 [`melee/ft/fighter`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Ffighter)|`100%`|`100%`
 [`melee/ft/ftanim`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftanim)|`100%`|`100%`
+[`melee/ft/ftaction`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftaction)|`100%`|`100%`
 [`melee/ft/ftparts`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftparts)|`100%`|`100%`
 [`melee/ft/ftcamera`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftcamera)|`100%`|`100%`
 [`melee/ft/ft_07C1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_07C1)|`100%`|`100%`
