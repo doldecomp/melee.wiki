@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-160 translation units
+159 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -51,7 +51,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/vi/vi0401`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0401)|1.69&nbsp;KB|1.73&nbsp;KB|44&nbsp;B|`97.47%`|`70.27%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itsamusgrapple`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitsamusgrapple)|15.73&nbsp;KB|15.77&nbsp;KB|45&nbsp;B|`99.72%`|`37.14%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grzakogenerator`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrzakogenerator)|3.06&nbsp;KB|3.11&nbsp;KB|47&nbsp;B|`98.51%`|`81.82%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/groldyoshi`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgroldyoshi)|3.23&nbsp;KB|3.28&nbsp;KB|48&nbsp;B|`98.57%`|`97.56%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnmain`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnmain)|24.41&nbsp;KB|24.46&nbsp;KB|49&nbsp;B|`99.8%`|`97.84%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_DamageIce`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_DamageIce)|4.21&nbsp;KB|4.26&nbsp;KB|57&nbsp;B|`98.67%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_16AE`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_16AE)|17.17&nbsp;KB|17.22&nbsp;KB|58&nbsp;B|`99.67%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -189,7 +188,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-885 translation units
+886 translation units
 
 File|.text %|data %
 -|-|-
@@ -651,6 +650,7 @@ File|.text %|data %
 [`melee/gr/grfigure1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrfigure1)|`100%`|`100%`
 [`melee/gr/grfigure2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrfigure2)|`100%`|`100%`
 [`melee/gr/grfigure3`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrfigure3)|`100%`|`100%`
+[`melee/gr/groldyoshi`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgroldyoshi)|`100%`|`100%`
 [`melee/gr/grfigureget`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrfigureget)|`100%`|`100%`
 [`melee/gr/grbattle`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrbattle)|`100%`|`100%`
 [`melee/gr/grlast`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrlast)|`100%`|`100%`
