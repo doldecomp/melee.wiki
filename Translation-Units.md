@@ -8,13 +8,12 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-159 translation units
+158 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
 [`melee/it/items/itlinkbomb`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitlinkbomb)|9.3&nbsp;KB|9.3&nbsp;KB|1&nbsp;B|`99.99%`|`79.31%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/cobj`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fcobj)|12.86&nbsp;KB|12.86&nbsp;KB|2&nbsp;B|`99.99%`|`76.36%`|`@werewolf.zip`|[PsiLupan](../commits?author=PsiLupan)
-[`melee/ft/ftmaterial`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftmaterial)|2.72&nbsp;KB|2.72&nbsp;KB|4&nbsp;B|`99.87%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itpikachuthunder`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitpikachuthunder)|1.9&nbsp;KB|1.91&nbsp;KB|4&nbsp;B|`99.8%`|`66.67%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/sobjlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsobjlib)|4.85&nbsp;KB|4.85&nbsp;KB|4&nbsp;B|`99.94%`|`85.42%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifprize`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifprize)|2.33&nbsp;KB|2.33&nbsp;KB|6&nbsp;B|`99.77%`|`1.11%`|<!-- Discord -->|<!-- GitHub -->
@@ -188,7 +187,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-886 translation units
+887 translation units
 
 File|.text %|data %
 -|-|-
@@ -305,6 +304,7 @@ File|.text %|data %
 [`melee/ft/ft_0BEC`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0BEC)|`100%`|`100%`
 [`melee/ft/ft_0BEF`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0BEF)|`100%`|`100%`
 [`melee/ft/ft_0BF0`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0BF0)|`100%`|`100%`
+[`melee/ft/ftmaterial`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftmaterial)|`100%`|`100%`
 [`melee/ft/ftcolanim`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftcolanim)|`100%`|`100%`
 [`melee/ft/ftdevice`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftdevice)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_FlyReflect`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_FlyReflect)|`100%`|`100%`
