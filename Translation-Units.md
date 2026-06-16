@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-161 translation units
+160 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -66,7 +66,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/ft/ftmetal`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftmetal)|1.69&nbsp;KB|1.76&nbsp;KB|70&nbsp;B|`96.03%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftYoshi/ftYs_SpecialS`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftYoshi%2FftYs_SpecialS)|15.99&nbsp;KB|16.07&nbsp;KB|80&nbsp;B|`99.51%`|`59.32%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftNana/ftNn_Init`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftNana%2FftNn_Init)|5.24&nbsp;KB|5.33&nbsp;KB|84&nbsp;B|`98.43%`|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftCommon/ftCo_ThrownKirby`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_ThrownKirby)|3.5&nbsp;KB|3.58&nbsp;KB|85&nbsp;B|`97.63%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grmutecity`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrmutecity)|12.37&nbsp;KB|12.45&nbsp;KB|85&nbsp;B|`99.32%`|`29.62%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Attack100`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Attack100)|24.37&nbsp;KB|24.46&nbsp;KB|88&nbsp;B|`99.64%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1B03`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1B03)|10.24&nbsp;KB|10.33&nbsp;KB|91&nbsp;B|`99.13%`|`0.01%`|<!-- Discord -->|<!-- GitHub -->
@@ -190,7 +189,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-884 translation units
+885 translation units
 
 File|.text %|data %
 -|-|-
@@ -302,6 +301,7 @@ File|.text %|data %
 [`melee/ft/chara/ftCommon/ftCo_ThrownMewtwo`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_ThrownMewtwo)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_CaptureKirby`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_CaptureKirby)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_CaptureWaitKirby`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_CaptureWaitKirby)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_ThrownKirby`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_ThrownKirby)|`100%`|`100%`
 [`melee/ft/ftdemo`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftdemo)|`100%`|`100%`
 [`melee/ft/ft_0BEC`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0BEC)|`100%`|`100%`
 [`melee/ft/ft_0BEF`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0BEF)|`100%`|`100%`
