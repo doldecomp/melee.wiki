@@ -14,7 +14,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 -|-|-|-|-|-|-|-
 [`melee/ft/chara/ftCommon/ftCo_WarpStar`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_WarpStar)|1.83&nbsp;KB|1.83&nbsp;KB|1&nbsp;B|`99.98%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itlinkbomb`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitlinkbomb)|9.3&nbsp;KB|9.3&nbsp;KB|1&nbsp;B|`99.99%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftNana/ftNn_Init`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftNana%2FftNn_Init)|5.33&nbsp;KB|5.33&nbsp;KB|2&nbsp;B|`99.98%`|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/chara/ftNana/ftNn_SpecialS`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftNana%2FftNn_SpecialS)|2.76&nbsp;KB|2.76&nbsp;KB|2&nbsp;B|`99.96%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/cobj`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fcobj)|12.86&nbsp;KB|12.86&nbsp;KB|2&nbsp;B|`99.99%`|`100%`|`@werewolf.zip`|[PsiLupan](../commits?author=PsiLupan)
 [`melee/it/items/itpikachuthunder`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitpikachuthunder)|1.9&nbsp;KB|1.91&nbsp;KB|4&nbsp;B|`99.8%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/sobjlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsobjlib)|4.85&nbsp;KB|4.85&nbsp;KB|4&nbsp;B|`99.94%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -189,7 +189,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-890 translation units
+891 translation units
 
 File|.text %|data %
 -|-|-
@@ -464,7 +464,8 @@ File|.text %|data %
 [`melee/ft/chara/ftPopo/ftPp_SpecialS`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftPopo%2FftPp_SpecialS)|`100%`|`100%`
 [`melee/ft/chara/ftPopo/ftPp_SpecialHi`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftPopo%2FftPp_SpecialHi)|`100%`|`100%`
 [`melee/ft/chara/ftPopo/ftPp_SpecialLw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftPopo%2FftPp_SpecialLw)|`100%`|`100%`
-[`melee/ft/chara/ftNana/ftNn_Unk0`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftNana%2FftNn_Unk0)|&mdash;|`100%`
+[`melee/ft/chara/ftNana/ftNn_Init`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftNana%2FftNn_Init)|`100%`|`100%`
+[`melee/ft/chara/ftNana/ftNn_SpecialHi`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftNana%2FftNn_SpecialHi)|`100%`|`100%`
 [`melee/ft/chara/ftPikachu/ftPk_Init`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftPikachu%2FftPk_Init)|`100%`|`100%`
 [`melee/ft/chara/ftPikachu/ftPk_SpecialN`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftPikachu%2FftPk_SpecialN)|`100%`|`100%`
 [`melee/ft/chara/ftPikachu/ftPk_SpecialS`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftPikachu%2FftPk_SpecialS)|`100%`|`100%`
