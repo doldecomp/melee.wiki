@@ -152,7 +152,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/lb/lb_00F9`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_00F9)|19.8&nbsp;KB|20.68&nbsp;KB|879&nbsp;B|`95.75%`|`8.51%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ty/tydisplay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fty%2Ftydisplay)|17.23&nbsp;KB|18.12&nbsp;KB|890&nbsp;B|`95.09%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnnamenew`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnnamenew)|13.63&nbsp;KB|14.64&nbsp;KB|1.02&nbsp;KB|`93.05%`|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/lb/lbaudio_ax`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbaudio_ax)|22.27&nbsp;KB|23.36&nbsp;KB|1.09&nbsp;KB|`95.35%`|`0.03%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1601`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1601)|42.99&nbsp;KB|44.15&nbsp;KB|1.16&nbsp;KB|`97.38%`|`97.77%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifstock`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifstock)|13.07&nbsp;KB|14.32&nbsp;KB|1.24&nbsp;KB|`91.31%`|`99.14%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grzebes`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrzebes)|17.26&nbsp;KB|18.52&nbsp;KB|1.26&nbsp;KB|`93.2%`|`39.84%`|<!-- Discord -->|<!-- GitHub -->
@@ -171,6 +170,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`sysdolphin/baselib/particle`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fparticle)|53.31&nbsp;KB|57.87&nbsp;KB|4.56&nbsp;KB|`92.12%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3AA7`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3AA7)|27.64&nbsp;KB|32.87&nbsp;KB|5.22&nbsp;KB|`84.11%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/psdisp`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fpsdisp)|10.71&nbsp;KB|16.79&nbsp;KB|6.08&nbsp;KB|`63.8%`|`4.6%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/lb/lbaudio_ax`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbaudio_ax)|16.57&nbsp;KB|23.36&nbsp;KB|6.79&nbsp;KB|`70.92%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 
 ## .text matched - data / linking left
 
