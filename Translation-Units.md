@@ -128,9 +128,9 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/if/ifmagnify`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifmagnify)|4.41&nbsp;KB|4.81&nbsp;KB|405&nbsp;B|`91.59%`|`39.47%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/groldpupupu`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgroldpupupu)|5&nbsp;KB|5.41&nbsp;KB|406&nbsp;B|`92.5%`|`12.5%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grflatzone`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrflatzone)|4.79&nbsp;KB|5.2&nbsp;KB|415&nbsp;B|`92.03%`|`14.75%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gm/gm_1BA8`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1BA8)|20.14&nbsp;KB|20.56&nbsp;KB|416&nbsp;B|`97.98%`|`93.52%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbcollision`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbcollision)|20.53&nbsp;KB|20.96&nbsp;KB|428&nbsp;B|`97.96%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmregclear`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmregclear)|28.64&nbsp;KB|29.08&nbsp;KB|433&nbsp;B|`98.51%`|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gm_1BA8`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1BA8)|20.12&nbsp;KB|20.56&nbsp;KB|433&nbsp;B|`97.9%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmresult`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmresult)|13.02&nbsp;KB|13.49&nbsp;KB|469&nbsp;B|`96.52%`|`49.24%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftkirbyspecialn`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirbyspecialn)|27.36&nbsp;KB|27.83&nbsp;KB|472&nbsp;B|`98.3%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftcpuattack`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftcpuattack)|28.39&nbsp;KB|28.89&nbsp;KB|499&nbsp;B|`98.28%`|`0%`|<!-- Discord -->|<!-- GitHub -->
@@ -174,7 +174,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## .text matched - data / linking left
 
-10 translation units
+11 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -185,6 +185,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`auto_10_804D67B8_sbss`](https://decomp.dev/doldecomp/melee?unit=main%2Fauto_10_804D67B8_sbss)|0&nbsp;B|0&nbsp;B|&mdash;|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_09_804D42B8_sdata`](https://decomp.dev/doldecomp/melee?unit=main%2Fauto_09_804D42B8_sdata)|0&nbsp;B|0&nbsp;B|&mdash;|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_08_804908A0_bss`](https://decomp.dev/doldecomp/melee?unit=main%2Fauto_08_804908A0_bss)|0&nbsp;B|0&nbsp;B|&mdash;|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`auto_11_804DAC88_sdata2`](https://decomp.dev/doldecomp/melee?unit=main%2Fauto_11_804DAC88_sdata2)|0&nbsp;B|0&nbsp;B|&mdash;|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_11_804DBB60_sdata2`](https://decomp.dev/doldecomp/melee?unit=main%2Fauto_11_804DBB60_sdata2)|0&nbsp;B|0&nbsp;B|&mdash;|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_07_803F5EA8_data`](https://decomp.dev/doldecomp/melee?unit=main%2Fauto_07_803F5EA8_data)|0&nbsp;B|0&nbsp;B|&mdash;|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`auto_11_804DDC00_sdata2`](https://decomp.dev/doldecomp/melee?unit=main%2Fauto_11_804DDC00_sdata2)|0&nbsp;B|0&nbsp;B|&mdash;|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
