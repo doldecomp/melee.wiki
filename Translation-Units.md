@@ -115,7 +115,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`sysdolphin/baselib/hsd_3A94`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3A94)|4.62&nbsp;KB|4.85&nbsp;KB|235&nbsp;B|`95.18%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grcorneria`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrcorneria)|25.16&nbsp;KB|25.39&nbsp;KB|237&nbsp;B|`99.07%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grpura`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrpura)|5.73&nbsp;KB|5.98&nbsp;KB|249&nbsp;B|`95.85%`|`1.94%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gmtou`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtou)|13.83&nbsp;KB|14.08&nbsp;KB|250&nbsp;B|`98.23%`|`9.09%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gm/gmtou`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtou)|13.83&nbsp;KB|14.08&nbsp;KB|250&nbsp;B|`98.23%`|`9.09%`|`@ribbanya`|[ribbanya](../commits?author=ribbanya)
 [`melee/gr/grvenom`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrvenom)|14.07&nbsp;KB|14.34&nbsp;KB|262&nbsp;B|`98.17%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Damage`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Damage)|11.38&nbsp;KB|11.65&nbsp;KB|268&nbsp;B|`97.7%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftafterimage`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftafterimage)|2.68&nbsp;KB|2.96&nbsp;KB|278&nbsp;B|`90.61%`|`97.06%`|<!-- Discord -->|<!-- GitHub -->
@@ -168,7 +168,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/ft/chara/ftCommon/ftCo_0A01`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_0A01)|78.09&nbsp;KB|81.08&nbsp;KB|3&nbsp;KB|`96.3%`|`62.87%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/particle`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fparticle)|54.71&nbsp;KB|57.87&nbsp;KB|3.15&nbsp;KB|`94.55%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mncharsel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmncharsel)|42.61&nbsp;KB|45.85&nbsp;KB|3.24&nbsp;KB|`92.93%`|`1.18%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gm_18A5`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_18A5)|66.6&nbsp;KB|70.58&nbsp;KB|3.98&nbsp;KB|`94.37%`|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gm/gm_18A5`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_18A5)|66.6&nbsp;KB|70.58&nbsp;KB|3.98&nbsp;KB|`94.37%`|`0%`|`@ribbanya`|[ribbanya](../commits?author=ribbanya)
 [`sysdolphin/baselib/hsd_3AA7`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3AA7)|28.61&nbsp;KB|32.87&nbsp;KB|4.26&nbsp;KB|`87.03%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/psdisp`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fpsdisp)|10.77&nbsp;KB|16.79&nbsp;KB|6.02&nbsp;KB|`64.13%`|`4.6%`|<!-- Discord -->|<!-- GitHub -->
 
