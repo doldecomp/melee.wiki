@@ -111,7 +111,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/gm/gm_16F1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_16F1)|20.54&nbsp;KB|20.72&nbsp;KB|189&nbsp;B|`99.09%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmstaffroll`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmstaffroll)|9.62&nbsp;KB|9.81&nbsp;KB|190&nbsp;B|`98.06%`|`0.47%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftkirby`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirby)|14.7&nbsp;KB|14.91&nbsp;KB|208&nbsp;B|`98.61%`|`0.45%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/ground`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fground)|23.3&nbsp;KB|23.53&nbsp;KB|227&nbsp;B|`99.04%`|`52.27%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gr/ground`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fground)|23.3&nbsp;KB|23.53&nbsp;KB|227&nbsp;B|`99.04%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3A94`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3A94)|4.62&nbsp;KB|4.85&nbsp;KB|235&nbsp;B|`95.18%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grcorneria`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrcorneria)|25.16&nbsp;KB|25.39&nbsp;KB|237&nbsp;B|`99.07%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grpura`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrpura)|5.73&nbsp;KB|5.98&nbsp;KB|249&nbsp;B|`95.85%`|`1.94%`|<!-- Discord -->|<!-- GitHub -->
