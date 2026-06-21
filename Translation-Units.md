@@ -16,7 +16,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/it/items/itlinkbomb`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitlinkbomb)|9.3&nbsp;KB|9.3&nbsp;KB|1&nbsp;B|`99.99%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftNana/ftNn_SpecialS`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftNana%2FftNn_SpecialS)|2.76&nbsp;KB|2.76&nbsp;KB|2&nbsp;B|`99.96%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/cobj`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fcobj)|12.86&nbsp;KB|12.86&nbsp;KB|2&nbsp;B|`99.99%`|`100%`|`@werewolf.zip`|[PsiLupan](../commits?author=PsiLupan)
-[`melee/lb/lb_0192`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_0192)|2.44&nbsp;KB|2.44&nbsp;KB|3&nbsp;B|`99.9%`|`95.21%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/lb/lb_0195`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_0195)|1.62&nbsp;KB|1.63&nbsp;KB|3&nbsp;B|`99.85%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/sobjlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsobjlib)|4.85&nbsp;KB|4.85&nbsp;KB|3&nbsp;B|`99.94%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itpikachuthunder`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitpikachuthunder)|1.9&nbsp;KB|1.91&nbsp;KB|4&nbsp;B|`99.8%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifprize`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifprize)|2.33&nbsp;KB|2.33&nbsp;KB|6&nbsp;B|`99.79%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -194,7 +194,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-894 translation units
+895 translation units
 
 File|.text %|data %
 -|-|-
@@ -206,6 +206,7 @@ File|.text %|data %
 [`melee/lb/lbvector`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbvector)|`100%`|`100%`
 [`melee/lb/lbfile`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbfile)|`100%`|`100%`
 [`melee/lb/lbarchive`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbarchive)|`100%`|`100%`
+[`melee/lb/lb_0192`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_0192)|`100%`|`100%`
 [`melee/lb/lbcardgame`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbcardgame)|`100%`|`100%`
 [`melee/lb/lbgx`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbgx)|`100%`|`100%`
 [`melee/lb/lbanim`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbanim)|`100%`|`100%`
