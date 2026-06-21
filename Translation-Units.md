@@ -44,7 +44,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`sysdolphin/baselib/texp`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Ftexp)|11.14&nbsp;KB|11.16&nbsp;KB|19&nbsp;B|`99.83%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_DownBound`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_DownBound)|2.87&nbsp;KB|2.89&nbsp;KB|22&nbsp;B|`99.24%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftmetal`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftmetal)|1.73&nbsp;KB|1.76&nbsp;KB|22&nbsp;B|`98.8%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mnstagesel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnstagesel)|8.73&nbsp;KB|8.76&nbsp;KB|22&nbsp;B|`99.75%`|`91.6%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/mn/mnstagesel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnstagesel)|8.73&nbsp;KB|8.76&nbsp;KB|22&nbsp;B|`99.75%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbdvd`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbdvd)|7.52&nbsp;KB|7.54&nbsp;KB|23&nbsp;B|`99.7%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/pl/pltrick`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fpl%2Fpltrick)|2.96&nbsp;KB|2.99&nbsp;KB|23&nbsp;B|`99.25%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grgreatbay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrgreatbay)|9.75&nbsp;KB|9.77&nbsp;KB|23&nbsp;B|`99.77%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -55,12 +55,12 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/gr/granime`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgranime)|8.71&nbsp;KB|8.74&nbsp;KB|29&nbsp;B|`99.68%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1BFA`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1BFA)|1.31&nbsp;KB|1.34&nbsp;KB|30&nbsp;B|`97.78%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_DamageIce`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_DamageIce)|4.23&nbsp;KB|4.26&nbsp;KB|34&nbsp;B|`99.21%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/lb/lbmthp`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbmthp)|3.93&nbsp;KB|3.97&nbsp;KB|35&nbsp;B|`99.14%`|`98.55%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Bury`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Bury)|3.42&nbsp;KB|3.46&nbsp;KB|36&nbsp;B|`98.98%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grkinokoroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrkinokoroute)|4.98&nbsp;KB|5.01&nbsp;KB|36&nbsp;B|`99.29%`|`72.41%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbshadow`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbshadow)|4.07&nbsp;KB|4.1&nbsp;KB|37&nbsp;B|`99.1%`|`56.25%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/groldkongo`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgroldkongo)|4.94&nbsp;KB|4.98&nbsp;KB|37&nbsp;B|`99.26%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/vi/vi1201v1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi1201v1)|2.83&nbsp;KB|2.86&nbsp;KB|37&nbsp;B|`98.72%`|`6.25%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/lb/lbmthp`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbmthp)|3.93&nbsp;KB|3.97&nbsp;KB|38&nbsp;B|`99.06%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/vi/vi1201v2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi1201v2)|3.12&nbsp;KB|3.16&nbsp;KB|40&nbsp;B|`98.75%`|`6.06%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifcoget`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifcoget)|2.72&nbsp;KB|2.76&nbsp;KB|41&nbsp;B|`98.52%`|`32.76%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grzakogenerator`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrzakogenerator)|3.07&nbsp;KB|3.11&nbsp;KB|44&nbsp;B|`98.62%`|`81.82%`|<!-- Discord -->|<!-- GitHub -->
