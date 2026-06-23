@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-161 translation units
+160 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -44,7 +44,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/lb/lbcardnew`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbcardnew)|10.81&nbsp;KB|10.82&nbsp;KB|16&nbsp;B|`99.86%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbarq`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbarq)|855&nbsp;B|872&nbsp;B|17&nbsp;B|`98.14%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmregenddisp`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmregenddisp)|7.69&nbsp;KB|7.71&nbsp;KB|17&nbsp;B|`99.79%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/ft_0899`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0899)|2.14&nbsp;KB|2.16&nbsp;KB|18&nbsp;B|`99.19%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftdynamics`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftdynamics)|8.13&nbsp;KB|8.15&nbsp;KB|18&nbsp;B|`99.79%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbmemory`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbmemory)|2.71&nbsp;KB|2.73&nbsp;KB|19&nbsp;B|`99.34%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifcoget`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifcoget)|2.74&nbsp;KB|2.76&nbsp;KB|19&nbsp;B|`99.33%`|`37.93%`|<!-- Discord -->|<!-- GitHub -->
@@ -194,7 +193,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-895 translation units
+896 translation units
 
 File|.text %|data %
 -|-|-
@@ -241,6 +240,7 @@ File|.text %|data %
 [`melee/ft/ft_0877`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0877)|`100%`|&mdash;
 [`melee/ft/ft_0881`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0881)|`100%`|`100%`
 [`melee/ft/ft_0892`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0892)|`100%`|`100%`
+[`melee/ft/ft_0899`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0899)|`100%`|`100%`
 [`melee/ft/ft_08A1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_08A1)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_Wait`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Wait)|`100%`|&mdash;
 [`melee/ft/ftwaitanim`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftwaitanim)|`100%`|`100%`
