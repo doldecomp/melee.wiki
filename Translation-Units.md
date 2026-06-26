@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-159 translation units
+158 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -17,7 +17,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/ft/chara/ftNana/ftNn_SpecialS`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftNana%2FftNn_SpecialS)|2.76&nbsp;KB|2.76&nbsp;KB|2&nbsp;B|`99.96%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/cobj`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fcobj)|12.86&nbsp;KB|12.86&nbsp;KB|2&nbsp;B|`99.99%`|`100%`|`@werewolf.zip`|[PsiLupan](../commits?author=PsiLupan)
 [`melee/lb/lb_0195`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_0195)|1.62&nbsp;KB|1.63&nbsp;KB|3&nbsp;B|`99.85%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/it/items/itlinkboomerang`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitlinkboomerang)|9.82&nbsp;KB|9.82&nbsp;KB|3&nbsp;B|`99.97%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/textdraw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Ftextdraw)|2.54&nbsp;KB|2.54&nbsp;KB|3&nbsp;B|`99.92%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/sobjlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsobjlib)|4.85&nbsp;KB|4.85&nbsp;KB|3&nbsp;B|`99.94%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/vi/vi0501`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0501)|1.83&nbsp;KB|1.84&nbsp;KB|5&nbsp;B|`99.76%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -192,7 +191,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-897 translation units
+898 translation units
 
 File|.text %|data %
 -|-|-
@@ -770,6 +769,7 @@ File|.text %|data %
 [`melee/it/items/itkirbycutterbeam`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitkirbycutterbeam)|`100%`|`100%`
 [`melee/it/items/itfoxlaser`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitfoxlaser)|`100%`|`100%`
 [`melee/it/items/itfoxillusion`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitfoxillusion)|`100%`|`100%`
+[`melee/it/items/itlinkboomerang`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitlinkboomerang)|`100%`|`100%`
 [`melee/it/items/itlinkarrow`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitlinkarrow)|`100%`|`100%`
 [`melee/it/items/itnesspkfire`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitnesspkfire)|`100%`|`100%`
 [`melee/it/items/itnesspkfirepillar`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitnesspkfirepillar)|`100%`|`100%`
