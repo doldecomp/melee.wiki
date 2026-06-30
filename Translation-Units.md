@@ -143,10 +143,10 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/mn/mnnamenew`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnnamenew)|14.11&nbsp;KB|14.64&nbsp;KB|533&nbsp;B|`96.36%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnruleplus`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnruleplus)|6.23&nbsp;KB|6.78&nbsp;KB|549&nbsp;B|`91.91%`|`1.82%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ty/tylist`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fty%2Ftylist)|8.27&nbsp;KB|8.82&nbsp;KB|552&nbsp;B|`93.75%`|`100%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/ftcoll`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftcoll)|23.33&nbsp;KB|23.89&nbsp;KB|564&nbsp;B|`97.64%`|`96.75%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1832`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1832)|28.78&nbsp;KB|29.37&nbsp;KB|589&nbsp;B|`98%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifstatus`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifstatus)|10.03&nbsp;KB|10.62&nbsp;KB|591&nbsp;B|`94.44%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grinishie1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrinishie1)|8.28&nbsp;KB|8.89&nbsp;KB|611&nbsp;B|`93.13%`|`4.48%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/ftcoll`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftcoll)|23.27&nbsp;KB|23.89&nbsp;KB|619&nbsp;B|`97.41%`|`85.37%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnmainrule`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnmainrule)|10.35&nbsp;KB|10.98&nbsp;KB|635&nbsp;B|`94.22%`|`96.68%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifstock`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifstock)|13.67&nbsp;KB|14.32&nbsp;KB|645&nbsp;B|`95.5%`|`99.14%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3B5C`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B5C)|4.94&nbsp;KB|5.6&nbsp;KB|660&nbsp;B|`88.23%`|`89.19%`|<!-- Discord -->|<!-- GitHub -->
