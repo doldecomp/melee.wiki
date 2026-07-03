@@ -92,7 +92,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/mn/mnsoundtest`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsoundtest)|6.11&nbsp;KB|6.22&nbsp;KB|110&nbsp;B|`98.25%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbrefract`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbrefract)|4.87&nbsp;KB|4.98&nbsp;KB|111&nbsp;B|`97.79%`|`26.67%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grflatzone`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrflatzone)|5.08&nbsp;KB|5.2&nbsp;KB|115&nbsp;B|`97.8%`|`14.75%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/grcastle`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrcastle)|15.46&nbsp;KB|15.58&nbsp;KB|120&nbsp;B|`99.23%`|`0.74%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gr/grcastle`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrcastle)|15.46&nbsp;KB|15.58&nbsp;KB|120&nbsp;B|`99.24%`|`59.26%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/axdriver`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Faxdriver)|11.93&nbsp;KB|12.06&nbsp;KB|127&nbsp;B|`98.95%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grpstadium`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrpstadium)|16.8&nbsp;KB|16.93&nbsp;KB|132&nbsp;B|`99.22%`|`3.24%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mndiagram3`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndiagram3)|6.3&nbsp;KB|6.43&nbsp;KB|136&nbsp;B|`97.89%`|`82.35%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
