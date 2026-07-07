@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-154 translation units
+153 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -19,6 +19,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`sysdolphin/baselib/cobj`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fcobj)|12.86&nbsp;KB|12.86&nbsp;KB|2&nbsp;B|`99.99%`|`100%`|`@werewolf.zip`|[PsiLupan](../commits?author=PsiLupan)
 [`melee/lb/lb_0195`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_0195)|1.62&nbsp;KB|1.63&nbsp;KB|3&nbsp;B|`99.85%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/sobjlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsobjlib)|4.85&nbsp;KB|4.85&nbsp;KB|3&nbsp;B|`99.94%`|`100%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gr/grkinokoroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrkinokoroute)|5.01&nbsp;KB|5.01&nbsp;KB|5&nbsp;B|`99.92%`|`72.41%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/vi/vi0501`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0501)|1.83&nbsp;KB|1.84&nbsp;KB|5&nbsp;B|`99.76%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1BFA`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1BFA)|1.33&nbsp;KB|1.34&nbsp;KB|6&nbsp;B|`99.61%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifprize`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifprize)|2.33&nbsp;KB|2.33&nbsp;KB|6&nbsp;B|`99.79%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -51,14 +52,13 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/gm/gm_16AE`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_16AE)|17.2&nbsp;KB|17.22&nbsp;KB|24&nbsp;B|`99.87%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmregtyfall`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmregtyfall)|5.26&nbsp;KB|5.29&nbsp;KB|24&nbsp;B|`99.56%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mp/mpcoll`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmp%2Fmpcoll)|46.29&nbsp;KB|46.32&nbsp;KB|25&nbsp;B|`99.95%`|`100%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gr/grshrineroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrshrineroute)|10.65&nbsp;KB|10.67&nbsp;KB|26&nbsp;B|`99.76%`|`10.05%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/granime`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgranime)|8.71&nbsp;KB|8.74&nbsp;KB|29&nbsp;B|`99.68%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mp/mpisland`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmp%2Fmpisland)|3.49&nbsp;KB|3.52&nbsp;KB|33&nbsp;B|`99.07%`|`6.45%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_DamageIce`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_DamageIce)|4.23&nbsp;KB|4.26&nbsp;KB|34&nbsp;B|`99.21%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/grkinokoroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrkinokoroute)|4.98&nbsp;KB|5.01&nbsp;KB|35&nbsp;B|`99.31%`|`72.41%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Bury`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Bury)|3.42&nbsp;KB|3.46&nbsp;KB|36&nbsp;B|`98.98%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbshadow`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbshadow)|4.07&nbsp;KB|4.1&nbsp;KB|37&nbsp;B|`99.1%`|`56.25%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbmthp`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbmthp)|3.93&nbsp;KB|3.97&nbsp;KB|38&nbsp;B|`99.06%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/groldkongo`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgroldkongo)|4.94&nbsp;KB|4.98&nbsp;KB|38&nbsp;B|`99.25%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grzakogenerator`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrzakogenerator)|3.07&nbsp;KB|3.11&nbsp;KB|44&nbsp;B|`98.62%`|`81.82%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itsamusgrapple`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitsamusgrapple)|15.73&nbsp;KB|15.77&nbsp;KB|44&nbsp;B|`99.73%`|`37.14%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnmain`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnmain)|24.41&nbsp;KB|24.46&nbsp;KB|49&nbsp;B|`99.8%`|`97.84%`|<!-- Discord -->|<!-- GitHub -->
@@ -79,7 +79,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`sysdolphin/baselib/hsd_3B2E`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B2E)|1.27&nbsp;KB|1.34&nbsp;KB|74&nbsp;B|`94.56%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Attack100`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Attack100)|24.38&nbsp;KB|24.46&nbsp;KB|78&nbsp;B|`99.68%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grmutecity`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrmutecity)|12.37&nbsp;KB|12.45&nbsp;KB|84&nbsp;B|`99.33%`|`34.86%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/grshrineroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrshrineroute)|10.59&nbsp;KB|10.67&nbsp;KB|84&nbsp;B|`99.21%`|`10.05%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ef/efsync`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fef%2Fefsync)|7.99&nbsp;KB|8.08&nbsp;KB|90&nbsp;B|`98.89%`|`13.47%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mndatadel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndatadel)|6.45&nbsp;KB|6.54&nbsp;KB|92&nbsp;B|`98.6%`|`90.36%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmcamera`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmcamera)|5.12&nbsp;KB|5.21&nbsp;KB|94&nbsp;B|`98.2%`|`6.06%`|<!-- Discord -->|<!-- GitHub -->
@@ -189,7 +188,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-905 translation units
+906 translation units
 
 File|.text %|data %
 -|-|-
@@ -667,6 +666,7 @@ File|.text %|data %
 [`melee/gr/grfigure2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrfigure2)|`100%`|`100%`
 [`melee/gr/grfigure3`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrfigure3)|`100%`|`100%`
 [`melee/gr/groldyoshi`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgroldyoshi)|`100%`|`100%`
+[`melee/gr/groldkongo`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgroldkongo)|`100%`|`100%`
 [`melee/gr/grfigureget`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrfigureget)|`100%`|`100%`
 [`melee/gr/grbattle`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrbattle)|`100%`|`100%`
 [`melee/gr/grlast`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrlast)|`100%`|`100%`
