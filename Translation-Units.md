@@ -8,11 +8,10 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-155 translation units
+154 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
-[`melee/ft/chara/ftCommon/ftCo_WarpStar`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_WarpStar)|1.83&nbsp;KB|1.83&nbsp;KB|1&nbsp;B|`99.98%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ft_0CE3`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0CE3)|2.31&nbsp;KB|2.31&nbsp;KB|1&nbsp;B|`99.96%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itlinkbomb`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitlinkbomb)|9.3&nbsp;KB|9.3&nbsp;KB|1&nbsp;B|`99.99%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbheap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbheap)|2.19&nbsp;KB|2.19&nbsp;KB|2&nbsp;B|`99.93%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -190,7 +189,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-904 translation units
+905 translation units
 
 File|.text %|data %
 -|-|-
@@ -321,6 +320,7 @@ File|.text %|data %
 [`melee/ft/chara/ftCommon/ftCo_0C35`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_0C35)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_AirCatch`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_AirCatch)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_DamageBind`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_DamageBind)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_WarpStar`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_WarpStar)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_HammerWait`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_HammerWait)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_HammerWalk`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_HammerWalk)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_HammerTurn`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_HammerTurn)|`100%`|`100%`
