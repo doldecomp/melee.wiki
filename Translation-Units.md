@@ -8,12 +8,11 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-143 translation units
+142 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
 [`melee/lb/lbheap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbheap)|2.19&nbsp;KB|2.19&nbsp;KB|2&nbsp;B|`99.93%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftYoshi/ftYs_SpecialS`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftYoshi%2FftYs_SpecialS)|16.07&nbsp;KB|16.07&nbsp;KB|2&nbsp;B|`99.99%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmregenddisp`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmregenddisp)|7.03&nbsp;KB|7.04&nbsp;KB|3&nbsp;B|`99.97%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/sobjlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsobjlib)|4.85&nbsp;KB|4.85&nbsp;KB|3&nbsp;B|`99.94%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grkinokoroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrkinokoroute)|5.01&nbsp;KB|5.01&nbsp;KB|5&nbsp;B|`99.92%`|`72.41%`|<!-- Discord -->|<!-- GitHub -->
@@ -178,7 +177,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-918 translation units
+919 translation units
 
 File|.text %|data %
 -|-|-
@@ -483,6 +482,7 @@ File|.text %|data %
 [`melee/ft/chara/ftYoshi/ftYs_SpecialN`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftYoshi%2FftYs_SpecialN)|`100%`|`100%`
 [`melee/ft/chara/ftYoshi/ftYs_SpecialHi`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftYoshi%2FftYs_SpecialHi)|`100%`|`100%`
 [`melee/ft/chara/ftYoshi/ftYs_SpecialLw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftYoshi%2FftYs_SpecialLw)|`100%`|`100%`
+[`melee/ft/chara/ftYoshi/ftYs_SpecialS`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftYoshi%2FftYs_SpecialS)|`100%`|`100%`
 [`melee/ft/chara/ftKoopa/ftKp_Init`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKoopa%2FftKp_Init)|`100%`|`100%`
 [`melee/ft/chara/ftKoopa/ftKp_SpecialS`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKoopa%2FftKp_SpecialS)|`100%`|`100%`
 [`melee/ft/chara/ftKoopa/ftKp_SpecialLw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKoopa%2FftKp_SpecialLw)|`100%`|`100%`
