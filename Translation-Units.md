@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-137 translation units
+136 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -39,7 +39,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/vi/vi0401`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0401)|1.72&nbsp;KB|1.73&nbsp;KB|14&nbsp;B|`99.21%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnstagesel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnstagesel)|8.74&nbsp;KB|8.76&nbsp;KB|15&nbsp;B|`99.83%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftkirbyspecialmars`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirbyspecialmars)|4.23&nbsp;KB|4.24&nbsp;KB|16&nbsp;B|`99.63%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ty/tylist`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fty%2Ftylist)|8.8&nbsp;KB|8.82&nbsp;KB|16&nbsp;B|`99.83%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Damage`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Damage)|11.63&nbsp;KB|11.65&nbsp;KB|17&nbsp;B|`99.86%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftdynamics`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftdynamics)|8.13&nbsp;KB|8.15&nbsp;KB|18&nbsp;B|`99.79%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grgreatbay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrgreatbay)|9.75&nbsp;KB|9.77&nbsp;KB|18&nbsp;B|`99.82%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -177,7 +176,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-919 translation units
+920 translation units
 
 File|.text %|data %
 -|-|-
@@ -893,6 +892,7 @@ File|.text %|data %
 [`melee/if/ifhazard`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifhazard)|`100%`|`100%`
 [`melee/if/if_2FC93`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fif_2FC93)|`100%`|`100%`
 [`melee/if/ifprize`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifprize)|`100%`|`100%`
+[`melee/ty/tylist`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fty%2Ftylist)|`100%`|`100%`
 [`melee/vi/vi`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi)|`100%`|`100%`
 [`melee/vi/vi0102`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0102)|`100%`|`100%`
 [`melee/vi/vi0402`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0402)|`100%`|`100%`
