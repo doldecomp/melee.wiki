@@ -148,12 +148,11 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## .text matched - data / linking left
 
-2 translation units
+1 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
 [`melee/lb/lbrefract`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbrefract)|4.98&nbsp;KB|4.98&nbsp;KB|&mdash;|`100%`|`88.33%`|`@ribbanya`|[ribbanya](../commits?author=ribbanya)
-[`auto_10_804D6F3C_sbss`](https://decomp.dev/doldecomp/melee?unit=main%2Fauto_10_804D6F3C_sbss)|0&nbsp;B|0&nbsp;B|&mdash;|&mdash;|`0%`|<!-- Discord -->|<!-- GitHub -->
 
 ## Fully linked
 
