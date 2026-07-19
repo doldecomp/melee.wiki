@@ -108,7 +108,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/gm/gm_16F1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_16F1)|17.61&nbsp;KB|17.76&nbsp;KB|147&nbsp;B|`99.17%`|`1.03%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1832`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1832)|29.22&nbsp;KB|29.37&nbsp;KB|152&nbsp;B|`99.49%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ef/efasync`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fef%2Fefasync)|16.35&nbsp;KB|16.51&nbsp;KB|158&nbsp;B|`99.05%`|`5.44%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/cm/camera`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fcm%2Fcamera)|35.21&nbsp;KB|35.37&nbsp;KB|163&nbsp;B|`99.54%`|`2.4%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/cm/camera`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fcm%2Fcamera)|35.21&nbsp;KB|35.37&nbsp;KB|163&nbsp;B|`99.54%`|`2.4%`|`@kellz`|[sadkellz](../commits?author=sadkellz)
 [`melee/gm/gmtou_0`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtou_0)|22.96&nbsp;KB|23.12&nbsp;KB|166&nbsp;B|`99.28%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnruleplus`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnruleplus)|6.61&nbsp;KB|6.78&nbsp;KB|166&nbsp;B|`97.55%`|`1.82%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/generator`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fgenerator)|9.47&nbsp;KB|9.64&nbsp;KB|168&nbsp;B|`98.27%`|`13.41%`|<!-- Discord -->|<!-- GitHub -->
