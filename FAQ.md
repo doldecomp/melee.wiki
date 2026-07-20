@@ -33,6 +33,10 @@ This standard also serves the project's research and archival goal. A later mod 
 
 ## Compilation, recompilation, emulation, and ports
 
+### When will there be a `<insert hardware here>` port?
+
+Creating a fully working port for other hardware requires a lot of different work than what we are focused on in this project. The matching work being done in this repository will not automatically make porting to other systems/platforms easy to do. A lot of extra effort will be required to make the output compatible with other platforms, and that work is not the goal of this project.
+
 ### What happens when the reconstructed C is compiled today?
 
 The normal build produces `main.dol`, which is a GameCube executable. Completed project files are compiled from the reconstructed C. For files that are not yet complete, the build uses the corresponding machine code extracted from the user's original US 1.02 executable. This lets the project build and verify the whole program while work continues file by file.
