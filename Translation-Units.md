@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-131 translation units
+132 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -60,6 +60,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/gm/gmtou_0`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtou_0)|23.1&nbsp;KB|23.12&nbsp;KB|22&nbsp;B|`99.91%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmregtyfall`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmregtyfall)|5.27&nbsp;KB|5.29&nbsp;KB|22&nbsp;B|`99.59%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnsound`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsound)|3.72&nbsp;KB|3.74&nbsp;KB|22&nbsp;B|`99.43%`|`100%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/lb/lbrefract`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbrefract)|3.89&nbsp;KB|3.91&nbsp;KB|24&nbsp;B|`99.41%`|`100%`|`@ribbanya`|[ribbanya](../commits?author=ribbanya)
 [`melee/gr/grbigblueroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrbigblueroute)|10.08&nbsp;KB|10.1&nbsp;KB|24&nbsp;B|`99.76%`|`97.97%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mp/mpcoll`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmp%2Fmpcoll)|46.29&nbsp;KB|46.32&nbsp;KB|25&nbsp;B|`99.95%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grinishie1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrinishie1)|8.86&nbsp;KB|8.89&nbsp;KB|26&nbsp;B|`99.71%`|`98.51%`|<!-- Discord -->|<!-- GitHub -->
@@ -146,15 +147,14 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## .text matched - data / linking left
 
-1 translation units
+0 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
-[`melee/lb/lbrefract`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbrefract)|4.98&nbsp;KB|4.98&nbsp;KB|&mdash;|`100%`|`88.33%`|`@ribbanya`|[ribbanya](../commits?author=ribbanya)
 
 ## Fully linked
 
-937 translation units
+938 translation units
 
 File|.text %|data %
 -|-|-
@@ -175,6 +175,7 @@ File|.text %|data %
 [`melee/lb/lbgx`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbgx)|`100%`|`100%`
 [`melee/lb/lbanim`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbanim)|`100%`|`100%`
 [`melee/lb/lb_01F8`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_01F8)|`100%`|`100%`
+[`melee/lb/lbtrigf`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbtrigf)|`100%`|`100%`
 [`melee/cm/cmsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fcm%2Fcmsnap)|`100%`|`100%`
 [`melee/pl/player`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fpl%2Fplayer)|`100%`|`100%`
 [`melee/pl/plstale`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fpl%2Fplstale)|`100%`|`100%`
