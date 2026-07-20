@@ -133,7 +133,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`sysdolphin/baselib/hsd_3B5C`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B5C)|5.12&nbsp;KB|5.6&nbsp;KB|488&nbsp;B|`91.31%`|`90.99%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grzebes`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrzebes)|18&nbsp;KB|18.52&nbsp;KB|527&nbsp;B|`97.16%`|`88.05%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbspdisplay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbspdisplay)|20.1&nbsp;KB|20.68&nbsp;KB|573&nbsp;B|`97.23%`|`15.96%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/if/ifstatus`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifstatus)|10.03&nbsp;KB|10.62&nbsp;KB|591&nbsp;B|`94.44%`|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/if/ifstatus`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifstatus)|9.04&nbsp;KB|9.62&nbsp;KB|578&nbsp;B|`94%`|`88.6%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifstock`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifstock)|13.67&nbsp;KB|14.32&nbsp;KB|644&nbsp;B|`95.51%`|`99.14%`|<!-- Discord -->|<!-- GitHub -->
 [`dolphin/thp/THPDec`](https://decomp.dev/doldecomp/melee?unit=main%2Fdolphin%2Fthp%2FTHPDec)|25.71&nbsp;KB|26.63&nbsp;KB|921&nbsp;B|`96.54%`|`18.32%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/particle`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fparticle)|19.09&nbsp;KB|20.03&nbsp;KB|946&nbsp;B|`95.28%`|`65.61%`|<!-- Discord -->|<!-- GitHub -->
@@ -154,7 +154,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-936 translation units
+937 translation units
 
 File|.text %|data %
 -|-|-
@@ -879,6 +879,7 @@ File|.text %|data %
 [`melee/it/items/ityoshiegglay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fityoshiegglay)|`100%`|`100%`
 [`melee/if/ifall`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifall)|`100%`|`100%`
 [`melee/if/iftime`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fiftime)|`100%`|`100%`
+[`melee/if/if_2F6E`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fif_2F6E)|`100%`|`100%`
 [`melee/if/ifnametag`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifnametag)|`100%`|`100%`
 [`melee/if/ifhazard`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifhazard)|`100%`|`100%`
 [`melee/if/if_2FC93`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fif_2FC93)|`100%`|`100%`
