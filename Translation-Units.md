@@ -14,6 +14,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 -|-|-|-|-|-|-|-
 [`melee/lb/lbmthp`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbmthp)|3.97&nbsp;KB|3.97&nbsp;KB|2&nbsp;B|`99.97%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grshrineroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrshrineroute)|10.66&nbsp;KB|10.66&nbsp;KB|2&nbsp;B|`99.99%`|`10.05%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gr/grflatzone`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrflatzone)|5.2&nbsp;KB|5.2&nbsp;KB|2&nbsp;B|`99.97%`|`14.75%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/textdraw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Ftextdraw)|2.54&nbsp;KB|2.54&nbsp;KB|2&nbsp;B|`99.93%`|`97.11%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/sobjlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsobjlib)|4.85&nbsp;KB|4.85&nbsp;KB|3&nbsp;B|`99.94%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftdynamics`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftdynamics)|8.15&nbsp;KB|8.15&nbsp;KB|4&nbsp;B|`99.95%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -40,7 +41,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/ft/ft_0852`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0852)|823&nbsp;B|836&nbsp;B|13&nbsp;B|`98.44%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grmaterial`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrmaterial)|3.85&nbsp;KB|3.86&nbsp;KB|13&nbsp;B|`99.67%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grcastle`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrcastle)|15.57&nbsp;KB|15.58&nbsp;KB|13&nbsp;B|`99.92%`|`80%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/grflatzone`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrflatzone)|5.19&nbsp;KB|5.2&nbsp;KB|13&nbsp;B|`99.75%`|`14.75%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/pl/pltrick`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fpl%2Fpltrick)|2.97&nbsp;KB|2.99&nbsp;KB|14&nbsp;B|`99.53%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftkirby`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirby)|14.9&nbsp;KB|14.91&nbsp;KB|14&nbsp;B|`99.91%`|`0.94%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1A3F`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1A3F)|1.68&nbsp;KB|1.7&nbsp;KB|14&nbsp;B|`99.22%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -860,7 +860,7 @@ File|.text %|data %
 [`melee/it/items/itwhitebea`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitwhitebea)|`100%`|`100%`
 [`melee/it/items/itoctarock`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitoctarock)|`100%`|`100%`
 [`melee/it/items/it_2E5A`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fit_2E5A)|`100%`|`100%`
-[`melee/it/items/it_2E6A`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fit_2E6A)|`100%`|`100%`
+[`melee/it/items/ityaku`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fityaku)|`100%`|`100%`
 [`melee/it/items/itoctarockstone`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitoctarockstone)|`100%`|`100%`
 [`melee/it/items/itleadead`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitleadead)|`100%`|`100%`
 [`melee/it/items/itgreatfoxlaser`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitgreatfoxlaser)|`100%`|`100%`
