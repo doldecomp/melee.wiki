@@ -8,13 +8,12 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-131 translation units
+130 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
 [`melee/lb/lbmthp`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbmthp)|3.97&nbsp;KB|3.97&nbsp;KB|2&nbsp;B|`99.97%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grshrineroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrshrineroute)|10.66&nbsp;KB|10.66&nbsp;KB|2&nbsp;B|`99.99%`|`10.05%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/grflatzone`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrflatzone)|5.2&nbsp;KB|5.2&nbsp;KB|2&nbsp;B|`99.97%`|`14.75%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/textdraw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Ftextdraw)|2.54&nbsp;KB|2.54&nbsp;KB|2&nbsp;B|`99.93%`|`97.11%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/sobjlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsobjlib)|4.85&nbsp;KB|4.85&nbsp;KB|3&nbsp;B|`99.94%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftdynamics`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftdynamics)|8.15&nbsp;KB|8.15&nbsp;KB|4&nbsp;B|`99.95%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -153,7 +152,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-939 translation units
+940 translation units
 
 File|.text %|data %
 -|-|-
@@ -654,6 +653,7 @@ File|.text %|data %
 [`melee/gr/grfigure3`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrfigure3)|`100%`|`100%`
 [`melee/gr/groldyoshi`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgroldyoshi)|`100%`|`100%`
 [`melee/gr/groldkongo`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgroldkongo)|`100%`|`100%`
+[`melee/gr/grflatzone`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrflatzone)|`100%`|`100%`
 [`melee/gr/grpushon`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrpushon)|`100%`|`100%`
 [`melee/gr/grfigureget`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrfigureget)|`100%`|`100%`
 [`melee/gr/grbattle`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrbattle)|`100%`|`100%`
