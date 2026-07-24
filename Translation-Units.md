@@ -121,7 +121,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/gm/gmallstar`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmallstar)|3.8&nbsp;KB|4.09&nbsp;KB|289&nbsp;B|`92.94%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grkongo`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrkongo)|12.62&nbsp;KB|12.9&nbsp;KB|289&nbsp;B|`97.76%`|`7.64%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbcollision`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbcollision)|20.67&nbsp;KB|20.96&nbsp;KB|290&nbsp;B|`98.62%`|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftCommon/ftCo_0A01`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_0A01)|80.78&nbsp;KB|81.08&nbsp;KB|299&nbsp;B|`99.63%`|`62.87%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/chara/ftCommon/ftCo_0A01`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_0A01)|80.79&nbsp;KB|81.08&nbsp;KB|298&nbsp;B|`99.63%`|`62.87%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ty/toy`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fty%2Ftoy)|56.96&nbsp;KB|57.28&nbsp;KB|324&nbsp;B|`99.44%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnmainrule`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnmainrule)|10.65&nbsp;KB|10.98&nbsp;KB|329&nbsp;B|`97%`|`97.19%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnevent`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnevent)|6.53&nbsp;KB|6.86&nbsp;KB|332&nbsp;B|`95.17%`|`0%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
