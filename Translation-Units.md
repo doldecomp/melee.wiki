@@ -48,8 +48,8 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/mn/mnitemsw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnitemsw)|7.83&nbsp;KB|7.84&nbsp;KB|14&nbsp;B|`99.83%`|`19.23%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/vi/vi0401`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0401)|1.72&nbsp;KB|1.73&nbsp;KB|14&nbsp;B|`99.21%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnstagesel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnstagesel)|8.74&nbsp;KB|8.76&nbsp;KB|15&nbsp;B|`99.83%`|`100%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/lb/lbmemory`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbmemory)|2.72&nbsp;KB|2.73&nbsp;KB|16&nbsp;B|`99.43%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_Damage`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Damage)|11.63&nbsp;KB|11.65&nbsp;KB|17&nbsp;B|`99.86%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/lb/lbmemory`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbmemory)|2.71&nbsp;KB|2.73&nbsp;KB|19&nbsp;B|`99.34%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_DamageIce`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_DamageIce)|4.25&nbsp;KB|4.26&nbsp;KB|19&nbsp;B|`99.56%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/texp`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Ftexp)|11.14&nbsp;KB|11.16&nbsp;KB|19&nbsp;B|`99.83%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmtou_1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtou_1)|21.73&nbsp;KB|21.75&nbsp;KB|20&nbsp;B|`99.91%`|`83.19%`|<!-- Discord -->|<!-- GitHub -->
@@ -152,7 +152,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-940 translation units
+941 translation units
 
 File|.text %|data %
 -|-|-
@@ -715,6 +715,7 @@ File|.text %|data %
 [`melee/it/iteffect`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fiteffect)|`100%`|`100%`
 [`melee/it/itanimlist`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitanimlist)|`100%`|`100%`
 [`melee/it/it_279C`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fit_279C)|`100%`|`100%`
+[`melee/it/it_3F2F`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fit_3F2F)|&mdash;|`100%`
 [`melee/it/itzako`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitzako)|`100%`|`100%`
 [`melee/it/items/itcapsule`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitcapsule)|`100%`|`100%`
 [`melee/it/items/itbombhei`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitbombhei)|`100%`|`100%`
