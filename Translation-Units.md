@@ -142,17 +142,16 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## .text matched - data / linking left
 
-3 translation units
+2 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
 [`melee/gr/grshrineroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrshrineroute)|10.66&nbsp;KB|10.66&nbsp;KB|&mdash;|`100%`|`10.58%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mncount`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmncount)|5.95&nbsp;KB|5.95&nbsp;KB|&mdash;|`100%`|`20.97%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/if/ifcoget`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifcoget)|2.76&nbsp;KB|2.76&nbsp;KB|&mdash;|`100%`|`41.94%`|<!-- Discord -->|<!-- GitHub -->
 
 ## Fully linked
 
-941 translation units
+943 translation units
 
 File|.text %|data %
 -|-|-
@@ -884,8 +883,10 @@ File|.text %|data %
 [`melee/if/if_2F6E`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fif_2F6E)|`100%`|`100%`
 [`melee/if/ifnametag`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifnametag)|`100%`|`100%`
 [`melee/if/ifhazard`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifhazard)|`100%`|`100%`
-[`melee/if/if_2FC93`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fif_2FC93)|`100%`|`100%`
+[`melee/if/if_2FD9`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fif_2FD9)|`100%`|`100%`
 [`melee/if/ifprize`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifprize)|`100%`|`100%`
+[`melee/if/ifcoget`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifcoget)|`100%`|`100%`
+[`melee/if/if_2FF2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fif_2FF2)|`100%`|`100%`
 [`melee/ty/tylist`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fty%2Ftylist)|`100%`|`100%`
 [`melee/vi/vi`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi)|`100%`|`100%`
 [`melee/vi/vi0102`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0102)|`100%`|`100%`
