@@ -142,16 +142,15 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## .text matched - data / linking left
 
-2 translation units
+1 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
-[`melee/gr/grshrineroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrshrineroute)|10.66&nbsp;KB|10.66&nbsp;KB|&mdash;|`100%`|`10.58%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mncount`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmncount)|5.95&nbsp;KB|5.95&nbsp;KB|&mdash;|`100%`|`20.97%`|<!-- Discord -->|<!-- GitHub -->
 
 ## Fully linked
 
-943 translation units
+944 translation units
 
 File|.text %|data %
 -|-|-
@@ -646,6 +645,7 @@ File|.text %|data %
 [`melee/gr/grvenom`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrvenom)|`100%`|`100%`
 [`melee/gr/grtest`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrtest)|`100%`|`100%`
 [`melee/gr/grkinokoroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrkinokoroute)|`100%`|`100%`
+[`melee/gr/grshrineroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrshrineroute)|`100%`|`100%`
 [`melee/gr/grzebesroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrzebesroute)|`100%`|`100%`
 [`melee/gr/grfigure1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrfigure1)|`100%`|`100%`
 [`melee/gr/grfigure2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrfigure2)|`100%`|`100%`
