@@ -29,7 +29,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/mn/mndatadel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndatadel)|6.53&nbsp;KB|6.54&nbsp;KB|7&nbsp;B|`99.91%`|`98.8%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/vi/vi1201v2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi1201v2)|3.16&nbsp;KB|3.16&nbsp;KB|7&nbsp;B|`99.79%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbrefract`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbrefract)|3.9&nbsp;KB|3.91&nbsp;KB|8&nbsp;B|`99.82%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/lb/lbspdisplay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbspdisplay)|20.67&nbsp;KB|20.68&nbsp;KB|9&nbsp;B|`99.96%`|`15.96%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/lb/lb_00F9`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_00F9)|8.39&nbsp;KB|8.4&nbsp;KB|9&nbsp;B|`99.9%`|`89.47%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grpura`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrpura)|5.97&nbsp;KB|5.98&nbsp;KB|9&nbsp;B|`99.87%`|`2.15%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnsoundtest`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsoundtest)|6.21&nbsp;KB|6.22&nbsp;KB|9&nbsp;B|`99.86%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/leak`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fleak)|859&nbsp;B|868&nbsp;B|9&nbsp;B|`99.01%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -146,7 +146,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-948 translation units
+951 translation units
 
 File|.text %|data %
 -|-|-
@@ -156,6 +156,9 @@ File|.text %|data %
 [`melee/lb/lb_00B0`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_00B0)|`100%`|`100%`
 [`melee/lb/lb_00CE`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_00CE)|`100%`|`100%`
 [`melee/lb/lbvector`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbvector)|`100%`|`100%`
+[`melee/lb/lbspdisplay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbspdisplay)|`100%`|`100%`
+[`melee/lb/lb_013B`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_013B)|`100%`|`100%`
+[`melee/lb/lb_0146`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_0146)|`100%`|`100%`
 [`melee/lb/lbarq`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbarq)|`100%`|`100%`
 [`melee/lb/lbheap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbheap)|`100%`|`100%`
 [`melee/lb/lbfile`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbfile)|`100%`|`100%`
