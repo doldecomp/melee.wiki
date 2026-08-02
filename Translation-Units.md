@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-125 translation units
+124 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -53,7 +53,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/ft/chara/ftCommon/ftCo_Damage`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Damage)|11.63&nbsp;KB|11.65&nbsp;KB|17&nbsp;B|`99.86%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/itspawn`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitspawn)|4.31&nbsp;KB|4.33&nbsp;KB|17&nbsp;B|`99.61%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_DamageIce`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_DamageIce)|4.25&nbsp;KB|4.26&nbsp;KB|19&nbsp;B|`99.56%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`sysdolphin/baselib/texp`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Ftexp)|11.14&nbsp;KB|11.16&nbsp;KB|19&nbsp;B|`99.83%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmtou_1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtou_1)|21.73&nbsp;KB|21.75&nbsp;KB|20&nbsp;B|`99.91%`|`83.19%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/granime`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgranime)|8.71&nbsp;KB|8.74&nbsp;KB|21&nbsp;B|`99.76%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/texpdag`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Ftexpdag)|9.8&nbsp;KB|9.82&nbsp;KB|21&nbsp;B|`99.79%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -147,7 +146,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-947 translation units
+948 translation units
 
 File|.text %|data %
 -|-|-
@@ -1079,6 +1078,7 @@ File|.text %|data %
 [`sysdolphin/baselib/bytecode`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fbytecode)|`100%`|`100%`
 [`sysdolphin/baselib/class`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fclass)|`100%`|`100%`
 [`sysdolphin/baselib/hash`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhash)|`100%`|`100%`
+[`sysdolphin/baselib/texp`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Ftexp)|`100%`|`100%`
 [`sysdolphin/baselib/debug`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fdebug)|`100%`|`100%`
 [`sysdolphin/baselib/devcom`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fdevcom)|`100%`|`100%`
 [`sysdolphin/baselib/gobjproc`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fgobjproc)|`100%`|`100%`
