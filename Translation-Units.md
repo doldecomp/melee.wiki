@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-118 translation units
+117 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -20,7 +20,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/ef/efasync`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fef%2Fefasync)|16.51&nbsp;KB|16.51&nbsp;KB|4&nbsp;B|`99.98%`|`5.44%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftdynamics`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftdynamics)|8.15&nbsp;KB|8.15&nbsp;KB|4&nbsp;B|`99.95%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbdvd`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbdvd)|7.54&nbsp;KB|7.54&nbsp;KB|5&nbsp;B|`99.94%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/vi/vi0501`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0501)|1.83&nbsp;KB|1.84&nbsp;KB|5&nbsp;B|`99.76%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1BFA`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1BFA)|1.33&nbsp;KB|1.34&nbsp;KB|6&nbsp;B|`99.61%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/items/itkusudama`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitems%2Fitkusudama)|6.59&nbsp;KB|6.59&nbsp;KB|6&nbsp;B|`99.91%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_DownBound`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_DownBound)|2.88&nbsp;KB|2.89&nbsp;KB|7&nbsp;B|`99.77%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -140,7 +139,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-957 translation units
+958 translation units
 
 File|.text %|data %
 -|-|-
@@ -891,6 +890,7 @@ File|.text %|data %
 [`melee/vi/vi`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi)|`100%`|`100%`
 [`melee/vi/vi0102`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0102)|`100%`|`100%`
 [`melee/vi/vi0402`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0402)|`100%`|`100%`
+[`melee/vi/vi0501`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0501)|`100%`|`100%`
 [`melee/vi/vi0502`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0502)|`100%`|`100%`
 [`melee/vi/vi0601`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0601)|`100%`|`100%`
 [`melee/vi/vi0801`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0801)|`100%`|`100%`
