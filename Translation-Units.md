@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-120 translation units
+119 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -31,7 +31,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/mn/mnsoundtest`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsoundtest)|6.21&nbsp;KB|6.22&nbsp;KB|9&nbsp;B|`99.86%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/leak`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fleak)|859&nbsp;B|868&nbsp;B|9&nbsp;B|`99.01%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/ground`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fground)|23.52&nbsp;KB|23.53&nbsp;KB|10&nbsp;B|`99.96%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/groldpupupu`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgroldpupupu)|5.4&nbsp;KB|5.41&nbsp;KB|10&nbsp;B|`99.82%`|`12.5%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1A7A`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1A7A)|1.38&nbsp;KB|1.39&nbsp;KB|11&nbsp;B|`99.24%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/itcoll`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitcoll)|11.19&nbsp;KB|11.2&nbsp;KB|11&nbsp;B|`99.9%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/gronett`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgronett)|8.32&nbsp;KB|8.33&nbsp;KB|12&nbsp;B|`99.87%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -142,7 +141,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-955 translation units
+956 translation units
 
 File|.text %|data %
 -|-|-
@@ -648,6 +647,7 @@ File|.text %|data %
 [`melee/gr/grfigure3`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrfigure3)|`100%`|`100%`
 [`melee/gr/groldyoshi`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgroldyoshi)|`100%`|`100%`
 [`melee/gr/groldkongo`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgroldkongo)|`100%`|`100%`
+[`melee/gr/groldpupupu`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgroldpupupu)|`100%`|`100%`
 [`melee/gr/grpura`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrpura)|`100%`|`100%`
 [`melee/gr/grflatzone`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrflatzone)|`100%`|`100%`
 [`melee/gr/grpushon`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrpushon)|`100%`|`100%`
