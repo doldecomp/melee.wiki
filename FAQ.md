@@ -170,7 +170,7 @@ There is no single official or standard setup. Most successful workflows give a 
 
 A related experiment, [mwcc-llm](https://github.com/stephenjayakar/mwcc-llm), uses an agent-driven test loop to build a small Python model of the original compiler's behavior. It may help research why particular C produces particular assembly, but it is a compiler-research project rather than a ready-to-use Melee matching workflow. Contributors have also had success with ordinary coding agents plus custom instruction files, one-off scripts, focused agents for a single mismatch type, and whole-file batch passes; those are general approaches rather than shared packages.
 
-If you know C but little assembly, that is still a useful starting point. Melee Assist or a supervised single-function agent session is gentler than an unattended batch run: ask the LLM to explain the assembly and each difference, learn the compile-and-compare loop, and check its work as you go. Access to tokens can speed up experimentation, but it does not replace learning the project conventions or having generated changes r
+If you know C but little assembly, that is still a useful starting point. Melee Assist or a supervised single-function agent session is gentler than an unattended batch run: ask the LLM to explain the assembly and each difference, learn the compile-and-compare loop, and check its work as you go. Access to tokens can speed up experimentation, but it does not replace learning the project conventions or having generated changes reviewed by someone who understands the decompilation process.
 
 ### How can programmers contribute?
 
