@@ -156,7 +156,26 @@ The project already benefits from automated tools and AI-assisted workflows, but
 
 Every result still needs to be compiled, compared with the target, checked in the context of its surrounding file, reviewed for reasonable source, and integrated without breaking other work. Automation helps contributors do that work faster; it does not remove the verification and judgment that make the result useful.
 
-### What LLM-assisted workflows are Melee contributors using?
+### Can non-programmers help?
+
+Yes, although most core matching work involves C and assembly. Useful supporting work can include improving beginner documentation, testing setup instructions, reporting reproducible documentation or tooling problems, and organizing verified project knowledge. After learning the documented workflow, helping newcomers find the right guide can also reduce repeated support work.
+
+Ask maintainers before beginning a large non-code project. That confirms the work is wanted, avoids duplicating an existing effort, and identifies the right place and format for it.
+
+### Where can I follow progress or ask questions?
+
+- Follow current matching status on the [progress dashboard](https://decomp.dev/doldecomp/melee).
+- Browse code, changes, issues, and build instructions in the [project repository](https://github.com/doldecomp/melee).
+- Read project working notes and file status on the [GitHub wiki](https://github.com/doldecomp/melee/wiki).
+- If your question isn't answered here, or you want more details, you can find us in `#smash-bros-melee` on the [community Discord](https://discord.gg/hKx3FJJgrV).
+
+### How can programmers contribute?
+
+Start with the [getting-started guide](https://doldecomp.github.io/melee/getting_started.html) and the [contribution guide](https://github.com/doldecomp/melee/blob/master/.github/CONTRIBUTING.md). The wiki's [Translation Units](https://github.com/doldecomp/melee/wiki/Translation-Units) page shows project files that still need work.
+
+If you match a function on decomp.me but are not comfortable/familiar with creating a pull request, the contribution guide explains how to submit the scratch in a GitHub issue so a maintainer can integrate it. Questions are also welcome in the `#smash-bros-melee` channel on the [community Discord](https://discord.gg/hKx3FJJgrV).
+
+#### What LLM-assisted workflows are Melee contributors using?
 
 There is no single official or standard setup. Most successful workflows give a coding agent access to the same basic loop a human uses: inspect the target assembly, write or edit C, compile it with the correct compiler, compare the result, and repeat. The following community-maintained tools are experimental, overlap in places, and may change over time:
 
@@ -171,22 +190,3 @@ There is no single official or standard setup. Most successful workflows give a 
 A related experiment, [mwcc-llm](https://github.com/stephenjayakar/mwcc-llm), uses an agent-driven test loop to build a small Python model of the original compiler's behavior. It may help research why particular C produces particular assembly, but it is a compiler-research project rather than a ready-to-use Melee matching workflow. Contributors have also had success with ordinary coding agents plus custom instruction files, one-off scripts, focused agents for a single mismatch type, and whole-file batch passes; those are general approaches rather than shared packages.
 
 If you know C but little assembly, that is still a useful starting point. Melee Assist or a supervised single-function agent session is gentler than an unattended batch run: ask the LLM to explain the assembly and each difference, learn the compile-and-compare loop, and check its work as you go. Access to tokens can speed up experimentation, but it does not replace learning the project conventions or having generated changes reviewed by someone who understands the decompilation process.
-
-### How can programmers contribute?
-
-Start with the [getting-started guide](https://doldecomp.github.io/melee/getting_started.html) and the [contribution guide](https://github.com/doldecomp/melee/blob/master/.github/CONTRIBUTING.md). The wiki's [Translation Units](https://github.com/doldecomp/melee/wiki/Translation-Units) page shows project files that still need work.
-
-If you match a function on decomp.me but are not comfortable/familiar with creating a pull request, the contribution guide explains how to submit the scratch in a GitHub issue so a maintainer can integrate it. Questions are also welcome in the `#smash-bros-melee` channel on the [community Discord](https://discord.gg/hKx3FJJgrV).
-
-### Can non-programmers help?
-
-Yes, although most core matching work involves C and assembly. Useful supporting work can include improving beginner documentation, testing setup instructions, reporting reproducible documentation or tooling problems, and organizing verified project knowledge. After learning the documented workflow, helping newcomers find the right guide can also reduce repeated support work.
-
-Ask maintainers before beginning a large non-code project. That confirms the work is wanted, avoids duplicating an existing effort, and identifies the right place and format for it.
-
-### Where can I follow progress or ask questions?
-
-- Follow current matching status on the [progress dashboard](https://decomp.dev/doldecomp/melee).
-- Browse code, changes, issues, and build instructions in the [project repository](https://github.com/doldecomp/melee).
-- Read project working notes and file status on the [GitHub wiki](https://github.com/doldecomp/melee/wiki).
-- If your question isn't answered here, or you want more details, you can find us in `#smash-bros-melee` on the [community Discord](https://discord.gg/hKx3FJJgrV).
