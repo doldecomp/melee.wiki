@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-103 translation units
+102 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -27,7 +27,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/ft/ft_0852`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0852)|823&nbsp;B|836&nbsp;B|13&nbsp;B|`98.44%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grmaterial`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrmaterial)|3.85&nbsp;KB|3.86&nbsp;KB|13&nbsp;B|`99.67%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grcastle`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrcastle)|15.57&nbsp;KB|15.58&nbsp;KB|13&nbsp;B|`99.92%`|`80%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/pl/pltrick`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fpl%2Fpltrick)|2.97&nbsp;KB|2.99&nbsp;KB|14&nbsp;B|`99.53%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftKirby/ftkirby`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirby)|14.9&nbsp;KB|14.91&nbsp;KB|14&nbsp;B|`99.91%`|`0.94%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1A3F`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1A3F)|1.68&nbsp;KB|1.7&nbsp;KB|14&nbsp;B|`99.22%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnitemsw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnitemsw)|7.83&nbsp;KB|7.84&nbsp;KB|14&nbsp;B|`99.83%`|`19.23%`|<!-- Discord -->|<!-- GitHub -->
@@ -125,7 +124,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-972 translation units
+973 translation units
 
 File|.text %|data %
 -|-|-
@@ -156,6 +155,7 @@ File|.text %|data %
 [`melee/pl/player`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fpl%2Fplayer)|`100%`|`100%`
 [`melee/pl/plstale`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fpl%2Fplstale)|`100%`|`100%`
 [`melee/pl/plattack`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fpl%2Fplattack)|`100%`|`100%`
+[`melee/pl/pltrick`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fpl%2Fpltrick)|`100%`|`100%`
 [`melee/pl/plbonus`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fpl%2Fplbonus)|`100%`|`100%`
 [`melee/pl/plbonuslib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fpl%2Fplbonuslib)|`100%`|`100%`
 [`melee/pl/pl_040D`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fpl%2Fpl_040D)|`100%`|`100%`
