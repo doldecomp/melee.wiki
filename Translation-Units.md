@@ -8,13 +8,12 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-102 translation units
+101 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
 [`melee/lb/lbmthp`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbmthp)|3.97&nbsp;KB|3.97&nbsp;KB|2&nbsp;B|`99.97%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbshadow`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbshadow)|4.1&nbsp;KB|4.1&nbsp;KB|3&nbsp;B|`99.94%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ef/efasync`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fef%2Fefasync)|16.51&nbsp;KB|16.51&nbsp;KB|4&nbsp;B|`99.98%`|`5.44%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1BFA`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1BFA)|1.33&nbsp;KB|1.34&nbsp;KB|6&nbsp;B|`99.61%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_DownBound`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_DownBound)|2.88&nbsp;KB|2.89&nbsp;KB|7&nbsp;B|`99.77%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbrefract`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbrefract)|3.9&nbsp;KB|3.91&nbsp;KB|8&nbsp;B|`99.82%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -124,7 +123,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-973 translation units
+974 translation units
 
 File|.text %|data %
 -|-|-
@@ -163,6 +162,7 @@ File|.text %|data %
 [`melee/ef/efdata`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fef%2Fefdata)|&mdash;|`100%`
 [`melee/ef/eflib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fef%2Feflib)|`100%`|`100%`
 [`melee/ef/efalt`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fef%2Fefalt)|`100%`|`100%`
+[`melee/ef/efasync`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fef%2Fefasync)|`100%`|`100%`
 [`melee/ft/fighter`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Ffighter)|`100%`|`100%`
 [`melee/ft/ftanim`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftanim)|`100%`|`100%`
 [`melee/ft/ftaction`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftaction)|`100%`|`100%`
