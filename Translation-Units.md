@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-100 translation units
+99 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -16,7 +16,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/lb/lbshadow`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbshadow)|4.1&nbsp;KB|4.1&nbsp;KB|3&nbsp;B|`99.94%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1BFA`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1BFA)|1.33&nbsp;KB|1.34&nbsp;KB|6&nbsp;B|`99.61%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_DownBound`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_DownBound)|2.88&nbsp;KB|2.89&nbsp;KB|7&nbsp;B|`99.77%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/lb/lbrefract`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbrefract)|3.9&nbsp;KB|3.91&nbsp;KB|8&nbsp;B|`99.82%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lb_00F9`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_00F9)|8.39&nbsp;KB|8.4&nbsp;KB|9&nbsp;B|`99.9%`|`89.47%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnsoundtest`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsoundtest)|6.21&nbsp;KB|6.22&nbsp;KB|9&nbsp;B|`99.86%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/leak`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fleak)|859&nbsp;B|868&nbsp;B|9&nbsp;B|`99.01%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -122,7 +121,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-975 translation units
+976 translation units
 
 File|.text %|data %
 -|-|-
@@ -147,6 +146,7 @@ File|.text %|data %
 [`melee/lb/lbgx`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbgx)|`100%`|`100%`
 [`melee/lb/lbanim`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbanim)|`100%`|`100%`
 [`melee/lb/lb_01F8`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_01F8)|`100%`|`100%`
+[`melee/lb/lbrefract`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbrefract)|`100%`|`100%`
 [`melee/lb/lbtrigf`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbtrigf)|`100%`|`100%`
 [`melee/cm/camera`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fcm%2Fcamera)|`100%`|`100%`
 [`melee/cm/cmsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fcm%2Fcmsnap)|`100%`|`100%`
