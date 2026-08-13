@@ -979,7 +979,7 @@ File|.text %|data %
 [`dolphin/gx/GXStubs`](https://decomp.dev/doldecomp/melee?unit=main%2Fdolphin%2Fgx%2FGXStubs)|`100%`|&mdash;
 [`dolphin/gx/GXDisplayList`](https://decomp.dev/doldecomp/melee?unit=main%2Fdolphin%2Fgx%2FGXDisplayList)|`100%`|&mdash;
 [`dolphin/gx/GXTransform`](https://decomp.dev/doldecomp/melee?unit=main%2Fdolphin%2Fgx%2FGXTransform)|`100%`|`100%`
-[`dolphin/gx/GXPerf`](https://decomp.dev/doldecomp/melee?unit=main%2Fdolphin%2Fgx%2FGXPerf)|`100%`|`0%`
+[`dolphin/gx/GXPerf`](https://decomp.dev/doldecomp/melee?unit=main%2Fdolphin%2Fgx%2FGXPerf)|`100%`|`100%`
 [`dolphin/mtx/mtx`](https://decomp.dev/doldecomp/melee?unit=main%2Fdolphin%2Fmtx%2Fmtx)|`100%`|`100%`
 [`dolphin/mtx/mtxvec`](https://decomp.dev/doldecomp/melee?unit=main%2Fdolphin%2Fmtx%2Fmtxvec)|`100%`|&mdash;
 [`dolphin/mtx/mtx44`](https://decomp.dev/doldecomp/melee?unit=main%2Fdolphin%2Fmtx%2Fmtx44)|`100%`|`100%`
