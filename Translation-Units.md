@@ -102,15 +102,14 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## .text matched - data / linking left
 
-1 translation units
+0 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
-[`melee/it/itspawn`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitspawn)|4.33&nbsp;KB|4.33&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 
 ## Fully linked
 
-987 translation units
+988 translation units
 
 File|.text %|data %
 -|-|-
@@ -692,6 +691,7 @@ File|.text %|data %
 [`melee/mn/mngallery`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmngallery)|`100%`|`100%`
 [`melee/it/item`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitem)|`100%`|`100%`
 [`melee/it/it_26B1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fit_26B1)|`100%`|`100%`
+[`melee/it/itspawn`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitspawn)|`100%`|`100%`
 [`melee/it/itgroundcoll`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitgroundcoll)|`100%`|`100%`
 [`melee/it/itdraw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitdraw)|`100%`|`100%`
 [`melee/it/itdrop`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitdrop)|`100%`|`100%`
