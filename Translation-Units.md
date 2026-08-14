@@ -109,15 +109,14 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## .text matched - data / linking left
 
-1 translation units
+0 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
-[`melee/mn/mnsoundtest`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsoundtest)|6.22&nbsp;KB|6.22&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 
 ## Fully linked
 
-980 translation units
+981 translation units
 
 File|.text %|data %
 -|-|-
@@ -686,6 +685,7 @@ File|.text %|data %
 [`melee/db/dbbonus`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fdb%2Fdbbonus)|`100%`|`100%`
 [`melee/db/dballoc`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fdb%2Fdballoc)|`100%`|`100%`
 [`melee/mn/mndeflicker`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndeflicker)|`100%`|`100%`
+[`melee/mn/mnsoundtest`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsoundtest)|`100%`|`100%`
 [`melee/mn/mnlanguage`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnlanguage)|`100%`|`100%`
 [`melee/mn/mnhyaku`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnhyaku)|`100%`|`100%`
 [`melee/mn/mndatadel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndatadel)|`100%`|`100%`
