@@ -102,17 +102,16 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## .text matched - data / linking left
 
-3 translation units
+2 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
-[`melee/mp/mpisland`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmp%2Fmpisland)|3.52&nbsp;KB|3.52&nbsp;KB|&mdash;|`100%`|`6.45%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ft_0852`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0852)|836&nbsp;B|836&nbsp;B|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/it/itspawn`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitspawn)|4.33&nbsp;KB|4.33&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 
 ## Fully linked
 
-985 translation units
+986 translation units
 
 File|.text %|data %
 -|-|-
@@ -151,6 +150,7 @@ File|.text %|data %
 [`melee/pl/pl_040D`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fpl%2Fpl_040D)|`100%`|`100%`
 [`melee/mp/mpcoll`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmp%2Fmpcoll)|`100%`|`100%`
 [`melee/mp/mplib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmp%2Fmplib)|`100%`|`100%`
+[`melee/mp/mpisland`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmp%2Fmpisland)|`100%`|`100%`
 [`melee/ef/efdata`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fef%2Fefdata)|&mdash;|`100%`
 [`melee/ef/eflib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fef%2Feflib)|`100%`|`100%`
 [`melee/ef/efsync`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fef%2Fefsync)|`100%`|`100%`
