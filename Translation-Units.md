@@ -93,7 +93,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/ft/chara/ftCommon/ftCo_0A01`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_0A01)|80.79&nbsp;KB|81.08&nbsp;KB|293&nbsp;B|`99.64%`|`62.87%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ty/toy`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fty%2Ftoy)|56.96&nbsp;KB|57.28&nbsp;KB|324&nbsp;B|`99.44%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnevent`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnevent)|6.53&nbsp;KB|6.86&nbsp;KB|332&nbsp;B|`95.17%`|`0%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
-[`melee/gr/grbigblue`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrbigblue)|41.73&nbsp;KB|42.16&nbsp;KB|426&nbsp;B|`98.99%`|`12.42%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gr/grbigblue`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrbigblue)|41.74&nbsp;KB|42.16&nbsp;KB|420&nbsp;B|`99%`|`12.42%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3B5C`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B5C)|5.12&nbsp;KB|5.6&nbsp;KB|488&nbsp;B|`91.31%`|`90.99%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grzebes`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrzebes)|17.97&nbsp;KB|18.52&nbsp;KB|551&nbsp;B|`97.03%`|`88.84%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifstatus`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifstatus)|9.04&nbsp;KB|9.62&nbsp;KB|578&nbsp;B|`94%`|`88.6%`|<!-- Discord -->|<!-- GitHub -->
@@ -103,7 +103,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`sysdolphin/baselib/particle`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fparticle)|19.09&nbsp;KB|20.03&nbsp;KB|946&nbsp;B|`95.28%`|`65.61%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3B34`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B34)|9.36&nbsp;KB|10.31&nbsp;KB|948&nbsp;B|`90.81%`|`87.15%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/sislib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsislib)|14.44&nbsp;KB|15.62&nbsp;KB|1.18&nbsp;KB|`92.43%`|`0.47%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mncharsel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmncharsel)|44.44&nbsp;KB|45.85&nbsp;KB|1.41&nbsp;KB|`96.93%`|`1.18%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/mn/mncharsel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmncharsel)|44.45&nbsp;KB|45.85&nbsp;KB|1.4&nbsp;KB|`96.95%`|`1.18%`|<!-- Discord -->|<!-- GitHub -->
 
 ## .text matched - data / linking left
 
