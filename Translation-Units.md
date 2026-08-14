@@ -8,11 +8,10 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-93 translation units
+92 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
-[`melee/lb/lbmthp`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbmthp)|3.97&nbsp;KB|3.97&nbsp;KB|2&nbsp;B|`99.97%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbshadow`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbshadow)|4.1&nbsp;KB|4.1&nbsp;KB|3&nbsp;B|`99.94%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1BFA`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1BFA)|1.33&nbsp;KB|1.34&nbsp;KB|6&nbsp;B|`99.61%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_DownBound`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_DownBound)|2.88&nbsp;KB|2.89&nbsp;KB|7&nbsp;B|`99.77%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -115,7 +114,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-982 translation units
+983 translation units
 
 File|.text %|data %
 -|-|-
@@ -139,6 +138,7 @@ File|.text %|data %
 [`melee/lb/lbcardgame`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbcardgame)|`100%`|`100%`
 [`melee/lb/lbgx`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbgx)|`100%`|`100%`
 [`melee/lb/lbanim`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbanim)|`100%`|`100%`
+[`melee/lb/lbmthp`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbmthp)|`100%`|`100%`
 [`melee/lb/lb_01F8`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_01F8)|`100%`|`100%`
 [`melee/lb/lbrefract`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbrefract)|`100%`|`100%`
 [`melee/lb/lbtrigf`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbtrigf)|`100%`|`100%`
