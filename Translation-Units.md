@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-94 translation units
+93 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -18,7 +18,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/ft/chara/ftCommon/ftCo_DownBound`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_DownBound)|2.88&nbsp;KB|2.89&nbsp;KB|7&nbsp;B|`99.77%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lb_00F9`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_00F9)|8.39&nbsp;KB|8.4&nbsp;KB|9&nbsp;B|`99.9%`|`89.47%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnitemsw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnitemsw)|7.83&nbsp;KB|7.84&nbsp;KB|9&nbsp;B|`99.89%`|`19.23%`|<!-- Discord -->|<!-- GitHub -->
-[`sysdolphin/baselib/leak`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fleak)|859&nbsp;B|868&nbsp;B|9&nbsp;B|`99.01%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1A7A`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1A7A)|1.38&nbsp;KB|1.39&nbsp;KB|11&nbsp;B|`99.24%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/gronett`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgronett)|8.32&nbsp;KB|8.33&nbsp;KB|12&nbsp;B|`99.87%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ft_0852`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0852)|823&nbsp;B|836&nbsp;B|13&nbsp;B|`98.44%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -116,7 +115,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-981 translation units
+982 translation units
 
 File|.text %|data %
 -|-|-
@@ -1080,6 +1079,7 @@ File|.text %|data %
 [`sysdolphin/baselib/class`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fclass)|`100%`|`100%`
 [`sysdolphin/baselib/hash`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhash)|`100%`|`100%`
 [`sysdolphin/baselib/texp`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Ftexp)|`100%`|`100%`
+[`sysdolphin/baselib/leak`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fleak)|`100%`|`100%`
 [`sysdolphin/baselib/debug`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fdebug)|`100%`|`100%`
 [`sysdolphin/baselib/devcom`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fdevcom)|`100%`|`100%`
 [`sysdolphin/baselib/gobjproc`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fgobjproc)|`100%`|`100%`
