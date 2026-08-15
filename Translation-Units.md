@@ -1096,7 +1096,7 @@ File|.text %|data %
 [`sysdolphin/baselib/psappsrt`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fpsappsrt)|`100%`|`100%`
 [`sysdolphin/baselib/sobjlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsobjlib)|`100%`|`100%`
 [`sysdolphin/baselib/hsd_4D11`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_4D11)|&mdash;|`100%`
-[`sysdolphin/baselib/sislib_font`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsislib_font)|&mdash;|`0%`
+[`sysdolphin/baselib/sislib_font`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsislib_font)|&mdash;|`100%`
 [`sysdolphin/baselib/hsd_3B27`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B27)|`100%`|&mdash;
 [`sysdolphin/baselib/hsd_3B2B`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B2B)|`100%`|&mdash;
 [`sysdolphin/baselib/hsd_3B2E`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B2E)|`100%`|`100%`
