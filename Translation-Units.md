@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-83 translation units
+82 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -32,7 +32,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/ft/chara/ftCommon/ftCo_Bury`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Bury)|3.43&nbsp;KB|3.46&nbsp;KB|23&nbsp;B|`99.34%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grbigblueroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrbigblueroute)|10.08&nbsp;KB|10.1&nbsp;KB|24&nbsp;B|`99.76%`|`98.65%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grinishie1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrinishie1)|8.86&nbsp;KB|8.89&nbsp;KB|26&nbsp;B|`99.71%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/if/ifmagnify`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifmagnify)|4.78&nbsp;KB|4.81&nbsp;KB|35&nbsp;B|`99.28%`|`39.47%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnmain`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnmain)|24.42&nbsp;KB|24.46&nbsp;KB|38&nbsp;B|`99.85%`|`97.84%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbbgflash`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbbgflash)|8.37&nbsp;KB|8.42&nbsp;KB|42&nbsp;B|`99.51%`|`8.2%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/if_2F72`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fif_2F72)|3.14&nbsp;KB|3.19&nbsp;KB|45&nbsp;B|`98.59%`|`56.25%`|<!-- Discord -->|<!-- GitHub -->
@@ -105,7 +104,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-992 translation units
+993 translation units
 
 File|.text %|data %
 -|-|-
@@ -874,6 +873,7 @@ File|.text %|data %
 [`melee/if/ifall`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifall)|`100%`|`100%`
 [`melee/if/iftime`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fiftime)|`100%`|`100%`
 [`melee/if/if_2F6E`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fif_2F6E)|`100%`|`100%`
+[`melee/if/ifmagnify`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifmagnify)|`100%`|`100%`
 [`melee/if/ifnametag`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifnametag)|`100%`|`100%`
 [`melee/if/ifhazard`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifhazard)|`100%`|`100%`
 [`melee/if/if_2FD9`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fif_2FD9)|`100%`|`100%`
