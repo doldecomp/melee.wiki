@@ -8,12 +8,11 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-84 translation units
+83 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
 [`melee/lb/lbshadow`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbshadow)|4.1&nbsp;KB|4.1&nbsp;KB|3&nbsp;B|`99.94%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gm_1BFA`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1BFA)|1.34&nbsp;KB|1.34&nbsp;KB|4&nbsp;B|`99.72%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_DownBound`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_DownBound)|2.89&nbsp;KB|2.89&nbsp;KB|5&nbsp;B|`99.85%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lb_00F9`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_00F9)|8.39&nbsp;KB|8.4&nbsp;KB|9&nbsp;B|`99.9%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnitemsw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnitemsw)|7.83&nbsp;KB|7.84&nbsp;KB|9&nbsp;B|`99.89%`|`19.23%`|<!-- Discord -->|<!-- GitHub -->
@@ -106,7 +105,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-991 translation units
+992 translation units
 
 File|.text %|data %
 -|-|-
@@ -602,6 +601,7 @@ File|.text %|data %
 [`melee/gm/gmslomo`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmslomo)|`100%`|`100%`
 [`melee/gm/gmlightning`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmlightning)|`100%`|`100%`
 [`melee/gm/gm_1BF9`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1BF9)|`100%`|`100%`
+[`melee/gm/gm_1BFA`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1BFA)|`100%`|`100%`
 [`melee/gr/ground`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fground)|`100%`|`100%`
 [`melee/gr/grdisplay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrdisplay)|`100%`|`100%`
 [`melee/gr/grdatfiles`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrdatfiles)|`100%`|`100%`
