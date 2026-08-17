@@ -8,13 +8,12 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-79 translation units
+78 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
 [`melee/lb/lbshadow`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbshadow)|4.1&nbsp;KB|4.1&nbsp;KB|3&nbsp;B|`99.94%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_DownBound`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_DownBound)|2.89&nbsp;KB|2.89&nbsp;KB|5&nbsp;B|`99.85%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/lb/lb_00F9`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_00F9)|8.39&nbsp;KB|8.4&nbsp;KB|9&nbsp;B|`99.9%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnitemsw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnitemsw)|7.83&nbsp;KB|7.84&nbsp;KB|9&nbsp;B|`99.89%`|`19.23%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1A7A`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1A7A)|1.38&nbsp;KB|1.39&nbsp;KB|11&nbsp;B|`99.24%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/gronett`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgronett)|8.32&nbsp;KB|8.33&nbsp;KB|12&nbsp;B|`99.87%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -101,7 +100,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1002 translation units
+1003 translation units
 
 File|.text %|data %
 -|-|-
@@ -111,6 +110,7 @@ File|.text %|data %
 [`melee/lb/lb_00B0`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_00B0)|`100%`|`100%`
 [`melee/lb/lb_00CE`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_00CE)|`100%`|`100%`
 [`melee/lb/lbvector`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbvector)|`100%`|`100%`
+[`melee/lb/lb_00F9`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_00F9)|`100%`|`100%`
 [`melee/lb/lbspdisplay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbspdisplay)|`100%`|`100%`
 [`melee/lb/lb_013B`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_013B)|`100%`|`100%`
 [`melee/lb/lb_0146`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_0146)|`100%`|`100%`
