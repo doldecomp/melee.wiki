@@ -96,15 +96,14 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## .text matched - data / linking left
 
-1 translation units
+0 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
-[`melee/ft/chara/ftCommon/ftCo_Bury`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Bury)|3.46&nbsp;KB|3.46&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 
 ## Fully linked
 
-993 translation units
+994 translation units
 
 File|.text %|data %
 -|-|-
@@ -254,6 +253,7 @@ File|.text %|data %
 [`melee/ft/ftcolanim`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftcolanim)|`100%`|`100%`
 [`melee/ft/ftdevice`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftdevice)|`100%`|`100%`
 [`melee/ft/ft_459A`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_459A)|&mdash;|`100%`
+[`melee/ft/chara/ftCommon/ftCo_Bury`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Bury)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_FlyReflect`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_FlyReflect)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_PassiveWall`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_PassiveWall)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_PassiveCeil`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_PassiveCeil)|`100%`|`100%`
