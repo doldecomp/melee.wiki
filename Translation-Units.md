@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-81 translation units
+79 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -19,7 +19,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/gm/gm_1A7A`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1A7A)|1.38&nbsp;KB|1.39&nbsp;KB|11&nbsp;B|`99.24%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/gronett`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgronett)|8.32&nbsp;KB|8.33&nbsp;KB|12&nbsp;B|`99.87%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grmaterial`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrmaterial)|3.85&nbsp;KB|3.86&nbsp;KB|13&nbsp;B|`99.67%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftKirby/ftkirby`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirby)|14.9&nbsp;KB|14.91&nbsp;KB|14&nbsp;B|`99.91%`|`0.94%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1A3F`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1A3F)|1.68&nbsp;KB|1.7&nbsp;KB|14&nbsp;B|`99.22%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnstagesel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnstagesel)|8.74&nbsp;KB|8.76&nbsp;KB|15&nbsp;B|`99.83%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/soundtest`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fsoundtest)|9.82&nbsp;KB|9.83&nbsp;KB|16&nbsp;B|`99.84%`|`0%`|<!-- Discord -->|<!-- GitHub -->
@@ -40,7 +39,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/ft/chara/ftCommon/ftCo_Attack100`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Attack100)|24.41&nbsp;KB|24.46&nbsp;KB|54&nbsp;B|`99.78%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_ItemThrow`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_ItemThrow)|5.75&nbsp;KB|5.8&nbsp;KB|55&nbsp;B|`99.06%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmtou_2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtou_2)|13.7&nbsp;KB|13.76&nbsp;KB|55&nbsp;B|`99.6%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftKirby/ftkirbyspecialn`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirbyspecialn)|27.78&nbsp;KB|27.83&nbsp;KB|56&nbsp;B|`99.8%`|`97.7%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/textlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Ftextlib)|8.19&nbsp;KB|8.25&nbsp;KB|59&nbsp;B|`99.29%`|`42.15%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_19EF`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_19EF)|7.73&nbsp;KB|7.79&nbsp;KB|61&nbsp;B|`99.23%`|`23.08%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmstaffroll`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmstaffroll)|9.74&nbsp;KB|9.81&nbsp;KB|63&nbsp;B|`99.36%`|`0.46%`|<!-- Discord -->|<!-- GitHub -->
@@ -103,7 +101,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-994 translation units
+1002 translation units
 
 File|.text %|data %
 -|-|-
@@ -363,8 +361,16 @@ File|.text %|data %
 [`melee/ft/chara/ftLink/ftLk_SpecialHi`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftLink%2FftLk_SpecialHi)|`100%`|`100%`
 [`melee/ft/chara/ftLink/ftLk_SpecialS`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftLink%2FftLk_SpecialS)|`100%`|`100%`
 [`melee/ft/chara/ftLink/ftLk_SpecialN`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftLink%2FftLk_SpecialN)|`100%`|`100%`
+[`melee/ft/chara/ftKirby/ftkirby`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirby)|`100%`|`100%`
+[`melee/ft/chara/ftKirby/ftkirbydata`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirbydata)|&mdash;|`100%`
 [`melee/ft/chara/ftKirby/ftkirbyattackdash`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirbyattackdash)|`100%`|`100%`
 [`melee/ft/chara/ftKirby/ftkirbyspecialhi`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirbyspecialhi)|`100%`|`100%`
+[`melee/ft/chara/ftKirby/ftkirbyspeciallw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirbyspeciallw)|`100%`|`100%`
+[`melee/ft/chara/ftKirby/ftkirbyspecials`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirbyspecials)|`100%`|`100%`
+[`melee/ft/chara/ftKirby/ftkirbyspecialn`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirbyspecialn)|`100%`|`100%`
+[`melee/ft/chara/ftKirby/ftkirbyspecialmario`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirbyspecialmario)|`100%`|`100%`
+[`melee/ft/chara/ftKirby/ftkirbyspecialluigi`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirbyspecialluigi)|`100%`|`100%`
+[`melee/ft/chara/ftKirby/ftkirbyspecialcaptain`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirbyspecialcaptain)|`100%`|`100%`
 [`melee/ft/chara/ftKirby/ftkirbyspecialpikachu`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirbyspecialpikachu)|`100%`|`100%`
 [`melee/ft/chara/ftKirby/ftkirbyspecialkoopa`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirbyspecialkoopa)|`100%`|`100%`
 [`melee/ft/chara/ftKirby/ftkirbyspeciallink`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftKirby%2Fftkirbyspeciallink)|`100%`|`100%`
