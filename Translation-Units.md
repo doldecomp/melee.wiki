@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-77 translation units
+76 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -28,7 +28,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/mn/mnsound`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsound)|3.72&nbsp;KB|3.74&nbsp;KB|22&nbsp;B|`99.43%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grbigblueroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrbigblueroute)|10.08&nbsp;KB|10.1&nbsp;KB|24&nbsp;B|`99.76%`|`98.65%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grinishie1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrinishie1)|8.86&nbsp;KB|8.89&nbsp;KB|26&nbsp;B|`99.71%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mnmain`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnmain)|24.42&nbsp;KB|24.46&nbsp;KB|38&nbsp;B|`99.85%`|`97.84%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbbgflash`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbbgflash)|8.37&nbsp;KB|8.42&nbsp;KB|42&nbsp;B|`99.51%`|`8.2%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/if_2F72`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fif_2F72)|3.14&nbsp;KB|3.19&nbsp;KB|45&nbsp;B|`98.59%`|`56.25%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grmutecity`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrmutecity)|12.41&nbsp;KB|12.45&nbsp;KB|46&nbsp;B|`99.64%`|`99.67%`|<!-- Discord -->|<!-- GitHub -->
@@ -99,7 +98,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1004 translation units
+1006 translation units
 
 File|.text %|data %
 -|-|-
@@ -685,6 +684,8 @@ File|.text %|data %
 [`melee/db/dberror`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fdb%2Fdberror)|`100%`|`100%`
 [`melee/db/dbbonus`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fdb%2Fdbbonus)|`100%`|`100%`
 [`melee/db/dballoc`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fdb%2Fdballoc)|`100%`|`100%`
+[`melee/mn/mnmain`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnmain)|`100%`|`100%`
+[`melee/mn/mn_22EC`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmn_22EC)|`100%`|`100%`
 [`melee/mn/mndeflicker`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndeflicker)|`100%`|`100%`
 [`melee/mn/mnsoundtest`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsoundtest)|`100%`|`100%`
 [`melee/mn/mnlanguage`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnlanguage)|`100%`|`100%`
