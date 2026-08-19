@@ -31,7 +31,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/gr/grmutecity`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrmutecity)|12.41&nbsp;KB|12.45&nbsp;KB|46&nbsp;B|`99.64%`|`99.67%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mndiagram2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndiagram2)|8.51&nbsp;KB|8.55&nbsp;KB|46&nbsp;B|`99.47%`|`0%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/lb/lbaudio_ax`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbaudio_ax)|23.31&nbsp;KB|23.36&nbsp;KB|49&nbsp;B|`99.79%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftCommon/ftCo_Attack100`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Attack100)|24.41&nbsp;KB|24.46&nbsp;KB|50&nbsp;B|`99.8%`|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/ft/chara/ftCommon/ftCo_0D95`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_0D95)|1.89&nbsp;KB|1.94&nbsp;KB|50&nbsp;B|`97.43%`|`80%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_ItemThrow`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_ItemThrow)|5.75&nbsp;KB|5.8&nbsp;KB|55&nbsp;B|`99.06%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmtou_2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtou_2)|13.7&nbsp;KB|13.76&nbsp;KB|55&nbsp;B|`99.6%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/textlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Ftextlib)|8.19&nbsp;KB|8.25&nbsp;KB|59&nbsp;B|`99.29%`|`42.15%`|<!-- Discord -->|<!-- GitHub -->
@@ -96,7 +96,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1008 translation units
+1026 translation units
 
 File|.text %|data %
 -|-|-
@@ -321,6 +321,24 @@ File|.text %|data %
 [`melee/ft/chara/ftCommon/ftCo_Squat`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Squat)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_SquatWait`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_SquatWait)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_SquatRv`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_SquatRv)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_0D67`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_0D67)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_Attack100`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Attack100)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_0D72`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_0D72)|`100%`|&mdash;
+[`melee/ft/chara/ftCommon/ftCo_JumpAerialF1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_JumpAerialF1)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_ItemScopeStart`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_ItemScopeStart)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_ItemScopeRapid`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_ItemScopeRapid)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_ItemScopeFire`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_ItemScopeFire)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_ItemScope`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_ItemScope)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_Catch`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Catch)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_0D8E`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_0D8E)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_CatchPull`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_CatchPull)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_CatchWait`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_CatchWait)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_CatchAttack`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_CatchAttack)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_CatchCut`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_CatchCut)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_CapturePulled`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_CapturePulled)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_CaptureWait`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_CaptureWait)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_CaptureJump`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_CaptureJump)|`100%`|`100%`
+[`melee/ft/chara/ftCommon/ftCo_0DC2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_0DC2)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_CaptureCut`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_CaptureCut)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_Throw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Throw)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_Thrown`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_Thrown)|`100%`|`100%`
