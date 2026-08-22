@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-66 translation units
+65 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -40,7 +40,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`sysdolphin/baselib/debugconsole_main`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fdebugconsole_main)|16.43&nbsp;KB|16.53&nbsp;KB|93&nbsp;B|`99.44%`|`48.48%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/synth`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsynth)|14.24&nbsp;KB|14.34&nbsp;KB|99&nbsp;B|`99.31%`|`87.32%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mndiagram`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndiagram)|20.4&nbsp;KB|20.5&nbsp;KB|100&nbsp;B|`99.51%`|`6.59%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
-[`sysdolphin/baselib/axdriver`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Faxdriver)|11.96&nbsp;KB|12.06&nbsp;KB|102&nbsp;B|`99.15%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mndiagram3`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndiagram3)|6.33&nbsp;KB|6.43&nbsp;KB|107&nbsp;B|`98.35%`|`82.35%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/gm/gmresult`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmresult)|13.38&nbsp;KB|13.49&nbsp;KB|108&nbsp;B|`99.2%`|`93.69%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmclassic`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmclassic)|4.91&nbsp;KB|5.02&nbsp;KB|112&nbsp;B|`97.79%`|`1.55%`|<!-- Discord -->|<!-- GitHub -->
@@ -88,7 +87,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1035 translation units
+1036 translation units
 
 File|.text %|data %
 -|-|-
@@ -1107,6 +1106,7 @@ File|.text %|data %
 [`sysdolphin/baselib/texpdag`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Ftexpdag)|`100%`|`100%`
 [`sysdolphin/baselib/leak`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fleak)|`100%`|`100%`
 [`sysdolphin/baselib/debug`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fdebug)|`100%`|`100%`
+[`sysdolphin/baselib/axdriver`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Faxdriver)|`100%`|`100%`
 [`sysdolphin/baselib/devcom`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fdevcom)|`100%`|`100%`
 [`sysdolphin/baselib/gobjproc`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fgobjproc)|`100%`|`100%`
 [`sysdolphin/baselib/gobjplink`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fgobjplink)|`100%`|`100%`
