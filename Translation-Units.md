@@ -8,12 +8,11 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-67 translation units
+66 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
 [`melee/if/soundtest`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fsoundtest)|9.83&nbsp;KB|9.83&nbsp;KB|2&nbsp;B|`99.99%`|`0%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/lb/lbshadow`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbshadow)|4.1&nbsp;KB|4.1&nbsp;KB|3&nbsp;B|`99.94%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnitemsw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnitemsw)|7.83&nbsp;KB|7.84&nbsp;KB|9&nbsp;B|`99.89%`|`19.23%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grmaterial`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrmaterial)|3.85&nbsp;KB|3.86&nbsp;KB|13&nbsp;B|`99.67%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1A3F`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1A3F)|1.68&nbsp;KB|1.7&nbsp;KB|14&nbsp;B|`99.22%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -89,7 +88,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1034 translation units
+1035 translation units
 
 File|.text %|data %
 -|-|-
@@ -99,6 +98,7 @@ File|.text %|data %
 [`melee/lb/lb_00B0`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_00B0)|`100%`|`100%`
 [`melee/lb/lb_00CE`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_00CE)|`100%`|`100%`
 [`melee/lb/lbvector`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbvector)|`100%`|`100%`
+[`melee/lb/lbshadow`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbshadow)|`100%`|`100%`
 [`melee/lb/lb_00F9`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_00F9)|`100%`|`100%`
 [`melee/lb/lbspdisplay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbspdisplay)|`100%`|`100%`
 [`melee/lb/lb_013B`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_013B)|`100%`|`100%`
