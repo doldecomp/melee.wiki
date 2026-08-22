@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-68 translation units
+67 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -79,7 +79,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`sysdolphin/baselib/particle`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fparticle)|19.09&nbsp;KB|20.03&nbsp;KB|946&nbsp;B|`95.28%`|`65.61%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3B34`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B34)|9.36&nbsp;KB|10.31&nbsp;KB|948&nbsp;B|`90.81%`|`87.15%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/sislib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsislib)|14.47&nbsp;KB|15.62&nbsp;KB|1.15&nbsp;KB|`92.62%`|`3%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mncharsel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmncharsel)|44.67&nbsp;KB|45.85&nbsp;KB|1.18&nbsp;KB|`97.43%`|`1.18%`|<!-- Discord -->|<!-- GitHub -->
 
 ## .text matched - data / linking left
 
@@ -90,7 +89,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1033 translation units
+1034 translation units
 
 File|.text %|data %
 -|-|-
@@ -710,6 +709,7 @@ File|.text %|data %
 [`melee/mn/mninfobonus`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmninfobonus)|`100%`|`100%`
 [`melee/mn/mngallery`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmngallery)|`100%`|`100%`
 [`melee/mn/mnstagesel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnstagesel)|`100%`|`100%`
+[`melee/mn/mncharsel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmncharsel)|`100%`|`100%`
 [`melee/it/item`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitem)|`100%`|`100%`
 [`melee/it/it_26B1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fit_26B1)|`100%`|`100%`
 [`melee/it/itspawn`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fit%2Fitspawn)|`100%`|`100%`
