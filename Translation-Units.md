@@ -79,15 +79,14 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## .text matched - data / linking left
 
-1 translation units
+0 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
-[`melee/if/soundtest`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fsoundtest)|9.83&nbsp;KB|9.83&nbsp;KB|&mdash;|`100%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 
 ## Fully linked
 
-1036 translation units
+1037 translation units
 
 File|.text %|data %
 -|-|-
@@ -903,6 +902,7 @@ File|.text %|data %
 [`melee/if/ifprize`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifprize)|`100%`|`100%`
 [`melee/if/ifcoget`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifcoget)|`100%`|`100%`
 [`melee/if/if_2FF2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fif_2FF2)|`100%`|`100%`
+[`melee/if/soundtest`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fsoundtest)|`100%`|`100%`
 [`melee/if/textdraw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Ftextdraw)|`100%`|`100%`
 [`melee/if/textlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Ftextlib)|`100%`|`100%`
 [`melee/if/textlib_1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Ftextlib_1)|`100%`|`100%`
