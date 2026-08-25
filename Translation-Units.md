@@ -53,10 +53,10 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/lb/lbsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbsnap)|3.98&nbsp;KB|4.16&nbsp;KB|175&nbsp;B|`95.8%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/psdisp`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fpsdisp)|16.6&nbsp;KB|16.79&nbsp;KB|192&nbsp;B|`98.86%`|`93.1%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmresultplayer`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmresultplayer)|13.6&nbsp;KB|13.79&nbsp;KB|193&nbsp;B|`98.61%`|`0%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gm/gmmain_lib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmmain_lib)|12.32&nbsp;KB|12.53&nbsp;KB|210&nbsp;B|`98.33%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftafterimage`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftafterimage)|2.74&nbsp;KB|2.96&nbsp;KB|215&nbsp;B|`92.74%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsnap)|22.24&nbsp;KB|22.46&nbsp;KB|221&nbsp;B|`99.02%`|`24.75%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmtoulib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtoulib)|25.8&nbsp;KB|26.02&nbsp;KB|226&nbsp;B|`99.13%`|`99.17%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gmmain_lib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmmain_lib)|12.29&nbsp;KB|12.53&nbsp;KB|242&nbsp;B|`98.07%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnnamenew`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnnamenew)|14.4&nbsp;KB|14.64&nbsp;KB|244&nbsp;B|`98.34%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmallstar`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmallstar)|3.83&nbsp;KB|4.09&nbsp;KB|261&nbsp;B|`93.63%`|`0%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3B5C`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B5C)|5.32&nbsp;KB|5.6&nbsp;KB|282&nbsp;B|`94.99%`|`90.99%`|<!-- Discord -->|<!-- GitHub -->
