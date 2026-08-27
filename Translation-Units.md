@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-62 translation units
+61 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -72,7 +72,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`sysdolphin/baselib/hsd_3A94`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3A94)|37.15&nbsp;KB|37.72&nbsp;KB|568&nbsp;B|`98.5%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifstock`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifstock)|13.7&nbsp;KB|14.32&nbsp;KB|617&nbsp;B|`95.69%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3B34`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B34)|9.36&nbsp;KB|10.31&nbsp;KB|948&nbsp;B|`90.81%`|`87.15%`|<!-- Discord -->|<!-- GitHub -->
-[`sysdolphin/baselib/sislib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsislib)|14.62&nbsp;KB|15.62&nbsp;KB|999&nbsp;B|`93.61%`|`3%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/particle`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fparticle)|16.53&nbsp;KB|20.03&nbsp;KB|3.5&nbsp;KB|`82.51%`|`61.87%`|<!-- Discord -->|<!-- GitHub -->
 
 ## .text matched - data / linking left
@@ -84,7 +83,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1040 translation units
+1043 translation units
 
 File|.text %|data %
 -|-|-
@@ -1122,7 +1121,10 @@ File|.text %|data %
 [`sysdolphin/baselib/psdisptev`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fpsdisptev)|`100%`|`100%`
 [`sysdolphin/baselib/psappsrt`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fpsappsrt)|`100%`|`100%`
 [`sysdolphin/baselib/sobjlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsobjlib)|`100%`|`100%`
+[`sysdolphin/baselib/sislib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsislib)|`100%`|`100%`
 [`sysdolphin/baselib/hsd_4D11`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_4D11)|&mdash;|`100%`
+[`sysdolphin/baselib/hsd_3A64`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3A64)|`100%`|`100%`
+[`sysdolphin/baselib/hsd_3A76`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3A76)|`100%`|`100%`
 [`sysdolphin/baselib/sislib_font`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsislib_font)|&mdash;|`100%`
 [`sysdolphin/baselib/hsd_3B27`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B27)|`100%`|&mdash;
 [`sysdolphin/baselib/hsd_3B2B`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B2B)|`100%`|&mdash;
