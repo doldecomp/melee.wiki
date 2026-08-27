@@ -614,7 +614,7 @@ File|.text %|data %
 [`melee/gm/gminvisible`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgminvisible)|`100%`|`100%`
 [`melee/gm/gmslomo`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmslomo)|`100%`|`100%`
 [`melee/gm/gmlightning`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmlightning)|`100%`|`100%`
-[`melee/gm/gm_1BF9`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1BF9)|`100%`|`100%`
+[`melee/gm/gmboot`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmboot)|`100%`|`100%`
 [`melee/gm/gm_1BFA`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1BFA)|`100%`|`100%`
 [`melee/gr/ground`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fground)|`100%`|`100%`
 [`melee/gr/grdisplay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrdisplay)|`100%`|`100%`
