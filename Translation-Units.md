@@ -75,15 +75,14 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## .text matched - data / linking left
 
-1 translation units
+0 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
-[`melee/gm/gm_1BA8`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1BA8)|20.56&nbsp;KB|20.56&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 
 ## Fully linked
 
-1043 translation units
+1044 translation units
 
 File|.text %|data %
 -|-|-
@@ -613,6 +612,7 @@ File|.text %|data %
 [`melee/gm/gminvisible`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgminvisible)|`100%`|`100%`
 [`melee/gm/gmslomo`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmslomo)|`100%`|`100%`
 [`melee/gm/gmlightning`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmlightning)|`100%`|`100%`
+[`melee/gm/gm_1BA8`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1BA8)|`100%`|`100%`
 [`melee/gm/gmboot`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmboot)|`100%`|`100%`
 [`melee/gm/gm_1BFA`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1BFA)|`100%`|`100%`
 [`melee/gr/ground`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fground)|`100%`|`100%`
