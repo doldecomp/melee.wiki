@@ -599,7 +599,7 @@ File|.text %|data %
 [`melee/gm/gm_1B03`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1B03)|`100%`|`100%`
 [`melee/gm/gm_1B0FB`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1B0FB)|`100%`|`100%`
 [`melee/gm/gm_1B0FF`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1B0FF)|`100%`|`100%`
-[`melee/gm/gm_1B14`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1B14)|`100%`|`100%`
+[`melee/gm/gmvsmode`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmvsmode)|`100%`|`100%`
 [`melee/gm/gmtoumode`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtoumode)|`100%`|`100%`
 [`melee/gm/gmtrainingmode`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtrainingmode)|`100%`|`100%`
 [`melee/gm/gmcameramode`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmcameramode)|`100%`|`100%`
