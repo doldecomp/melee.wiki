@@ -82,7 +82,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1045 translation units
+1046 translation units
 
 File|.text %|data %
 -|-|-
@@ -600,6 +600,7 @@ File|.text %|data %
 [`melee/gm/gm_1B0FB`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1B0FB)|`100%`|`100%`
 [`melee/gm/gm_1B0FF`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1B0FF)|`100%`|`100%`
 [`melee/gm/gm_1B14`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1B14)|`100%`|`100%`
+[`melee/gm/gmtrainingmode`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtrainingmode)|`100%`|`100%`
 [`melee/gm/gmcameramode`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmcameramode)|`100%`|`100%`
 [`melee/gm/gmadventure`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmadventure)|`100%`|`100%`
 [`melee/gm/gmmultiman`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmmultiman)|`100%`|`100%`
