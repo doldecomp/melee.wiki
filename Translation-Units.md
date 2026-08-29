@@ -82,7 +82,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1048 translation units
+1056 translation units
 
 File|.text %|data %
 -|-|-
@@ -616,7 +616,15 @@ File|.text %|data %
 [`melee/gm/gminvisible`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgminvisible)|`100%`|`100%`
 [`melee/gm/gmslomo`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmslomo)|`100%`|`100%`
 [`melee/gm/gmlightning`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmlightning)|`100%`|`100%`
-[`melee/gm/gm_1BA8`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1BA8)|`100%`|`100%`
+[`melee/gm/gmevent`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmevent)|`100%`|`100%`
+[`melee/gm/gmtoygallery`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtoygallery)|`100%`|`66.67%`
+[`melee/gm/gmtoylottery`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtoylottery)|`100%`|`100%`
+[`melee/gm/gmtoycollection`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtoycollection)|`100%`|`100%`
+[`melee/gm/gmhanyucss`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmhanyucss)|`100%`|`100%`
+[`melee/gm/gmhanyusss`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmhanyusss)|`100%`|`100%`
+[`melee/gm/gmgover`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmgover)|`100%`|`100%`
+[`melee/gm/gmopeningmode`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmopeningmode)|`100%`|`100%`
+[`melee/gm/gmprogressivemode`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmprogressivemode)|`100%`|`100%`
 [`melee/gm/gmboot`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmboot)|`100%`|`100%`
 [`melee/gm/gm_1BFA`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1BFA)|`100%`|`100%`
 [`melee/gr/ground`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fground)|`100%`|`100%`
