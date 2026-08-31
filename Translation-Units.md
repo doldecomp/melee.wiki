@@ -31,7 +31,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/gm/gmregtyfall`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmregtyfall)|5.27&nbsp;KB|5.29&nbsp;KB|19&nbsp;B|`99.66%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnname`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnname)|15.43&nbsp;KB|15.45&nbsp;KB|19&nbsp;B|`99.88%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_16F1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_16F1)|17.73&nbsp;KB|17.76&nbsp;KB|23&nbsp;B|`99.87%`|`1.67%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gm_1832`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1832)|20.96&nbsp;KB|20.98&nbsp;KB|23&nbsp;B|`99.89%`|`17.06%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gm/gm_1832`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1832)|20.96&nbsp;KB|20.98&nbsp;KB|23&nbsp;B|`99.89%`|`19.8%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mndiagram2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndiagram2)|8.53&nbsp;KB|8.55&nbsp;KB|23&nbsp;B|`99.74%`|`100%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/gm/gm_16A2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_16A2)|6.84&nbsp;KB|6.87&nbsp;KB|24&nbsp;B|`99.65%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grinishie1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrinishie1)|8.86&nbsp;KB|8.89&nbsp;KB|24&nbsp;B|`99.73%`|`100%`|<!-- Discord -->|<!-- GitHub -->
