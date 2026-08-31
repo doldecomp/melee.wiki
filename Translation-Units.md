@@ -21,7 +21,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/mn/mnitemsw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnitemsw)|7.84&nbsp;KB|7.84&nbsp;KB|7&nbsp;B|`99.91%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmtou_1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtou_1)|21.74&nbsp;KB|21.75&nbsp;KB|8&nbsp;B|`99.96%`|`79.53%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnevent`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnevent)|6.85&nbsp;KB|6.86&nbsp;KB|8&nbsp;B|`99.88%`|`100%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
-[`melee/gr/granime`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgranime)|8.73&nbsp;KB|8.74&nbsp;KB|10&nbsp;B|`99.89%`|`100%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gr/granime`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgranime)|8.73&nbsp;KB|8.74&nbsp;KB|9&nbsp;B|`99.9%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmtou_2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtou_2)|13.74&nbsp;KB|13.76&nbsp;KB|11&nbsp;B|`99.92%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnmainrule`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnmainrule)|10.97&nbsp;KB|10.98&nbsp;KB|12&nbsp;B|`99.89%`|`97.7%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/chara/ftCommon/ftCo_ItemThrow`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_ItemThrow)|5.79&nbsp;KB|5.8&nbsp;KB|13&nbsp;B|`99.79%`|`100%`|<!-- Discord -->|<!-- GitHub -->
