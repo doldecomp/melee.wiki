@@ -66,7 +66,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`sysdolphin/baselib/hsd_3B34`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B34)|10.1&nbsp;KB|10.31&nbsp;KB|205&nbsp;B|`98.01%`|`89.4%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsnap)|22.25&nbsp;KB|22.46&nbsp;KB|213&nbsp;B|`99.05%`|`36.14%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifstock`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifstock)|14.07&nbsp;KB|14.32&nbsp;KB|248&nbsp;B|`98.27%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/grbigblue`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrbigblue)|41.88&nbsp;KB|42.16&nbsp;KB|277&nbsp;B|`99.34%`|`19.8%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gr/grbigblue`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrbigblue)|41.9&nbsp;KB|42.16&nbsp;KB|260&nbsp;B|`99.39%`|`19.8%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grkongo`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrkongo)|12.6&nbsp;KB|12.9&nbsp;KB|304&nbsp;B|`97.65%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/particle`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fparticle)|19.68&nbsp;KB|20.03&nbsp;KB|355&nbsp;B|`98.23%`|`65.61%`|<!-- Discord -->|<!-- GitHub -->
 
