@@ -48,7 +48,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/gm/gmclassic`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmclassic)|4.96&nbsp;KB|5.02&nbsp;KB|57&nbsp;B|`98.88%`|`90.72%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3915`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3915)|5.91&nbsp;KB|5.96&nbsp;KB|57&nbsp;B|`99.05%`|`10.34%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnruleplus`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnruleplus)|6.72&nbsp;KB|6.78&nbsp;KB|61&nbsp;B|`99.11%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gmstaffroll`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmstaffroll)|9.74&nbsp;KB|9.81&nbsp;KB|67&nbsp;B|`99.32%`|`100%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gm/gmstaffroll`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmstaffroll)|9.74&nbsp;KB|9.81&nbsp;KB|65&nbsp;B|`99.34%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grzebes`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrzebes)|18.45&nbsp;KB|18.52&nbsp;KB|69&nbsp;B|`99.63%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftafterimage`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftafterimage)|2.89&nbsp;KB|2.96&nbsp;KB|70&nbsp;B|`97.64%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mndiagram`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndiagram)|20.43&nbsp;KB|20.5&nbsp;KB|70&nbsp;B|`99.66%`|`100%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
