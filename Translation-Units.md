@@ -61,24 +61,18 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## .text matched - data / linking left
 
-10 translation units
+4 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
 [`melee/ft/ftcpuattack`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftcpuattack)|28.89&nbsp;KB|28.89&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gm_1601`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1601)|37.28&nbsp;KB|37.28&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gmresult`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmresult)|13.49&nbsp;KB|13.49&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmtou_1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtou_1)|21.75&nbsp;KB|21.75&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_19EF`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_19EF)|7.79&nbsp;KB|7.79&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gmregtyfall`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmregtyfall)|5.29&nbsp;KB|5.29&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gmclassic`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmclassic)|5.02&nbsp;KB|5.02&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/grmutecity`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrmutecity)|12.45&nbsp;KB|12.45&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/grbigblueroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrbigblueroute)|10.1&nbsp;KB|10.1&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnevent`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnevent)|6.86&nbsp;KB|6.86&nbsp;KB|&mdash;|`100%`|`100%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 
 ## Fully linked
 
-1062 translation units
+1068 translation units
 
 File|.text %|data %
 -|-|-
@@ -568,8 +562,10 @@ File|.text %|data %
 [`melee/ft/chara/ftCrazyHand/ftCh_TagCancel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCrazyHand%2FftCh_TagCancel)|`100%`|`100%`
 [`melee/ft/ftbosslib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftbosslib)|`100%`|`100%`
 [`melee/gm/gmmain`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmmain)|`100%`|`100%`
+[`melee/gm/gm_1601`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1601)|`100%`|`100%`
 [`melee/gm/gm_16AE`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_16AE)|`100%`|`100%`
 [`melee/gm/gm_1736`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1736)|`100%`|`100%`
+[`melee/gm/gmresult`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmresult)|`100%`|`100%`
 [`melee/gm/gm_17AD`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_17AD)|`100%`|`100%`
 [`melee/gm/gm_17BA`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_17BA)|`100%`|`100%`
 [`melee/gm/gmregcommon`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmregcommon)|`100%`|`100%`
@@ -585,6 +581,7 @@ File|.text %|data %
 [`melee/gm/gmmenu`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmmenu)|`100%`|&mdash;
 [`melee/gm/gmvsmelee`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmvsmelee)|`100%`|`100%`
 [`melee/gm/gmmovieend`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmmovieend)|`100%`|`100%`
+[`melee/gm/gmregtyfall`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmregtyfall)|`100%`|`100%`
 [`melee/gm/gm_1A7A`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1A7A)|`100%`|`100%`
 [`melee/gm/gmregenddisp`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmregenddisp)|`100%`|`100%`
 [`melee/gm/gm_1A9B`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1A9B)|`100%`|`100%`
@@ -603,6 +600,7 @@ File|.text %|data %
 [`melee/gm/gmtoumode`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtoumode)|`100%`|`100%`
 [`melee/gm/gmtrainingmode`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtrainingmode)|`100%`|`100%`
 [`melee/gm/gmcameramode`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmcameramode)|`100%`|`100%`
+[`melee/gm/gmclassic`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmclassic)|`100%`|`100%`
 [`melee/gm/gmadventure`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmadventure)|`100%`|`100%`
 [`melee/gm/gmmultiman`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmmultiman)|`100%`|`100%`
 [`melee/gm/gmsupersudden`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmsupersudden)|`100%`|`100%`
@@ -640,6 +638,7 @@ File|.text %|data %
 [`melee/gr/grcorneria`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrcorneria)|`100%`|`100%`
 [`melee/gr/grstory`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrstory)|`100%`|`100%`
 [`melee/gr/gronett`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgronett)|`100%`|`100%`
+[`melee/gr/grmutecity`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrmutecity)|`100%`|`100%`
 [`melee/gr/grfourside`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrfourside)|`100%`|`100%`
 [`melee/gr/grgreatbay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrgreatbay)|`100%`|`100%`
 [`melee/gr/gricemt`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgricemt)|`100%`|`100%`
@@ -654,6 +653,7 @@ File|.text %|data %
 [`melee/gr/grkinokoroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrkinokoroute)|`100%`|`100%`
 [`melee/gr/grshrineroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrshrineroute)|`100%`|`100%`
 [`melee/gr/grzebesroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrzebesroute)|`100%`|`100%`
+[`melee/gr/grbigblueroute`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrbigblueroute)|`100%`|`100%`
 [`melee/gr/grfigure1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrfigure1)|`100%`|`100%`
 [`melee/gr/grfigure2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrfigure2)|`100%`|`100%`
 [`melee/gr/grfigure3`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrfigure3)|`100%`|`100%`
