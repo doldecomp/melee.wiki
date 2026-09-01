@@ -61,17 +61,16 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## .text matched - data / linking left
 
-3 translation units
+2 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
-[`melee/gm/gmtou_1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtou_1)|21.75&nbsp;KB|21.75&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_19EF`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_19EF)|7.79&nbsp;KB|7.79&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnevent`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnevent)|6.86&nbsp;KB|6.86&nbsp;KB|&mdash;|`100%`|`100%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 
 ## Fully linked
 
-1070 translation units
+1071 translation units
 
 File|.text %|data %
 -|-|-
@@ -571,6 +570,7 @@ File|.text %|data %
 [`melee/gm/gm_17BA`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_17BA)|`100%`|`100%`
 [`melee/gm/gmregcommon`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmregcommon)|`100%`|`100%`
 [`melee/gm/gmtou_0`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtou_0)|`100%`|`100%`
+[`melee/gm/gmtou_1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtou_1)|`100%`|`100%`
 [`melee/gm/gmpause`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmpause)|`100%`|`100%`
 [`melee/gm/gmtitle`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtitle)|`100%`|`100%`
 [`melee/gm/gmcamera`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmcamera)|`100%`|`100%`
