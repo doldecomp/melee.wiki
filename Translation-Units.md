@@ -61,18 +61,17 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## .text matched - data / linking left
 
-4 translation units
+3 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
-[`melee/ft/ftcpuattack`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftcpuattack)|28.89&nbsp;KB|28.89&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmtou_1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtou_1)|21.75&nbsp;KB|21.75&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_19EF`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_19EF)|7.79&nbsp;KB|7.79&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnevent`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnevent)|6.86&nbsp;KB|6.86&nbsp;KB|&mdash;|`100%`|`100%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 
 ## Fully linked
 
-1068 translation units
+1070 translation units
 
 File|.text %|data %
 -|-|-
@@ -211,6 +210,8 @@ File|.text %|data %
 [`melee/ft/chara/ftCommon/ftCo_09F7`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_09F7)|`100%`|`100%`
 [`melee/ft/chara/ftMario/ftMr_Strings`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftMario%2FftMr_Strings)|&mdash;|`100%`
 [`melee/ft/ftcmdscript`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftcmdscript)|`100%`|`100%`
+[`melee/ft/ftcpuattack`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftcpuattack)|`100%`|`100%`
+[`melee/ft/ft_3C61`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_3C61)|&mdash;|`100%`
 [`melee/ft/chara/ftCommon/ftCo_CaptureYoshi`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_CaptureYoshi)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_YoshiEgg`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_YoshiEgg)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_CaptureKoopa`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_CaptureKoopa)|`100%`|`100%`
