@@ -8,12 +8,11 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-43 translation units
+42 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
 [`melee/ft/chara/ftCommon/ftCo_ItemThrow`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_ItemThrow)|5.8&nbsp;KB|5.8&nbsp;KB|1&nbsp;B|`99.99%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gm_16F1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_16F1)|17.75&nbsp;KB|17.76&nbsp;KB|1&nbsp;B|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mninfo`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmninfo)|3.82&nbsp;KB|3.82&nbsp;KB|1&nbsp;B|`99.98%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmregclear`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmregclear)|29.07&nbsp;KB|29.08&nbsp;KB|2&nbsp;B|`99.99%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnstagesw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnstagesw)|7.01&nbsp;KB|7.01&nbsp;KB|2&nbsp;B|`99.97%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -65,7 +64,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1076 translation units
+1077 translation units
 
 File|.text %|data %
 -|-|-
@@ -559,6 +558,7 @@ File|.text %|data %
 [`melee/gm/gmmain`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmmain)|`100%`|`100%`
 [`melee/gm/gm_1601`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1601)|`100%`|`100%`
 [`melee/gm/gm_16AE`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_16AE)|`100%`|`100%`
+[`melee/gm/gm_16F1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_16F1)|`100%`|`100%`
 [`melee/gm/gm_1736`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1736)|`100%`|`100%`
 [`melee/gm/gmresult`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmresult)|`100%`|`100%`
 [`melee/gm/gm_17AD`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_17AD)|`100%`|`100%`
