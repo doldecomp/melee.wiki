@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-40 translation units
+39 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -27,7 +27,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/mn/mndiagram2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndiagram2)|8.54&nbsp;KB|8.55&nbsp;KB|13&nbsp;B|`99.85%`|`100%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/gm/gm_16A2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_16A2)|6.85&nbsp;KB|6.87&nbsp;KB|17&nbsp;B|`99.77%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ty/toy`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fty%2Ftoy)|57.27&nbsp;KB|57.28&nbsp;KB|18&nbsp;B|`99.97%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ft/chara/ftCommon/ftCo_0A01`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_0A01)|81.06&nbsp;KB|81.08&nbsp;KB|19&nbsp;B|`99.98%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grinishie1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrinishie1)|8.87&nbsp;KB|8.89&nbsp;KB|20&nbsp;B|`99.78%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ty/tydisplay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fty%2Ftydisplay)|18.04&nbsp;KB|18.06&nbsp;KB|20&nbsp;B|`99.89%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gm_1832`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1832)|20.96&nbsp;KB|20.98&nbsp;KB|21&nbsp;B|`99.9%`|`28.33%`|<!-- Discord -->|<!-- GitHub -->
@@ -62,7 +61,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1081 translation units
+1082 translation units
 
 File|.text %|data %
 -|-|-
@@ -200,6 +199,7 @@ File|.text %|data %
 [`melee/ft/chara/ftCommon/ftCo_09F4`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_09F4)|`100%`|`100%`
 [`melee/ft/chara/ftCommon/ftCo_09F7`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_09F7)|`100%`|`100%`
 [`melee/ft/chara/ftMario/ftMr_Strings`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftMario%2FftMr_Strings)|&mdash;|`100%`
+[`melee/ft/chara/ftCommon/ftCo_0A01`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fchara%2FftCommon%2FftCo_0A01)|`100%`|`100%`
 [`melee/ft/ftcmdscript`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftcmdscript)|`100%`|`100%`
 [`melee/ft/ftcpuattack`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftcpuattack)|`100%`|`100%`
 [`melee/ft/ft_3C61`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_3C61)|&mdash;|`100%`
