@@ -40,7 +40,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/mn/mnnamenew`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnnamenew)|14.57&nbsp;KB|14.64&nbsp;KB|76&nbsp;B|`99.48%`|`25.32%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnvibration`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnvibration)|7.61&nbsp;KB|7.69&nbsp;KB|81&nbsp;B|`98.96%`|`100%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/mn/mnsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsnap)|22.35&nbsp;KB|22.46&nbsp;KB|114&nbsp;B|`99.49%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gmallstar`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmallstar)|3.97&nbsp;KB|4.09&nbsp;KB|124&nbsp;B|`96.99%`|`100%`|ribbanya|ribbanya
+[`melee/gm/gmallstar`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmallstar)|3.97&nbsp;KB|4.09&nbsp;KB|124&nbsp;B|`96.99%`|`100%`|`@ribbanya`|[ribbanya](../commits?author=ribbanya)
 [`melee/lb/lbsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbsnap)|4.02&nbsp;KB|4.16&nbsp;KB|140&nbsp;B|`96.64%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3B34`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B34)|10.15&nbsp;KB|10.31&nbsp;KB|156&nbsp;B|`98.5%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grbigblue`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrbigblue)|41.92&nbsp;KB|42.16&nbsp;KB|231&nbsp;B|`99.45%`|`19.8%`|<!-- Discord -->|<!-- GitHub -->
