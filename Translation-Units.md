@@ -59,7 +59,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1086 translation units
+1084 translation units
 
 File|.text %|data %
 -|-|-
@@ -126,7 +126,6 @@ File|.text %|data %
 [`melee/ft/ft_0819`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0819)|`100%`|`100%`
 [`melee/ft/ft_081B`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_081B)|`100%`|`100%`
 [`melee/ft/ft_084E`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_084E)|`100%`|`100%`
-[`melee/ft/ft_0852`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0852)|`100%`|`100%`
 [`melee/ft/ftdata`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftdata)|`100%`|`100%`
 [`melee/ft/ftmotionstates`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftmotionstates)|&mdash;|`100%`
 [`melee/ft/ftlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftlib)|`100%`|`100%`
@@ -219,7 +218,6 @@ File|.text %|data %
 [`melee/ft/ftmaterial`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftmaterial)|`100%`|`100%`
 [`melee/ft/ftcolanim`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftcolanim)|`100%`|`100%`
 [`melee/ft/ftdevice`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftdevice)|`100%`|`100%`
-[`melee/ft/ft_459A`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_459A)|&mdash;|`100%`
 [`melee/ft/kinds/ftCommon/ftCo_Bury`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_Bury)|`100%`|`100%`
 [`melee/ft/kinds/ftCommon/ftCo_FlyReflect`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_FlyReflect)|`100%`|`100%`
 [`melee/ft/kinds/ftCommon/ftCo_PassiveWall`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_PassiveWall)|`100%`|`100%`
