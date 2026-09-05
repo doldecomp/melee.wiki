@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-31 translation units
+30 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -35,7 +35,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`sysdolphin/baselib/psdisp`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fpsdisp)|16.73&nbsp;KB|16.79&nbsp;KB|60&nbsp;B|`99.64%`|`93.1%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifstock`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifstock)|14.26&nbsp;KB|14.32&nbsp;KB|61&nbsp;B|`99.58%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3B5C`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B5C)|5.54&nbsp;KB|5.6&nbsp;KB|62&nbsp;B|`98.9%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/lb/lbcollision`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbcollision)|20.88&nbsp;KB|20.96&nbsp;KB|72&nbsp;B|`99.66%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnnamenew`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnnamenew)|14.57&nbsp;KB|14.64&nbsp;KB|76&nbsp;B|`99.48%`|`25.32%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnvibration`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnvibration)|7.61&nbsp;KB|7.69&nbsp;KB|81&nbsp;B|`98.96%`|`100%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/mn/mnsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsnap)|22.35&nbsp;KB|22.46&nbsp;KB|114&nbsp;B|`99.49%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -53,11 +52,12 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1091 translation units
+1092 translation units
 
 File|.text %|data %
 -|-|-
 [`melee/lb/lbcommand`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbcommand)|`100%`|`100%`
+[`melee/lb/lbcollision`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbcollision)|`100%`|`100%`
 [`melee/lb/lblanguage`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flblanguage)|`100%`|&mdash;
 [`melee/lb/lbtime`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbtime)|`100%`|&mdash;
 [`melee/lb/lb_00B0`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_00B0)|`100%`|`100%`
