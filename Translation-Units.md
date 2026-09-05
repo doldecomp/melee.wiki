@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-30 translation units
+29 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -30,7 +30,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/mn/mnruleplus`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnruleplus)|6.74&nbsp;KB|6.78&nbsp;KB|40&nbsp;B|`99.42%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mndiagram3`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndiagram3)|6.39&nbsp;KB|6.43&nbsp;KB|41&nbsp;B|`99.37%`|`100%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/mn/mndiagram`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndiagram)|20.44&nbsp;KB|20.5&nbsp;KB|56&nbsp;B|`99.73%`|`100%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
-[`sysdolphin/baselib/hsd_3915`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3915)|5.91&nbsp;KB|5.96&nbsp;KB|57&nbsp;B|`99.05%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ft/ftafterimage`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftafterimage)|2.9&nbsp;KB|2.96&nbsp;KB|58&nbsp;B|`98.05%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/psdisp`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fpsdisp)|16.73&nbsp;KB|16.79&nbsp;KB|60&nbsp;B|`99.64%`|`93.1%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifstock`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifstock)|14.26&nbsp;KB|14.32&nbsp;KB|61&nbsp;B|`99.58%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -52,7 +51,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1092 translation units
+1095 translation units
 
 File|.text %|data %
 -|-|-
@@ -1128,6 +1127,9 @@ File|.text %|data %
 [`sysdolphin/baselib/gobjuserdata`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fgobjuserdata)|`100%`|`100%`
 [`sysdolphin/baselib/gobj`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fgobj)|`100%`|`100%`
 [`sysdolphin/baselib/gobjinit`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fgobjinit)|`100%`|`100%`
+[`sysdolphin/baselib/hsd_3915`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3915)|`100%`|`100%`
+[`sysdolphin/baselib/hsd_3924`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3924)|`100%`|`100%`
+[`sysdolphin/baselib/hsd_392A`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_392A)|`100%`|`100%`
 [`sysdolphin/baselib/hsd_392C`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_392C)|`100%`|`100%`
 [`sysdolphin/baselib/hsd_3933`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3933)|`100%`|`100%`
 [`sysdolphin/baselib/hsd_393C`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_393C)|`100%`|`100%`
