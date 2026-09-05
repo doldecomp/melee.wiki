@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-27 translation units
+26 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -29,7 +29,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/mn/mnvibration`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnvibration)|7.65&nbsp;KB|7.69&nbsp;KB|39&nbsp;B|`99.5%`|`100%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/mn/mndiagram3`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndiagram3)|6.39&nbsp;KB|6.43&nbsp;KB|41&nbsp;B|`99.37%`|`100%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/mn/mndiagram`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndiagram)|20.44&nbsp;KB|20.5&nbsp;KB|56&nbsp;B|`99.73%`|`100%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
-[`melee/ft/ftafterimage`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftafterimage)|2.9&nbsp;KB|2.96&nbsp;KB|58&nbsp;B|`98.05%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/psdisp`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fpsdisp)|16.73&nbsp;KB|16.79&nbsp;KB|60&nbsp;B|`99.64%`|`93.1%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/if/ifstock`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifstock)|14.26&nbsp;KB|14.32&nbsp;KB|61&nbsp;B|`99.58%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3B5C`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B5C)|5.54&nbsp;KB|5.6&nbsp;KB|62&nbsp;B|`98.9%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -49,7 +48,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1097 translation units
+1098 translation units
 
 File|.text %|data %
 -|-|-
@@ -214,6 +213,7 @@ File|.text %|data %
 [`melee/ft/kinds/ftCommon/ftCo_FlyReflect`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_FlyReflect)|`100%`|`100%`
 [`melee/ft/kinds/ftCommon/ftCo_PassiveWall`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_PassiveWall)|`100%`|`100%`
 [`melee/ft/kinds/ftCommon/ftCo_PassiveCeil`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_PassiveCeil)|`100%`|`100%`
+[`melee/ft/ftafterimage`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftafterimage)|`100%`|`100%`
 [`melee/ft/kinds/ftCommon/ftCo_DamageSong`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_DamageSong)|`100%`|`100%`
 [`melee/ft/kinds/ftCommon/ftCo_0C35`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_0C35)|`100%`|`100%`
 [`melee/ft/kinds/ftCommon/ftCo_AirCatch`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_AirCatch)|`100%`|`100%`
