@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-28 translation units
+27 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -22,7 +22,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/mn/mndiagram2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndiagram2)|8.54&nbsp;KB|8.55&nbsp;KB|13&nbsp;B|`99.85%`|`100%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/gm/gm_16A2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_16A2)|6.85&nbsp;KB|6.87&nbsp;KB|16&nbsp;B|`99.78%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/ty/tydisplay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fty%2Ftydisplay)|18.05&nbsp;KB|18.06&nbsp;KB|18&nbsp;B|`99.9%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gmallstar`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmallstar)|4.07&nbsp;KB|4.09&nbsp;KB|19&nbsp;B|`99.54%`|`100%`|`@ribbanya`|[ribbanya](../commits?author=ribbanya)
 [`melee/gr/grinishie1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrinishie1)|8.87&nbsp;KB|8.89&nbsp;KB|20&nbsp;B|`99.78%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmstaffroll`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmstaffroll)|9.78&nbsp;KB|9.81&nbsp;KB|31&nbsp;B|`99.69%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmtoulib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtoulib)|25.99&nbsp;KB|26.02&nbsp;KB|32&nbsp;B|`99.88%`|`99.46%`|<!-- Discord -->|<!-- GitHub -->
@@ -50,7 +49,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1096 translation units
+1097 translation units
 
 File|.text %|data %
 -|-|-
@@ -592,6 +591,7 @@ File|.text %|data %
 [`melee/gm/gmcameramode`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmcameramode)|`100%`|`100%`
 [`melee/gm/gmclassic`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmclassic)|`100%`|`100%`
 [`melee/gm/gmadventure`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmadventure)|`100%`|`100%`
+[`melee/gm/gmallstar`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmallstar)|`100%`|`100%`
 [`melee/gm/gmmultiman`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmmultiman)|`100%`|`100%`
 [`melee/gm/gmsupersudden`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmsupersudden)|`100%`|`100%`
 [`melee/gm/gmtiny`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtiny)|`100%`|`100%`
