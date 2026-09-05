@@ -43,15 +43,14 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## .text matched - data / linking left
 
-1 translation units
+0 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
-[`melee/ft/kinds/ftCommon/ftCo_ItemThrow`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_ItemThrow)|5.8&nbsp;KB|5.8&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 
 ## Fully linked
 
-1095 translation units
+1096 translation units
 
 File|.text %|data %
 -|-|-
@@ -144,6 +143,7 @@ File|.text %|data %
 [`melee/ft/kinds/ftCommon/ftCo_DamageIce`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_DamageIce)|`100%`|`100%`
 [`melee/ft/kinds/ftCommon/ftCo_Guard`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_Guard)|`100%`|`100%`
 [`melee/ft/kinds/ftCommon/ftpickupitem`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2Fftpickupitem)|`100%`|`100%`
+[`melee/ft/kinds/ftCommon/ftCo_ItemThrow`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_ItemThrow)|`100%`|`100%`
 [`melee/ft/kinds/ftCommon/ftCo_SpecialS`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_SpecialS)|`100%`|`100%`
 [`melee/ft/kinds/ftCommon/ftCo_SpecialAir`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_SpecialAir)|`100%`|`100%`
 [`melee/ft/kinds/ftCommon/ftCo_FallSpecial`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_FallSpecial)|`100%`|`100%`
