@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-26 translation units
+25 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -19,7 +19,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`melee/gm/gmtou_2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtou_2)|13.75&nbsp;KB|13.76&nbsp;KB|6&nbsp;B|`99.96%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnitemsw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnitemsw)|7.84&nbsp;KB|7.84&nbsp;KB|7&nbsp;B|`99.92%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gr/grinishie1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrinishie1)|8.88&nbsp;KB|8.89&nbsp;KB|10&nbsp;B|`99.89%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mnsound`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsound)|3.73&nbsp;KB|3.74&nbsp;KB|10&nbsp;B|`99.73%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmresultplayer`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmresultplayer)|13.78&nbsp;KB|13.79&nbsp;KB|13&nbsp;B|`99.91%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mndiagram2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndiagram2)|8.54&nbsp;KB|8.55&nbsp;KB|13&nbsp;B|`99.85%`|`100%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/gm/gm_16A2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_16A2)|6.85&nbsp;KB|6.87&nbsp;KB|16&nbsp;B|`99.78%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -48,7 +47,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1098 translation units
+1099 translation units
 
 File|.text %|data %
 -|-|-
@@ -703,6 +702,7 @@ File|.text %|data %
 [`melee/mn/mnmain`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnmain)|`100%`|`100%`
 [`melee/mn/mn_22EC`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmn_22EC)|`100%`|`100%`
 [`melee/mn/mnname`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnname)|`100%`|`100%`
+[`melee/mn/mnsound`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsound)|`100%`|`100%`
 [`melee/mn/mndeflicker`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndeflicker)|`100%`|`100%`
 [`melee/mn/mnsoundtest`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsoundtest)|`100%`|`100%`
 [`melee/mn/mnlanguage`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnlanguage)|`100%`|`100%`
