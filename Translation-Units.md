@@ -8,11 +8,10 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-29 translation units
+28 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
-[`melee/ft/kinds/ftCommon/ftCo_ItemThrow`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_ItemThrow)|5.8&nbsp;KB|5.8&nbsp;KB|1&nbsp;B|`99.99%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmregclear`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmregclear)|29.07&nbsp;KB|29.08&nbsp;KB|2&nbsp;B|`99.99%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnstagesw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnstagesw)|7.01&nbsp;KB|7.01&nbsp;KB|2&nbsp;B|`99.97%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnmainrule`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnmainrule)|10.98&nbsp;KB|10.98&nbsp;KB|3&nbsp;B|`99.98%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -44,10 +43,11 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## .text matched - data / linking left
 
-0 translation units
+1 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
+[`melee/ft/kinds/ftCommon/ftCo_ItemThrow`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_ItemThrow)|5.8&nbsp;KB|5.8&nbsp;KB|&mdash;|`100%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 
 ## Fully linked
 
