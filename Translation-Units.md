@@ -8,11 +8,10 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-14 translation units
+13 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
-[`melee/gm/gmresultplayer`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmresultplayer)|13.79&nbsp;KB|13.79&nbsp;KB|7&nbsp;B|`99.95%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnitemsw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnitemsw)|7.84&nbsp;KB|7.84&nbsp;KB|7&nbsp;B|`99.92%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3B5C`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B5C)|5.59&nbsp;KB|5.6&nbsp;KB|14&nbsp;B|`99.77%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnnamenew`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnnamenew)|14.63&nbsp;KB|14.64&nbsp;KB|15&nbsp;B|`99.9%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -36,7 +35,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1115 translation units
+1117 translation units
 
 File|.text %|data %
 -|-|-
@@ -537,6 +536,8 @@ File|.text %|data %
 [`melee/gm/gm_16F1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_16F1)|`100%`|`100%`
 [`melee/gm/gm_1736`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1736)|`100%`|`100%`
 [`melee/gm/gmresult`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmresult)|`100%`|`100%`
+[`melee/gm/gmresultplayer`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmresultplayer)|`100%`|`100%`
+[`melee/gm/gm_1798`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1798)|`100%`|`100%`
 [`melee/gm/gm_17AD`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_17AD)|`100%`|`100%`
 [`melee/gm/gm_17BA`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_17BA)|`100%`|`100%`
 [`melee/gm/gmregcommon`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmregcommon)|`100%`|`100%`
