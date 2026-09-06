@@ -8,14 +8,13 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-9 translation units
+8 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
 [`melee/lb/lbsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbsnap)|4.15&nbsp;KB|4.16&nbsp;KB|8&nbsp;B|`99.81%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3B5C`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B5C)|5.59&nbsp;KB|5.6&nbsp;KB|14&nbsp;B|`99.77%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmtoulib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtoulib)|26.01&nbsp;KB|26.02&nbsp;KB|16&nbsp;B|`99.94%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mndiagram`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndiagram)|20.46&nbsp;KB|20.5&nbsp;KB|34&nbsp;B|`99.84%`|`100%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
 [`melee/if/ifstock`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifstock)|14.26&nbsp;KB|14.32&nbsp;KB|60&nbsp;B|`99.58%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/psdisp`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fpsdisp)|16.73&nbsp;KB|16.79&nbsp;KB|60&nbsp;B|`99.64%`|`93.1%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3B34`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B34)|10.24&nbsp;KB|10.31&nbsp;KB|69&nbsp;B|`99.34%`|`100%`|<!-- Discord -->|<!-- GitHub -->
@@ -31,7 +30,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1121 translation units
+1122 translation units
 
 File|.text %|data %
 -|-|-
@@ -703,6 +702,7 @@ File|.text %|data %
 [`melee/mn/mnstagesw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnstagesw)|`100%`|`100%`
 [`melee/mn/mnname`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnname)|`100%`|`100%`
 [`melee/mn/mnnamenew`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnnamenew)|`100%`|`100%`
+[`melee/mn/mndiagram`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndiagram)|`100%`|`100%`
 [`melee/mn/mndiagram2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndiagram2)|`100%`|`100%`
 [`melee/mn/mndiagram3`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmndiagram3)|`100%`|`100%`
 [`melee/mn/mnvibration`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnvibration)|`100%`|`100%`
