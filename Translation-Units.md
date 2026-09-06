@@ -12,13 +12,13 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
+[`melee/gm/gmtoulib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtoulib)|26.02&nbsp;KB|26.02&nbsp;KB|4&nbsp;B|`99.99%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbsnap)|4.15&nbsp;KB|4.16&nbsp;KB|8&nbsp;B|`99.81%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`sysdolphin/baselib/hsd_3B5C`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B5C)|5.59&nbsp;KB|5.6&nbsp;KB|14&nbsp;B|`99.77%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gm/gmtoulib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtoulib)|26.01&nbsp;KB|26.02&nbsp;KB|16&nbsp;B|`99.94%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`sysdolphin/baselib/psdisp`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fpsdisp)|16.73&nbsp;KB|16.79&nbsp;KB|60&nbsp;B|`99.64%`|`93.1%`|<!-- Discord -->|<!-- GitHub -->
-[`sysdolphin/baselib/hsd_3B34`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B34)|10.24&nbsp;KB|10.31&nbsp;KB|69&nbsp;B|`99.34%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mnsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsnap)|22.35&nbsp;KB|22.46&nbsp;KB|114&nbsp;B|`99.49%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/gr/grbigblue`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrbigblue)|42.02&nbsp;KB|42.16&nbsp;KB|134&nbsp;B|`99.68%`|`100%`|`@jurrejelle`|[@jurrejelle](../commits?author=@jurrejelle)
+[`sysdolphin/baselib/hsd_3B5C`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B5C)|5.59&nbsp;KB|5.6&nbsp;KB|12&nbsp;B|`99.8%`|`100%`|<!-- Discord -->|<!-- GitHub -->
+[`sysdolphin/baselib/hsd_3B34`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B34)|10.28&nbsp;KB|10.31&nbsp;KB|24&nbsp;B|`99.78%`|`100%`|<!-- Discord -->|<!-- GitHub -->
+[`sysdolphin/baselib/psdisp`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fpsdisp)|16.73&nbsp;KB|16.79&nbsp;KB|55&nbsp;B|`99.68%`|`93.1%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/gr/grbigblue`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgr%2Fgrbigblue)|42.09&nbsp;KB|42.16&nbsp;KB|70&nbsp;B|`99.83%`|`100%`|`@jurrejelle`|[@jurrejelle](../commits?author=@jurrejelle)
+[`melee/mn/mnsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsnap)|22.37&nbsp;KB|22.46&nbsp;KB|94&nbsp;B|`99.58%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 
 ## .text matched - data / linking left
 
