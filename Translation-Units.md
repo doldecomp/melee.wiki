@@ -8,7 +8,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-16 translation units
+15 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
@@ -18,7 +18,6 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 [`sysdolphin/baselib/hsd_3B5C`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B5C)|5.59&nbsp;KB|5.6&nbsp;KB|14&nbsp;B|`99.77%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnnamenew`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnnamenew)|14.63&nbsp;KB|14.64&nbsp;KB|15&nbsp;B|`99.9%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmtoulib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtoulib)|26.01&nbsp;KB|26.02&nbsp;KB|16&nbsp;B|`99.94%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/ty/tydisplay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fty%2Ftydisplay)|18.05&nbsp;KB|18.06&nbsp;KB|18&nbsp;B|`99.9%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/gm/gmstaffroll`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmstaffroll)|9.78&nbsp;KB|9.81&nbsp;KB|31&nbsp;B|`99.69%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/lb/lbsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbsnap)|4.12&nbsp;KB|4.16&nbsp;KB|32&nbsp;B|`99.25%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`melee/mn/mnvibration`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnvibration)|7.65&nbsp;KB|7.69&nbsp;KB|39&nbsp;B|`99.5%`|`100%`|`@itsgrimetime`|[itsgrimetime](../commits?author=itsgrimetime)
@@ -38,7 +37,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1113 translation units
+1114 translation units
 
 File|.text %|data %
 -|-|-
@@ -921,6 +920,7 @@ File|.text %|data %
 [`melee/ty/toy`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fty%2Ftoy)|`100%`|`100%`
 [`melee/ty/tylist`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fty%2Ftylist)|`100%`|`100%`
 [`melee/ty/tyfigupon`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fty%2Ftyfigupon)|`100%`|`100%`
+[`melee/ty/tydisplay`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fty%2Ftydisplay)|`100%`|`100%`
 [`melee/vi/vi`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi)|`100%`|`100%`
 [`melee/vi/vi0102`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0102)|`100%`|`100%`
 [`melee/vi/vi0401`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fvi%2Fvi0401)|`100%`|`100%`
