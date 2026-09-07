@@ -14,7 +14,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 -|-|-|-|-|-|-|-
 [`sysdolphin/baselib/hsd_3B5C`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B5C)|5.59&nbsp;KB|5.6&nbsp;KB|12&nbsp;B|`99.8%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3B34`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B34)|10.28&nbsp;KB|10.31&nbsp;KB|24&nbsp;B|`99.78%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/mn/mnsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsnap)|22.37&nbsp;KB|22.46&nbsp;KB|94&nbsp;B|`99.58%`|`100%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/mn/mnsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsnap)|22.39&nbsp;KB|22.46&nbsp;KB|75&nbsp;B|`99.67%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 
 ## .text matched - data / linking left
 
