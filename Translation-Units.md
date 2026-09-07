@@ -220,7 +220,7 @@ File|.text %|data %
 [`melee/ft/ftCo_800C78B0`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2FftCo_800C78B0)|`100%`|`100%`
 [`melee/ft/ftCo_800C7CA0`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2FftCo_800C7CA0)|`100%`|`100%`
 [`melee/ft/ftmetal`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftmetal)|`100%`|`100%`
-[`melee/ft/ft_0C88`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0C88)|`100%`|`0%`
+[`melee/ft/ft_0C88`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0C88)|`100%`|&mdash;
 [`melee/ft/kinds/ftCommon/ftCo_DownSpot`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_DownSpot)|`100%`|`100%`
 [`melee/ft/ft_0C8C`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0C8C)|`100%`|`100%`
 [`melee/ft/kinds/ftCommon/ftCo_Barrel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fkinds%2FftCommon%2FftCo_Barrel)|`100%`|`100%`
