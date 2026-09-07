@@ -12,7 +12,7 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
-[`melee/mn/mnsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsnap)|22.41&nbsp;KB|22.46&nbsp;KB|49&nbsp;B|`99.79%`|`100%`|<!-- Discord -->|<!-- GitHub -->
+[`melee/mn/mnsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsnap)|22.41&nbsp;KB|22.46&nbsp;KB|48&nbsp;B|`99.79%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 
 ## .text matched - data / linking left
 
