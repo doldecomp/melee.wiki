@@ -8,11 +8,10 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-1 translation units
+0 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
-[`melee/mn/mnsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsnap)|22.41&nbsp;KB|22.46&nbsp;KB|48&nbsp;B|`99.79%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 
 ## .text matched - data / linking left
 
@@ -23,7 +22,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1129 translation units
+1130 translation units
 
 File|.text %|data %
 -|-|-
@@ -712,6 +711,7 @@ File|.text %|data %
 [`melee/mn/mncount`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmncount)|`100%`|`100%`
 [`melee/mn/mninfo`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmninfo)|`100%`|`100%`
 [`melee/mn/mninfobonus`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmninfobonus)|`100%`|`100%`
+[`melee/mn/mnsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnsnap)|`100%`|`100%`
 [`melee/mn/mngallery`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmngallery)|`100%`|`100%`
 [`melee/mn/mnstagesel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmnstagesel)|`100%`|`100%`
 [`melee/mn/mncharsel`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fmn%2Fmncharsel)|`100%`|`100%`
