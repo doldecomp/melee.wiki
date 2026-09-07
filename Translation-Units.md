@@ -8,12 +8,11 @@ Each TU has two matching signals: **.text %** (code) and **data %**. A TU moves 
 
 ## .text in progress
 
-7 translation units
+6 translation units
 
 File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitHub
 -|-|-|-|-|-|-|-
 [`melee/gm/gmtoulib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmtoulib)|26.02&nbsp;KB|26.02&nbsp;KB|4&nbsp;B|`99.99%`|`100%`|<!-- Discord -->|<!-- GitHub -->
-[`melee/lb/lbsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbsnap)|4.15&nbsp;KB|4.16&nbsp;KB|8&nbsp;B|`99.81%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3B5C`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B5C)|5.59&nbsp;KB|5.6&nbsp;KB|12&nbsp;B|`99.8%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/hsd_3B34`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3B34)|10.28&nbsp;KB|10.31&nbsp;KB|24&nbsp;B|`99.78%`|`100%`|<!-- Discord -->|<!-- GitHub -->
 [`sysdolphin/baselib/psdisp`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fpsdisp)|16.73&nbsp;KB|16.79&nbsp;KB|55&nbsp;B|`99.68%`|`93.1%`|<!-- Discord -->|<!-- GitHub -->
@@ -29,7 +28,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1123 translation units
+1124 translation units
 
 File|.text %|data %
 -|-|-
@@ -55,6 +54,7 @@ File|.text %|data %
 [`melee/lb/lb_0195`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flb_0195)|`100%`|`100%`
 [`melee/lb/lbcardnew`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbcardnew)|`100%`|`100%`
 [`melee/lb/lbcardgame`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbcardgame)|`100%`|`100%`
+[`melee/lb/lbsnap`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbsnap)|`100%`|`100%`
 [`melee/lb/lbgx`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbgx)|`100%`|`100%`
 [`melee/lb/lbanim`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbanim)|`100%`|`100%`
 [`melee/lb/lbmthp`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Flb%2Flbmthp)|`100%`|`100%`
