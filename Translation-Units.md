@@ -520,7 +520,7 @@ File|.text %|data %
 [`melee/gm/gmmain`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmmain)|`100%`|`100%`
 [`melee/gm/gm_1601`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1601)|`100%`|`100%`
 [`melee/gm/gm_16A2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_16A2)|`100%`|`100%`
-[`melee/gm/gm_16AE`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_16AE)|`100%`|`100%`
+[`melee/gm/gmvs`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmvs)|`100%`|`100%`
 [`melee/gm/gm_16F1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_16F1)|`100%`|`100%`
 [`melee/gm/gm_1736`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_1736)|`100%`|`100%`
 [`melee/gm/gmresult`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmresult)|`100%`|`100%`
