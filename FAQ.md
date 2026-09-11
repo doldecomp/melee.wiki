@@ -2,6 +2,8 @@
 
 > [!IMPORTANT]
 > This project's goal is to reconstruct byte-matching C source for the US 1.02 GameCube version of *Super Smash Bros. Melee*. It is a research and archival project. It is not a PC-port, netplay addition, modding toolkit, or Slippi-replacement project, and completing it would not automatically create any of those things.
+>
+> For discussion and collaboration toward ports and mods, please use the [Melee Workshop](https://discord.gg/fFS6uQk) discord.
 
 These questions come up often, and they are welcome. This page attempts to explain some commonly-asked questions and assumes no programming or reverse-engineering experience.
 
