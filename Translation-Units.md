@@ -22,7 +22,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1130 translation units
+1129 translation units
 
 File|.text %|data %
 -|-|-
@@ -1145,7 +1145,6 @@ File|.text %|data %
 [`sysdolphin/baselib/psappsrt`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fpsappsrt)|`100%`|`100%`
 [`sysdolphin/baselib/sobjlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsobjlib)|`100%`|`100%`
 [`sysdolphin/baselib/sislib`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsislib)|`100%`|`100%`
-[`sysdolphin/baselib/hsd_4D11`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_4D11)|&mdash;|`100%`
 [`sysdolphin/baselib/hsd_3A64`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3A64)|`100%`|`100%`
 [`sysdolphin/baselib/hsd_3A76`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3A76)|`100%`|`100%`
 [`sysdolphin/baselib/sislib_font`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fsislib_font)|&mdash;|`100%`
