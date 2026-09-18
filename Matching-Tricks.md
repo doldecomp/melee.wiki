@@ -274,7 +274,7 @@ one_each:
 
 If you ever see a reference to an object directly, even if inconsistently, that means that that object must have existed in retail. Given this pooling behavior it's not uncommon to see both direct and indirect accesses to the same data in different functions.
 
-Referencing the global in a variable with a runtime pointer offset will prevent it from counting on each use. i.e. `Foo* f = &second[i];` and later `f->c` counts as 1 regardless of how many times `f->` is used but `Foo* f = &second[i + 1];` used later in the same function _does_ add an additional count. Said plainly, duplicate object + address expressions do not add additional counts but new address expressions or references to new objects do. Note that `Foo* f = second;` f[i].c also still counts per use.
+Referencing the global in a variable with a runtime pointer offset will prevent it from counting on each use. i.e. `Foo* f = &second[i];` and later `f->c` counts as 1 regardless of how many times `f->` is used but `Foo* f = &second[i + 1];` used later in the same function _does_ add an additional count. Said plainly, duplicate object + address expressions do not add additional counts but new address expressions or references to new objects do. Note that `Foo* f = second;` with accesses like `f[i].c` also still counts per use.
 
 Uses inside of inlined functions also count for the base function being compiled.
 
