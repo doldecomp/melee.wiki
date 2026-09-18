@@ -191,3 +191,93 @@ MWCC only unrolls loops if the counter is exactly type `int` -- it will *not* wo
 ```
 
 
+## Pooling statics / globals
+
+When looking at code it can be hard to determine if a reference is part of a larger struct or an independent object. After 3 or more references to globals/statics within a specific section (i.e. .data or .bss) MWCC will pool it and references will be an offset of that even though the original code used distinct variables. Note that this threshold/count is _per function_.
+
+Given some code like:
+```c
+typedef struct Foo {
+    int a;
+    int b;
+    int c;
+    int d;
+} Foo;                /* 0x10 */
+
+static Foo first[4];  /* .bss + 0x00 */
+static Foo second[4]; /* .bss + 0x40 */
+static Foo third[4];  /* .bss + 0x80 */
+
+void two_uses(int i, int v)
+{
+    second[i].a = v;
+    second[i].b = v;
+}
+
+void three_uses(int i, int v)
+{
+    second[i].a = v;
+    second[i].b = v;
+    second[i].c = v;
+}
+```
+
+It produces the following code:
+
+```asm
+two_uses:
+    lis  r5, second@ha
+    slwi r3, r3, 4
+    addi r0, r5, second@l
+    add  r3, r0, r3
+    stw  r4, 0x0(r3)
+    stw  r4, 0x4(r3)
+    blr
+
+three_uses:
+    lis  r5, ...bss.0@ha
+    addi r0, r5, ...bss.0@l
+    slwi r3, r3, 4
+    add  r3, r0, r3
+    stw  r4, 0x40(r3)
+    stw  r4, 0x44(r3)
+    stw  r4, 0x48(r3)
+    blr
+
+
+```
+
+Note how when there are only 2 uses the reference to the data is direct (`lis  r5, second@ha` and `stw  r4, 0x0(r3)`) however when there are 3 or more references, it pools into the section base and all references to the data are computed as offsets from that base. This can appear like these globals are in a struct but this is entirely invented by MWCC.
+
+This threshold of 3 references applies even in mutually exclusive branches and to multiple different objects:
+
+```c
+void one_each(int i, int v)
+{
+    first[i].a = v;
+    second[i].a = v;
+    third[i].a = v;
+}
+```
+
+```asm
+one_each:
+    lis  r5, ...bss.0@ha
+    addi r5, r5, ...bss.0@l
+    slwi r0, r3, 4
+    stwx r4, r5, r0
+    add  r3, r5, r0
+    stw  r4, 0x40(r3)
+    stw  r4, 0x80(r3)
+    blr
+```
+
+If you ever see a reference to an object directly, even if inconsistently, that means that that object must have existed in retail. Given this pooling behavior it's not uncommon to see both direct and indirect accesses to the same data in different functions.
+
+Referencing the global in a variable with a runtime pointer offset will prevent it from counting on each use. i.e. `Foo* f = &second[i];` and later `f->c` counts as 1 regardless of how many times `f->` is used but `Foo* f = &second[i + 1];` used later in the same function _does_ add an additional count. Said plainly, duplicate object + address expressions do not add additional counts but new address expressions or references to new objects do. Note that `Foo* f = second;` f[i].c also still counts per use.
+
+Uses inside of inlined functions also count for the base function being compiled.
+
+Once the base has been pooled even code that would otherwise be a direct reference will be computed from the offset and this can change codegen.
+
+Note that references to `.sbss` will never pool; this does not affect small data.
