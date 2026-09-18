@@ -226,20 +226,20 @@ It produces the following code:
 
 ```asm
 two_uses:
-    lis  r5, second@ha
+    lis  r5, second@ha // direct reference
     slwi r3, r3, 4
     addi r0, r5, second@l
     add  r3, r0, r3
-    stw  r4, 0x0(r3)
+    stw  r4, 0x0(r3) // usage with no offset
     stw  r4, 0x4(r3)
     blr
 
 three_uses:
-    lis  r5, ...bss.0@ha
+    lis  r5, ...bss.0@ha // pooled reference
     addi r0, r5, ...bss.0@l
     slwi r3, r3, 4
     add  r3, r0, r3
-    stw  r4, 0x40(r3)
+    stw  r4, 0x40(r3) // usage with an offset
     stw  r4, 0x44(r3)
     stw  r4, 0x48(r3)
     blr
@@ -247,7 +247,7 @@ three_uses:
 
 ```
 
-Note how when there are only 2 uses the reference to the data is direct (`lis  r5, second@ha` and `stw  r4, 0x0(r3)`) however when there are 3 or more references, it pools into the section base and all references to the data are computed as offsets from that base. This can appear like these globals are in a struct but this is entirely invented by MWCC.
+Notice how when there are only 2 uses the reference to the data is direct (`lis  r5, second@ha` and `stw  r4, 0x0(r3)`) however when there are 3 or more references, it pools into the section base and all references to the data are computed as offsets from that base. This can appear like these globals are in a struct but this is entirely invented by MWCC.
 
 This threshold of 3 references applies even in mutually exclusive branches and to multiple different objects:
 
@@ -280,4 +280,4 @@ Uses inside of inlined functions also count for the base function being compiled
 
 Once the base has been pooled even code that would otherwise be a direct reference will be computed from the offset and this can change codegen.
 
-Note that references to `.sbss` will never pool; this does not affect small data.
+References to `.sbss` will never pool; this does not affect small data.
