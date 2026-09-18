@@ -2,7 +2,7 @@ General matching tips that are broadly applicable:
 
 ## Repeated code is usually a for loop
 e.g.
-```
+```c
 do_stuff(arg)
 if(bla){
     do_thing2[i]
@@ -19,7 +19,7 @@ if(bla){
 }
 ```
 is probably
-```
+```c
 for(i=0;i<3;i++){
     do_stuff(arg)
     if(bla){
@@ -36,7 +36,7 @@ Even if it matches, stuff like
 ## Jobj.h
 anytime you see "jobj.h" it's an inline from jobj.h
 e.g. instead of 
-```
+```c
             digit_jobj = state->jobjs[i];
             if (digit_jobj == NULL) {
                 __assert("jobj.h", 993, "jobj");
@@ -44,7 +44,7 @@ e.g. instead of
             state->translation_x[i] = digit_jobj->translate.x;
 ```
 you should look for the value of 993 in the jobj.h file, find that that corresponds to 
-```
+```c
 static inline f32 HSD_JObjGetTranslationX(HSD_JObj* jobj)
 {
     HSD_ASSERT(993, jobj);
@@ -52,14 +52,14 @@ static inline f32 HSD_JObjGetTranslationX(HSD_JObj* jobj)
 }
 ```
 and change your code to
-```
+```c
           state->translation_x[i] = HSD_JobjGetTranslationX(digit_jobj)
 ```
 
 
 ## __assert vs HSD_ASSERT
 Anytime you see __assert, it should be one ofthese macros:
-```
+```c
 #define HSD_ASSERT(line, cond)                                                \
     ((cond) ? ((void) 0) : __assert(__FILE__, line, #cond))
 #define HSD_ASSERTMSG(line, cond, msg)                                        \
@@ -69,13 +69,13 @@ Anytime you see __assert, it should be one ofthese macros:
             : (OSReport(__VA_ARGS__), __assert(__FILE__, line, #cond)))
 ```
 e.g. instead of 
-```
+```c
 if(!new){
     __assert("aobj.c", 489, "new");
 }
 ```
 it should be
-```
+```c
 HSD_ASSERT(489, new);
 ```
 
@@ -127,7 +127,7 @@ if (lbl_80479A98.x4 < 3) {
 ```
 
 It is
-```
+```c
 switch (lbl_80479A98.x4) {
     case 0:
     case 1:
@@ -177,14 +177,14 @@ MWCC only unrolls loops if the counter is exactly type `int` -- it will *not* wo
 
 ## matching swapped fcmpu 0.0f
 `if(v != 0.0f)`
-```
+```asm
  1bb8:    lfs     f1,grI1_804DB5C8@sda21(0) // 0.0f
  1bbc:    lfs     f2,0xf0(r31) // variable, v
  1bc0:    fcmpu   cr0,f2,f1 // cmp both
 ```
 
 `if(v)`
-```
+```asm
  1bb8:    lfs     f1,grI1_804DB5C8@sda21(0) // 0.0f
  1bbc:    lfs     f2,0xf0(r31) // variable, v
  1bc0:    fcmpu   cr0,f1,f2 // cmp both
