@@ -22,7 +22,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1127 translation units
+1132 translation units
 
 File|.text %|data %
 -|-|-
@@ -81,6 +81,7 @@ File|.text %|data %
 [`melee/ft/ftaction`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftaction)|`100%`|`100%`
 [`melee/ft/ftparts`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftparts)|`100%`|`100%`
 [`melee/ft/ftcamera`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftcamera)|`100%`|`100%`
+[`melee/ft/ft_0763`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_0763)|`100%`|&mdash;
 [`melee/ft/ftcoll`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fftcoll)|`100%`|`100%`
 [`melee/ft/ft_07C1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_07C1)|`100%`|`100%`
 [`melee/ft/ft_07C6`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fft%2Fft_07C6)|`100%`|`100%`
@@ -530,6 +531,7 @@ File|.text %|data %
 [`melee/gm/gm_17BA`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_17BA)|`100%`|`100%`
 [`melee/gm/gmregcommon`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmregcommon)|`100%`|`100%`
 [`melee/gm/gm_17C0`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_17C0)|`100%`|`100%`
+[`melee/gm/gm_17DB`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_17DB)|`100%`|`100%`
 [`melee/gm/gm_17E4`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_17E4)|`100%`|`100%`
 [`melee/gm/gm_17EB`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgm_17EB)|`100%`|`100%`
 [`melee/gm/gmregclear`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fgm%2Fgmregclear)|`100%`|`100%`
@@ -912,6 +914,7 @@ File|.text %|data %
 [`melee/if/ifcoget`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifcoget)|`100%`|`100%`
 [`melee/if/if_2FF2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fif_2FF2)|`100%`|`100%`
 [`melee/if/soundtest`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fsoundtest)|`100%`|`100%`
+[`melee/if/if_3004`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fif_3004)|`100%`|`100%`
 [`melee/if/textdraw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Ftextdraw)|`100%`|`100%`
 [`melee/if/textlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Ftextlib)|`100%`|`100%`
 [`melee/if/textlib_1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Ftextlib_1)|`100%`|`100%`
@@ -934,6 +937,7 @@ File|.text %|data %
 [`MSL/ansi_files`](https://decomp.dev/doldecomp/melee?unit=main%2FMSL%2Fansi_files)|&mdash;|`100%`
 [`melee/sfx/sfx_unk`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fsfx%2Fsfx_unk)|`100%`|`100%`
 [`melee/sfx/crowdsfx`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fsfx%2Fcrowdsfx)|`100%`|`100%`
+[`melee/sfx/crowdsfx_1`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fsfx%2Fcrowdsfx_1)|`100%`|`100%`
 [`Runtime/__va_arg`](https://decomp.dev/doldecomp/melee?unit=main%2FRuntime%2F__va_arg)|`100%`|&mdash;
 [`Runtime/global_destructor_chain`](https://decomp.dev/doldecomp/melee?unit=main%2FRuntime%2Fglobal_destructor_chain)|`100%`|`100%`
 [`Runtime/Gecko_ExceptionPPC`](https://decomp.dev/doldecomp/melee?unit=main%2FRuntime%2FGecko_ExceptionPPC)|`100%`|`100%`
@@ -1128,6 +1132,7 @@ File|.text %|data %
 [`sysdolphin/baselib/gobjobject`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fgobjobject)|`100%`|`100%`
 [`sysdolphin/baselib/gobjuserdata`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fgobjuserdata)|`100%`|`100%`
 [`sysdolphin/baselib/gobj`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fgobj)|`100%`|`100%`
+[`sysdolphin/baselib/hsd_3910`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3910)|`100%`|`100%`
 [`sysdolphin/baselib/gobjinit`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fgobjinit)|`100%`|`100%`
 [`sysdolphin/baselib/hsd_3915`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3915)|`100%`|`100%`
 [`sysdolphin/baselib/hsd_3924`](https://decomp.dev/doldecomp/melee?unit=main%2Fsysdolphin%2Fbaselib%2Fhsd_3924)|`100%`|`100%`
