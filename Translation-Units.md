@@ -22,7 +22,7 @@ File|Matched|Total|Remaining|.text %|data %|Assignee<br>Discord|Assignee<br>GitH
 
 ## Fully linked
 
-1132 translation units
+1133 translation units
 
 File|.text %|data %
 -|-|-
@@ -914,6 +914,7 @@ File|.text %|data %
 [`melee/if/ifcoget`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fifcoget)|`100%`|`100%`
 [`melee/if/if_2FF2`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fif_2FF2)|`100%`|`100%`
 [`melee/if/soundtest`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fsoundtest)|`100%`|`100%`
+[`melee/if/if_2FFC`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fif_2FFC)|`100%`|`100%`
 [`melee/if/if_3004`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Fif_3004)|`100%`|`100%`
 [`melee/if/textdraw`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Ftextdraw)|`100%`|`100%`
 [`melee/if/textlib`](https://decomp.dev/doldecomp/melee?unit=main%2Fmelee%2Fif%2Ftextlib)|`100%`|`100%`
